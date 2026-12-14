@@ -1,0 +1,18 @@
+{
+  "name": "YOUR NAME",
+  "headline": "QA Automation Engineer",
+  "contact": ["City, State", "phone number", "email@example.com", "linkedin.com/in/your-profile"],
+  "years": "3+",
+  "summaryRest": "UI automation, API testing and test framework development. One or two sentences about your real strengths.",
+  "skillGroups": [
+    { "label": "Languages", "skills": ["Python", "SQL"] },
+    { "label": "UI Automation", "skills": ["Playwright"] }
+  ],
+  "experience": [
+    {
+      "company": "Company, City", "dates": "Jan 2023 – Present", "role": "Your title",
+      "bullets": ["Real bullet about work you did.", "Another real bullet."]
+    }
+  ],
+  "education": ["Degree", "College | years", "CGPA / grade"]
+}

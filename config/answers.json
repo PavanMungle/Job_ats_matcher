@@ -1,0 +1,4560 @@
+{
+  "how many years of work experience do you have": {
+    "question": "How many years of work experience do you have? (Only Whole Numbers Allowed)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 8,
+    "jobs": [
+      " @ Scoutit",
+      "Application Developer @ Scoutit",
+      "Software Engineer in Test @ Scoutit"
+    ]
+  },
+  "how many e s are in 17": {
+    "question": "How many E's are in 17?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 19,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "if employee referral please specify": {
+    "question": "If \"Employee Referral\", please specify:",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 19,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "linkedin profile": {
+    "question": "LinkedIn Profile",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 22,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      " @ Vonage"
+    ]
+  },
+  "if yes please provide details": {
+    "question": "If yes, please provide details (organization name, role, time commitment, etc.)",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 19,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "if yes please describe in brief": {
+    "question": "If yes, please describe in brief (organization, type of agreement, effective dates, limitations)",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 19,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "what is your ctc expectation": {
+    "question": "What is your CTC expectation?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 19,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      " @ Randstad Enterprise"
+    ]
+  },
+  "location": {
+    "question": "Location (city)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 16,
+    "jobs": [
+      " @ HYrEzy Tech Solutions",
+      "probe",
+      " @ Ivanti"
+    ]
+  },
+  "please enter your notice period in days": {
+    "question": "Please enter your notice period in days",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 14,
+    "jobs": [
+      " @ HYrEzy Tech Solutions",
+      " @ Expertrons Delhi",
+      " @ Arohana Tech Solutions Private Limited"
+    ]
+  },
+  "please enter your current ctc in inr": {
+    "question": "Please enter your current ctc in INR",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 12,
+    "jobs": [
+      " @ HYrEzy Tech Solutions",
+      " @ Expertrons Delhi",
+      "QA Engineer (Manual + Automation Testing) @ TestUnity"
+    ]
+  },
+  "please enter your expected ctc in inr": {
+    "question": "Please enter your expected ctc in INR",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 12,
+    "jobs": [
+      " @ HYrEzy Tech Solutions",
+      " @ Expertrons Delhi",
+      "QA Engineer (Manual + Automation Testing) @ TestUnity"
+    ]
+  },
+  "please select your total years of professional experience": {
+    "question": "Please select your total years of professional experience:",
+    "type": "select",
+    "options": [
+      "0 year",
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years",
+      "5 years",
+      "6 years",
+      "7 years",
+      "8 years",
+      "9 years",
+      "10 years",
+      "11 years",
+      "12 years",
+      "13 years",
+      "14 years",
+      "15 years",
+      "16 years",
+      "17 years",
+      "18 years",
+      "19 years",
+      "20 years",
+      "21 years",
+      "22 years",
+      "23 years",
+      "24 years",
+      "25 years",
+      "26 years",
+      "27 years",
+      "28 years",
+      "29 years",
+      "30 years",
+      "30+ years"
+    ],
+    "answer": "",
+    "seen": 12,
+    "jobs": [
+      " @ HYrEzy Tech Solutions",
+      " @ Expertrons Delhi",
+      "QA Engineer (Manual + Automation Testing) @ TestUnity"
+    ]
+  },
+  "please select your total additional months of experience": {
+    "question": "Please select your total additional months of experience:",
+    "type": "select",
+    "options": [
+      "0 month",
+      "1 month",
+      "2 months",
+      "3 months",
+      "4 months",
+      "5 months",
+      "6 months",
+      "7 months",
+      "8 months",
+      "9 months",
+      "10 months",
+      "11 months",
+      "12 months"
+    ],
+    "answer": "",
+    "seen": 12,
+    "jobs": [
+      " @ HYrEzy Tech Solutions",
+      " @ Expertrons Delhi",
+      "QA Engineer (Manual + Automation Testing) @ TestUnity"
+    ]
+  },
+  "please enter your linkedin profile url": {
+    "question": "Please enter your LinkedIn profile URL",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 11,
+    "jobs": [
+      " @ HYrEzy Tech Solutions",
+      " @ Expertrons Delhi",
+      " @ Arohana Tech Solutions Private Limited"
+    ]
+  },
+  "please enter your online portfolio url": {
+    "question": "Please enter your online portfolio URL",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 6,
+    "jobs": [
+      " @ HYrEzy Tech Solutions",
+      "QA Engineer – Manual & Automation @ PhotonX Technologies"
+    ]
+  },
+  "what is your expected ctc": {
+    "question": "What is your expected CTC?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 12,
+    "jobs": [
+      " @ Ivanti",
+      " @ SuperPe Marketplace Private Limited",
+      " @ Talent Basket"
+    ]
+  },
+  "1 how many years of experience do you have in python and pytest": {
+    "question": "1. How many years of experience do you have in Python and Pytest?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Expertrons Delhi"
+    ]
+  },
+  "2 how many years of experience do you have in sdet": {
+    "question": "2. How many years of experience do you have in SDET?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Expertrons Delhi"
+    ]
+  },
+  "3 do you have xperience in cloud like aws gcp": {
+    "question": "3. Do you have xperience in cloud like AWS, GCP?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Expertrons Delhi"
+    ]
+  },
+  "4 do you have experience in iot domain": {
+    "question": "4. Do you have Experience in IoT domain?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Expertrons Delhi"
+    ]
+  },
+  "5 what is your current ctc in lacs per annum": {
+    "question": "5. What is your current CTC in Lacs per annum?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Expertrons Delhi"
+    ]
+  },
+  "6 what is your expected ctc in lacs per annum": {
+    "question": "6. What is your expected CTC in Lacs per annum?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Expertrons Delhi"
+    ]
+  },
+  "7 what is your notice period": {
+    "question": "7. What is your notice period?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Expertrons Delhi"
+    ]
+  },
+  "how many years of work experience do you have with sap testing": {
+    "question": "How many years of work experience do you have with SAP Testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Numeric Technologies"
+    ]
+  },
+  "ssh paramiko": {
+    "question": "SSH/Paramiko (Mandatory, please dont apply without exp)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Global Technologies"
+    ]
+  },
+  "pytest robot framework log parsing report generation": {
+    "question": "Pytest / Robot Framework, log parsing, report generation (Mandatory, please dont apply without exp)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Global Technologies"
+    ]
+  },
+  "immediate joiners only not more than 15 days notice period": {
+    "question": "Immediate joiners only, not more than 15 days notice period",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ Global Technologies"
+    ]
+  },
+  "how many years of work experience do you have with fiori": {
+    "question": "How many years of work experience do you have with Fiori (UI5)?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Webologix Ltd/ INC"
+    ]
+  },
+  "how many years of work experience do you have with sap abap developer": {
+    "question": "How many years of work experience do you have with SAP ABAP Developer?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Webologix Ltd/ INC"
+    ]
+  },
+  "how many years of work experience do you have with api testing postgresql mongo db ui automation": {
+    "question": "How many years of work experience do you have with API Testing, PostgreSQL,  Mongo DB, UI automation?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Webologix Ltd/ INC"
+    ]
+  },
+  "how many years of work experience do you have with digital cloud app test automation engineer": {
+    "question": "How many years of work experience do you have with Digital Cloud App Test Automation Engineer?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Webologix Ltd/ INC"
+    ]
+  },
+  "how many years of work experience do you have with scala": {
+    "question": "How many years of work experience do you have with Scala ?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Webologix Ltd/ INC"
+    ]
+  },
+  "relevant years of exp in pytest robot framework": {
+    "question": "Relevant Years of exp in Pytest / Robot Framework…..?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Global Technologies"
+    ]
+  },
+  "relevant years of exp in ssh paramiko": {
+    "question": "Relevant Years of exp in  SSH / Paramiko …?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Global Technologies"
+    ]
+  },
+  "how many years of work experience do you have with sap ariba": {
+    "question": "How many years of work experience do you have with SAP Ariba?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ ERPTREE Consulting Services Pvt Ltd"
+    ]
+  },
+  "how many years of work experience do you have with tricentis tosca": {
+    "question": "How many years of work experience do you have with Tricentis Tosca?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ ERPTREE Consulting Services Pvt Ltd"
+    ]
+  },
+  "if selected how soon can you fill this position": {
+    "question": "If selected, how soon can you fill this position (days)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ GeoServe"
+    ]
+  },
+  "what is your notice period": {
+    "question": "What is your notice period?",
+    "type": "text",
+    "options": [
+      "Available to join immediately",
+      "Less than 2 weeks",
+      "2 weeks - 1 month",
+      "1 month - 2 months",
+      "2 months - 3 months",
+      "More than 3 months",
+      "Negotiable"
+    ],
+    "answer": "",
+    "seen": 20,
+    "jobs": [
+      " @ Jupiter",
+      " @ SuperPe Marketplace Private Limited",
+      " @ WNS"
+    ]
+  },
+  "how many years of work experience do you have with servicenow": {
+    "question": "How many years of work experience do you have with ServiceNow?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ Quess Corp Limited"
+    ]
+  },
+  "how many years of hands on experience in automation testing": {
+    "question": "How many years of hands-on experience in Automation Testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 8,
+    "jobs": [
+      " @ SuperPe Marketplace Private Limited",
+      "probe",
+      "diagnose 4500654021"
+    ]
+  },
+  "what is your current ctc": {
+    "question": "What is your Current CTC?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 20,
+    "jobs": [
+      " @ SuperPe Marketplace Private Limited",
+      " @ WNS",
+      " @ Minebea Mitsumi Technology Center India"
+    ]
+  },
+  "how many years of work experience do you have with sd wan": {
+    "question": "How many years of work experience do you have with SD-WAN?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 3,
+    "jobs": [
+      " @ AMISEQ"
+    ]
+  },
+  "what is your current notice period": {
+    "question": "What is your current Notice period?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 3,
+    "jobs": [
+      " @ AMISEQ"
+    ]
+  },
+  "are you eligible to work in the country in which this role is located": {
+    "question": "Are you eligible to work in the country in which this role is located?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 13,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "would you require visa sponsorship": {
+    "question": "Would you require visa sponsorship?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No",
+    "seen": 13,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "were you referred by a current ivanti employee": {
+    "question": "Were you referred by a current Ivanti employee?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No",
+    "seen": 13,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "if you answered yes to either question will you continue these roles if employed by ivanti": {
+    "question": "If you answered \"Yes\" to either question, will you continue these roles if employed by Ivanti?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No",
+    "seen": 13,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "privacy statement": {
+    "question": "Privacy Statement",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 13,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "are you currently employed outside your primary role": {
+    "question": "Are you currently employed outside your primary role?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No",
+    "seen": 13,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "do you serve as a board member or company director for any organization": {
+    "question": "Do you serve as a board member or company director for any organization?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No",
+    "seen": 13,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "are you bound by any current or pending non compete confidentiality or similar agreements with another employer or entity": {
+    "question": "Are you bound by any current or pending non-compete, confidentiality or similar agreements with another employer or entity?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No",
+    "seen": 13,
+    "jobs": [
+      " @ Ivanti",
+      "probe",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "are you comfortable commuting to this job s location": {
+    "question": "Are you comfortable commuting to this job's location?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 10,
+    "jobs": [
+      " @ SuperPe Marketplace Private Limited",
+      " @ Akkodis",
+      " @ Talent Basket"
+    ]
+  },
+  "have you developed and maintained automated test scripts using selenium playwright or cypress": {
+    "question": "Have you developed and maintained automated test scripts using Selenium, Playwright, or Cypress?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 7,
+    "jobs": [
+      " @ SuperPe Marketplace Private Limited",
+      "probe",
+      "diagnose 4500654021"
+    ]
+  },
+  "do you have experience with api testing using tools such as postman rest assured or similar frameworks": {
+    "question": "Do you have experience with API testing using tools such as Postman, Rest Assured, or similar frameworks?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 7,
+    "jobs": [
+      " @ SuperPe Marketplace Private Limited",
+      "probe",
+      "diagnose 4500654021"
+    ]
+  },
+  "have you ever been employed by vonage or any other company within the ericsson group including ericsson redbee media fyi television cradlepoint iconectiv or emodo": {
+    "question": "Have you ever been employed by Vonage or any other company within the Ericsson Group, including Ericsson, RedBee Media, FYI Television (US), Cradlepoint, Iconectiv (Telcordia), or Emodo?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No",
+    "seen": 1,
+    "jobs": [
+      " @ Vonage"
+    ]
+  },
+  "are you comfortable attending an in person interview at our bangalore office": {
+    "question": "Are you comfortable attending an in-person interview at our Bangalore office?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 1,
+    "jobs": [
+      " @ Vonage"
+    ]
+  },
+  "are you open to working in a hybrid model from our bangalore office": {
+    "question": "Are you open to working in a hybrid model from our Bangalore office?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 1,
+    "jobs": [
+      " @ Vonage"
+    ]
+  },
+  "application declaration": {
+    "question": "Application Declaration",
+    "type": "select",
+    "options": [
+      "I attest to the above statement"
+    ],
+    "answer": "I attest to the above statement",
+    "seen": 1,
+    "jobs": [
+      " @ Vonage"
+    ]
+  },
+  "do you currently have and will you continue to have the legal right to work in the country where this role is based without the need for employer support": {
+    "question": "Do you currently have, and will you continue to have, the legal right to work in the country where this role is based without the need for employer support (such as a visa or work permit)?",
+    "type": "select",
+    "options": [
+      "Yes, I am legally authorized to work in this country and do not require employer support (e.g., visa or work permit) now or in the future",
+      "No, I would require employer support (e.g., visa or work permit) to work in this country"
+    ],
+    "answer": "Yes, I am legally authorized",
+    "seen": 1,
+    "jobs": [
+      " @ Vonage"
+    ]
+  },
+  "in 100 words describe your hands on experience testing voip or voice based applications please include the sip call flows and protocols you have worked with also mention the platforms or technologies you have worked with such as asterisk freeswitch sbcs or ip phones": {
+    "question": "In 100 words, describe your hands-on experience testing VoIP or voice-based applications. Please include the SIP call flows and protocols you have worked with. Also mention the platforms or technologies you have worked with, such as Asterisk, FreeSWITCH, SBCs, or IP phones.",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Vonage"
+    ]
+  },
+  "are you an indian citizen": {
+    "question": "Are you an Indian Citizen?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 2,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "are you ok with the specified job location this includes relocation if applicable": {
+    "question": "Are you OK with the specified job location? This includes relocation, if applicable.",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 2,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "have you previously worked with wns if not please put 0 in the employee id question below": {
+    "question": "Have you previously worked with WNS? if not please put \"0\" in the Employee ID question below.",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No",
+    "seen": 2,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "do you have meals sponsored by the company": {
+    "question": "Do you have meals sponsored by the company?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "No",
+    "seen": 2,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "are there any diversity equity inclusion initiatives run by your existing organization": {
+    "question": "Are there any Diversity Equity Inclusion initiatives run by your existing organization?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 2,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "how many years of relevant work experience do you have": {
+    "question": "How many years of relevant work experience do you have?",
+    "type": "select",
+    "options": [
+      "Fresher",
+      "0 to 6 months",
+      "6 months to 1 year",
+      "1 to 2 years",
+      "2 to 4 years",
+      "4 to 6 years",
+      "6 to 10 years",
+      "10 to 15 years",
+      "15 to 20 years",
+      "20+ years"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "what is your preferred location to work": {
+    "question": "What is your preferred location to work? (select all that apply to you)",
+    "type": "select",
+    "options": [
+      "Bangalore",
+      "Chennai",
+      "Gurgaon",
+      "Mumbai",
+      "Nashik",
+      "Pune",
+      "Vishakhapatnam"
+    ],
+    "answer": "Bangalore",
+    "seen": 1,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "kindly enter national id number": {
+    "question": "Kindly enter National ID number",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "please enter your wns employee id": {
+    "question": "Please enter your WNS Employee ID (Request not to mention \"u\", just type the Employee ID)",
+    "type": "text",
+    "options": [],
+    "answer": "0",
+    "seen": 1,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "how did you hear about this position": {
+    "question": "How did you hear about this position?",
+    "type": "select",
+    "options": [
+      "Walk In",
+      "Referral",
+      "Job Portal",
+      "Consultant - Agency/Vendor",
+      "Campus",
+      "Social Media",
+      "Others"
+    ],
+    "answer": "Job Portal",
+    "seen": 1,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "kindly specify the additional source details below for employee referral job portal consultant campus social media site": {
+    "question": "Kindly specify the additional source details below for Employee Referral/ Job Portal/Consultant/Campus/Social media site",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "how many total paid leaves you get in year in your current organization": {
+    "question": "How many total paid leaves you get in year in your current organization?",
+    "type": "select",
+    "options": [
+      "0-10",
+      "11-20",
+      "21-25",
+      "26-30",
+      "31-35",
+      "36-40",
+      "41-45"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "do you get leave encashment": {
+    "question": "Do you get leave encashment?",
+    "type": "select",
+    "options": [
+      "No Leave Encashment",
+      "Only at separation without max limit",
+      "Only at separation with max limit",
+      "5-10",
+      "11-15",
+      "16-20",
+      "21-25",
+      "26-30",
+      "31-35",
+      "40 above / no limit for encashment"
+    ],
+    "answer": "No Leave Encashment",
+    "seen": 1,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "do you have hybrid work culture if yes how many days in a week you can avail work from home": {
+    "question": "Do you have Hybrid work culture? If yes, how many days in a week you can avail work from Home?",
+    "type": "select",
+    "options": [
+      "No Hybrid, all day Work from Office",
+      "1 day remote / WFH",
+      "2 days remote / WFH",
+      "3 days remote / WFH",
+      "4 days remote / WFH",
+      "100% remote / WFH",
+      "Remote Work / WFH as & when required"
+    ],
+    "answer": "2 days remote / WFH",
+    "seen": 1,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "is your travel to the office the company provided reimbursement basis": {
+    "question": "Is your travel to the office, the company provided/ reimbursement basis?",
+    "type": "select",
+    "options": [
+      "Company vehicle",
+      "Own Vehicle (reimbursed)",
+      "Own Vehicle (non-reimbursable)"
+    ],
+    "answer": "Own Vehicle (non-reimbursable)",
+    "seen": 1,
+    "jobs": [
+      " @ WNS"
+    ]
+  },
+  "how many years of work experience do you have with scripting": {
+    "question": "How many years of work experience do you have with Scripting?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Akkodis"
+    ]
+  },
+  "how many years of work experience do you have with window": {
+    "question": "How many years of work experience do you have with Window?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Akkodis"
+    ]
+  },
+  "experience with qt framework": {
+    "question": "Experience with Qt Framework?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 1,
+    "jobs": [
+      " @ Minebea Mitsumi Technology Center India"
+    ]
+  },
+  "what is your official notice period": {
+    "question": "What is your official Notice Period?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Minebea Mitsumi Technology Center India"
+    ]
+  },
+  "how many years of work experience do you have with pyside": {
+    "question": "How many years of work experience do you have with PySide?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Minebea Mitsumi Technology Center India"
+    ]
+  },
+  "how many years of work experience do you have with pyqt": {
+    "question": "How many years of work experience do you have with PyQt?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Minebea Mitsumi Technology Center India"
+    ]
+  },
+  "what is your current location": {
+    "question": "What is your current location?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 6,
+    "jobs": [
+      " @ Jobgether",
+      "QA Automation Engineer @ Jobgether",
+      "QA Engineer @ Jobgether"
+    ]
+  },
+  "what is your notice period in days if available immediately mentio 0": {
+    "question": "What is your notice period in days (max notice period acceptable is 45 days)? if available immediately mentio 0",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Randstad Enterprise"
+    ]
+  },
+  "have you worked with physical android devices connected via adb usb hubs": {
+    "question": "Have you worked with physical Android devices connected via ADB/USB hubs (not just emulators or cloud tools like BrowserStack)?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ TRADING CAFE INDIA",
+      "Android Automation Engineer : Physical Device Lab & Workflow Automation @ TRADING CAFE INDIA"
+    ]
+  },
+  "have you previously configured device level proxies on android devices": {
+    "question": "Have you previously configured device-level proxies (SOCKS5/HTTP/4G mobile proxies) on Android devices?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ TRADING CAFE INDIA",
+      "Android Automation Engineer : Physical Device Lab & Workflow Automation @ TRADING CAFE INDIA"
+    ]
+  },
+  "have you used adb to control 10 physical android phones connected simultaneously via usb hubs": {
+    "question": "Have you used ADB to control 10+ physical Android phones connected simultaneously via USB hubs (not emulators or BrowserStack)?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ TRADING CAFE INDIA",
+      "Android Automation Engineer : Physical Device Lab & Workflow Automation @ TRADING CAFE INDIA"
+    ]
+  },
+  "have you routed android app traffic through socks5 mobile proxies using tun2socks v2rayng clash or iptables to stop dns udp leaks": {
+    "question": "Have you routed Android app traffic through SOCKS5/mobile proxies using Tun2Socks, v2rayNG, Clash, or iptables to stop DNS/UDP leaks?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ TRADING CAFE INDIA",
+      "Android Automation Engineer : Physical Device Lab & Workflow Automation @ TRADING CAFE INDIA"
+    ]
+  },
+  "have you built android ui automation using uiautomator2 autojs or scrcpy without relying on appium": {
+    "question": "Have you built Android UI automation using UIAutomator2 (OpenATX), AutoJS, or scrcpy without relying on Appium?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ TRADING CAFE INDIA",
+      "Android Automation Engineer : Physical Device Lab & Workflow Automation @ TRADING CAFE INDIA"
+    ]
+  },
+  "have you rooted android devices or reset spoofed android ids for testing or multi account workflows": {
+    "question": "Have you rooted Android devices (Magisk/LSPosed) or reset/spoofed Android IDs (SSAID) for testing or multi-account workflows?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ TRADING CAFE INDIA",
+      "Android Automation Engineer : Physical Device Lab & Workflow Automation @ TRADING CAFE INDIA"
+    ]
+  },
+  "how many years of hands on experience do you have with python appium or uiautomator2": {
+    "question": "How many years of hands-on experience do you have with Python, Appium, or UIAutomator2 ?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      " @ TRADING CAFE INDIA",
+      "Android Automation Engineer : Physical Device Lab & Workflow Automation @ TRADING CAFE INDIA"
+    ]
+  },
+  "are you willing to relocate if you are in a different location than where the role is located": {
+    "question": "Are you willing to relocate if you are in a different location than where the role is located?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ NielsenIQ",
+      "diagnose 4499695539"
+    ]
+  },
+  "have you worked with nielsen in the past": {
+    "question": "Have you worked with Nielsen in the past ?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ NielsenIQ",
+      "diagnose 4499695539"
+    ]
+  },
+  "are you legally authorized to work in the country for which you are applying": {
+    "question": "Are you legally authorized to work in the country for which you are applying?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ NielsenIQ",
+      "diagnose 4499695539"
+    ]
+  },
+  "please enter your annual current ctc in inr": {
+    "question": "Please enter your Annual Current CTC in INR:",
+    "type": "select",
+    "options": [
+      "0 to 200000 INR",
+      "2,00,000 to 5,00,000 INR",
+      "5,00,000 to 8,00,000 INR",
+      "8,00,000 to 11,00,000 INR",
+      "11,00,000 to 15,00,000 INR",
+      "15,00,000 to 20,00,000 INR",
+      "20,00,000 to 25,00,000 INR",
+      "25,00,000 to 30,00,000 INR",
+      "30,00,000 to 35,00,000 INR",
+      "35,00,000 to 40,00,000 INR",
+      "40,00,000 to 45,00,000 INR",
+      "45,00,000 to 50,00,000 INR",
+      "50,00,000 to 60,00,000 INR",
+      "60,00,000 to 70,00,000 INR",
+      "70,00,000 to 80,00,000 INR",
+      "80,00,000 to 90,00,000 INR",
+      "90,00,000 to 100,00,000 INR"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ NielsenIQ",
+      "diagnose 4499695539"
+    ]
+  },
+  "please enter your annual expected ctc in inr": {
+    "question": "Please enter your Annual Expected CTC in INR:",
+    "type": "select",
+    "options": [
+      "0 to 200000 INR",
+      "2,00,000 to 5,00,000 INR",
+      "5,00,000 to 8,00,000 INR",
+      "8,00,000 to 11,00,000 INR",
+      "11,00,000 to 15,00,000 INR",
+      "15,00,000 to 20,00,000 INR",
+      "20,00,000 to 25,00,000 INR",
+      "25,00,000 to 30,00,000 INR",
+      "30,00,000 to 35,00,000 INR",
+      "35,00,000 to 40,00,000 INR",
+      "40,00,000 to 45,00,000 INR",
+      "45,00,000 to 50,00,000 INR",
+      "50,00,000 to 60,00,000 INR",
+      "60,00,000 to 70,00,000 INR",
+      "70,00,000 to 80,00,000 INR",
+      "80,00,000 to 90,00,000 INR",
+      "90,00,000 to 100,00,000 INR"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ NielsenIQ",
+      "diagnose 4499695539"
+    ]
+  },
+  "what type of degree did you graduate from": {
+    "question": "What type of Degree did you graduate from?",
+    "type": "select",
+    "options": [
+      "UG",
+      "PG",
+      "Diploma",
+      "Others"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ NielsenIQ",
+      "diagnose 4499695539"
+    ]
+  },
+  "please select your notice period with your current employer": {
+    "question": "Please select your notice period with your current Employer:",
+    "type": "select",
+    "options": [
+      "0 to 30 days",
+      "30 to 60 days",
+      "60 to 90 days"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ NielsenIQ",
+      "diagnose 4499695539"
+    ]
+  },
+  "please select your citizenship status": {
+    "question": "Please select your citizenship status:",
+    "type": "select",
+    "options": [
+      "Citizen (India)",
+      "Non Citizen (India)"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ NielsenIQ",
+      "diagnose 4499695539"
+    ]
+  },
+  "all applicants are invited to complete this section the information you provide will allow us to monitor the effectiveness of our policies and procedures and enable us to conform to equal opportunities legislation in providing this information you consent to the information given below to be used for monitoring the effectiveness of equal opportunities policies": {
+    "question": "All applicants are invited to complete this section. The information you provide will allow us to monitor the effectiveness of our policies and procedures, and enable us to conform to equal opportunities legislation. In providing this information, you consent to the information given below to be used for monitoring the effectiveness of equal opportunities policies.",
+    "type": "select",
+    "options": [
+      "Male",
+      "Female",
+      "Transgender",
+      "I do not wish to answer"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      " @ NielsenIQ",
+      "diagnose 4499695539"
+    ]
+  },
+  "how many years of work experience do you have with xpath": {
+    "question": "How many years of work experience do you have with XPath?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Talent Basket"
+    ]
+  },
+  "if selected when can you able to join": {
+    "question": "If selected, when can you able to join(specify in days)?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Talent Basket"
+    ]
+  },
+  "do you have hands on experience with playwright automation testing": {
+    "question": "Do you have hands-on experience with Playwright Automation Testing?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ ERP Logic Israel, SAP Partner"
+    ]
+  },
+  "what is your notice period please mention in days": {
+    "question": "What is your notice period? Please mention in days.",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ ERP Logic Israel, SAP Partner"
+    ]
+  },
+  "how many years of experience do you have in sap datasphere testing sap bw 4hana": {
+    "question": "How many years of experience do you have in SAP Datasphere Testing / SAP BW/4HANA?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ ERP Logic Israel, SAP Partner"
+    ]
+  },
+  "how many years of experience do you have in etl testing and advanced sql": {
+    "question": "How many years of experience do you have in ETL Testing and Advanced SQL?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ ERP Logic Israel, SAP Partner"
+    ]
+  },
+  "how many years of hands on experience do you have in python automation": {
+    "question": "How many years of hands-on experience do you have in Python Automation?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ ERP Logic Israel, SAP Partner"
+    ]
+  },
+  "are you comfortable working out of financial district hyderabad": {
+    "question": "Are you comfortable working out of Financial District Hyderabad?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Altrus AI"
+    ]
+  },
+  "in how many days can you join if we go ahead": {
+    "question": "In how many days can you join if we go ahead?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Altrus AI"
+    ]
+  },
+  "how many years of work experience do you have with cards": {
+    "question": "How many years of work experience do you have with Cards?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Lorven Technologies Inc."
+    ]
+  },
+  "this is a work from office profile are you applying for delhi ncr location": {
+    "question": "This is a work from office profile. Are you applying for Delhi/NCR Location?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Keen & Able Computers Pvt Ltd"
+    ]
+  },
+  "if already employed pls mention your current salary": {
+    "question": "If already employed, pls mention your current salary (monthly)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      " @ Keen & Able Computers Pvt Ltd"
+    ]
+  },
+  "i identify my gender as": {
+    "question": "I identify my gender as:",
+    "type": "radio",
+    "options": [
+      "Female",
+      "Male",
+      "Non-binary / third gender (Inclusive of bigender, agender, androgynous, gender fluid, gender non-conforming)",
+      "I prefer to self describe",
+      "I don't wish to answer"
+    ],
+    "answer": "",
+    "seen": 8,
+    "jobs": [
+      "probe",
+      "Software Developer in Test @ Ivanti",
+      "diagnose 4498315272"
+    ]
+  },
+  "i have a disability": {
+    "question": "I have a disability:",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No",
+      "I don't wish to answer"
+    ],
+    "answer": "",
+    "seen": 8,
+    "jobs": [
+      "probe",
+      "Software Developer in Test @ Ivanti",
+      "diagnose 4498315272"
+    ]
+  },
+  "i am neuro diverse": {
+    "question": "I am Neuro diverse:",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No",
+      "I don't wish to answer"
+    ],
+    "answer": "",
+    "seen": 8,
+    "jobs": [
+      "probe",
+      "Software Developer in Test @ Ivanti",
+      "diagnose 4498315272"
+    ]
+  },
+  "date of birth": {
+    "question": "Date Of Birth",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting"
+    ]
+  },
+  "availability notice": {
+    "question": "Availability/Notice",
+    "type": "select",
+    "options": [
+      "Immediate",
+      "Less than 1 month",
+      "1 month",
+      "More than 1 month"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting"
+    ]
+  },
+  "nationality": {
+    "question": "Nationality",
+    "type": "select",
+    "options": [
+      "Afghanistan",
+      "Albania",
+      "Algeria",
+      "American Samoa",
+      "Andorra",
+      "Angola",
+      "Anguilla",
+      "Antarctica",
+      "Antigua and Barbuda",
+      "Argentina",
+      "Armenia",
+      "Aruban",
+      "Australia",
+      "Austria",
+      "Azerbaijan",
+      "Bahamas",
+      "Bahrain",
+      "Bangladesh",
+      "Barbados",
+      "Belarus",
+      "Belgium (Dutch)",
+      "Belgium (French)",
+      "Belize",
+      "Benin",
+      "Bermuda",
+      "Bhutan",
+      "Bolivia",
+      "Bosnia and Herzegovina",
+      "Botswana",
+      "Bouvet Island",
+      "Brazil",
+      "British Indian Ocean Territory",
+      "British Virgin Islands",
+      "Brunei",
+      "Bulgaria",
+      "Burkina Faso",
+      "Burundi",
+      "Cambodia",
+      "Cameroon",
+      "Canada(English)",
+      "Canada(French)",
+      "Cape Verde",
+      "Cayman Islands",
+      "Central African Republic",
+      "Chad",
+      "Chile",
+      "China",
+      "Christmas Island",
+      "Cocos Islands",
+      "Colombia",
+      "Comoros",
+      "Congo",
+      "Cook Islands",
+      "Costa Rica",
+      "Croatia",
+      "Cuba",
+      "Cyprus",
+      "Czech Republic",
+      "Cote d'Ivoire",
+      "Denmark",
+      "Djibouti",
+      "Dominica",
+      "Dominican Republic",
+      "Ecuador",
+      "Egypt",
+      "El Salvador",
+      "Equatorial Guinea",
+      "Eritrea",
+      "Estonia",
+      "Ethiopia",
+      "Falkland Islands",
+      "Faroe Islands",
+      "Fiji",
+      "Finland",
+      "France",
+      "French Guiana",
+      "French Polynesia",
+      "French Southern Territories",
+      "Gabon",
+      "Gambia",
+      "Georgia",
+      "Germany",
+      "Ghana",
+      "Gibraltar",
+      "Greece",
+      "Greenland",
+      "Grenada",
+      "Guadeloupe",
+      "Guam",
+      "Guatemala",
+      "Guernsey",
+      "Guinea",
+      "GuineaBissau",
+      "Guyana",
+      "Haiti",
+      "Heard Island and McDonald Islands",
+      "Honduras",
+      "Hong Kong",
+      "Hungary",
+      "Iceland",
+      "India",
+      "Indonesia",
+      "Iran",
+      "Iraq",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Jamaica",
+      "Japan",
+      "Jersey",
+      "Jordan",
+      "Kazakhstan",
+      "Kenya",
+      "Kiribati",
+      "Kuwait",
+      "Kyrgyzstan",
+      "Laos",
+      "Latvia",
+      "Lebanon",
+      "Lesotho",
+      "Liberia",
+      "Libya",
+      "Liechtenstein",
+      "Lithuania",
+      "Luxembourg(French)",
+      "Luxembourg(German)",
+      "Macao",
+      "North Macedonia",
+      "Madagascar",
+      "Malawi",
+      "Malaysia",
+      "Maldives",
+      "Mali",
+      "Malta",
+      "Marshall Islands",
+      "Martinique",
+      "Mauritania",
+      "Mauritius",
+      "Mayotte",
+      "Mexico",
+      "Micronesia",
+      "Moldova",
+      "Monaco",
+      "Mongolia",
+      "Montenegro",
+      "Montserrat",
+      "Morocco",
+      "Mozambique",
+      "Myanmar",
+      "Namibia",
+      "Nauru",
+      "Nepal",
+      "Netherlands",
+      "Netherlands Antilles",
+      "New Caledonia",
+      "New Zealand",
+      "Nicaragua",
+      "Niger",
+      "Nigeria",
+      "Niue",
+      "Norfolk Island",
+      "North Korea",
+      "Northern Mariana Islands",
+      "Norway",
+      "Oman",
+      "Pakistan",
+      "Palau",
+      "Palestine",
+      "Panama",
+      "Papua New Guinea",
+      "Paraguay",
+      "Peru",
+      "Philippines",
+      "Pitcairn",
+      "Poland",
+      "Portugal",
+      "Puerto Rico",
+      "Qatar",
+      "Reunion",
+      "Romania",
+      "Russia",
+      "Rwanda",
+      "Saint Helena",
+      "Saint Kitts and Nevis",
+      "Saint Lucia",
+      "Saint Pierre and Miquelon",
+      "Saint Vincent and the Grenadines",
+      "Samoa",
+      "San Marino",
+      "Sao Tome and Principe",
+      "Saudi Arabia",
+      "Senegal",
+      "Serbia",
+      "Serbia and Montenegro",
+      "Seychelles",
+      "Sierra Leone",
+      "Singapore",
+      "Slovakia",
+      "Slovenia",
+      "Solomon Islands",
+      "Somalia",
+      "South Africa",
+      "South Georgia and the South Sandwich Islands",
+      "South Korea",
+      "Spain",
+      "Sri Lanka",
+      "Sudan",
+      "Suriname",
+      "Svalbard and Jan Mayen",
+      "Swaziland",
+      "Sweden",
+      "Switzerland",
+      "Syria",
+      "Taiwan",
+      "Tajikistan",
+      "Tanzania",
+      "Thailand",
+      "The Democratic Republic of Congo",
+      "Timor-Leste",
+      "Togo",
+      "Tokelau",
+      "Tonga",
+      "Trinidad and Tobago",
+      "Tunisia",
+      "Turkey",
+      "Turkmenistan",
+      "Turks and Caicos Islands",
+      "Tuvalu",
+      "Virgin Islands",
+      "Uganda",
+      "Ukraine",
+      "United Arab Emirates",
+      "United Kingdom",
+      "United States",
+      "United States Minor Outlying Islands",
+      "Uruguay",
+      "Uzbekistan",
+      "Vanuatu",
+      "Vatican",
+      "Venezuela",
+      "Vietnam",
+      "Wallis and Futuna",
+      "Western Sahara",
+      "Yemen",
+      "Zambia",
+      "Zimbabwe",
+      "Aland Islands"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting"
+    ]
+  },
+  "street": {
+    "question": "Street",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting",
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "zip postal code": {
+    "question": "Zip/Postal Code",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting"
+    ]
+  },
+  "city": {
+    "question": "City",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 5,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting",
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd.",
+      "QA Engineer(Central Team) @ PlaySimple Games"
+    ]
+  },
+  "country": {
+    "question": "Country",
+    "type": "text",
+    "options": [
+      "AFGHANISTAN",
+      "ALAND ISLANDS",
+      "ALBANIA",
+      "ALGERIA",
+      "AMERICAN SAMOA",
+      "ANDORRA",
+      "ANGOLA",
+      "ANGUILLA",
+      "ANTARCTICA",
+      "ANTIGUA AND BARBUDA",
+      "ARGENTINA",
+      "ARMENIA",
+      "ARUBA",
+      "AUSTRALIA",
+      "AUSTRIA",
+      "AZERBAIJAN",
+      "BAHAMAS",
+      "BAHRAIN",
+      "BANGLADESH",
+      "BARBADOS",
+      "BELARUS",
+      "BELGIUM",
+      "BELIZE",
+      "BENIN",
+      "BERMUDA",
+      "BHUTAN",
+      "BOLIVIA",
+      "BOSNIA AND HERZEGOVINA",
+      "BOTSWANA",
+      "BOUVET ISLAND",
+      "BRAZIL",
+      "BRITISH INDIAN OCEAN TERRITORY",
+      "BRUNEI DARUSSALAM",
+      "BULGARIA",
+      "BURKINA FASO",
+      "BURUNDI",
+      "CAMBODIA",
+      "CAMEROON",
+      "CANADA",
+      "CAPE VERDE",
+      "CAYMAN ISLANDS",
+      "CENTRAL AFRICAN REPUBLIC",
+      "CHAD",
+      "CHILE",
+      "CHINA",
+      "CHRISTMAS ISLAND",
+      "COCOS (KEELING) ISLANDS",
+      "COLOMBIA",
+      "COMOROS",
+      "CONGO",
+      "CONGO, THE DEMOCRATIC REPUBLIC OF THE",
+      "COOK ISLANDS",
+      "COSTA RICA",
+      "COTE D'IVOIRE",
+      "CROATIA",
+      "CUBA",
+      "CYPRUS",
+      "CZECH REPUBLIC",
+      "DENMARK",
+      "DJIBOUTI",
+      "DOMINICA",
+      "DOMINICAN REPUBLIC",
+      "ECUADOR",
+      "EGYPT",
+      "EL SALVADOR",
+      "EQUATORIAL GUINEA",
+      "ERITREA",
+      "ESTONIA",
+      "ETHIOPIA",
+      "FALKLAND ISLANDS (MALVINAS)",
+      "FAROE ISLANDS",
+      "FIJI",
+      "FINLAND",
+      "FRANCE",
+      "FRENCH GUIANA",
+      "FRENCH POLYNESIA",
+      "FRENCH SOUTHERN TERRITORIES",
+      "GABON",
+      "GAMBIA",
+      "GEORGIA",
+      "GERMANY",
+      "GHANA",
+      "GIBRALTAR",
+      "GREECE",
+      "GREENLAND",
+      "GRENADA",
+      "GUADELOUPE",
+      "GUAM",
+      "GUATEMALA",
+      "GUERNSEY",
+      "GUINEA",
+      "GUINEA-BISSAU",
+      "GUYANA",
+      "HAITI",
+      "HEARD ISLAND AND MCDONALD ISLANDS",
+      "HOLY SEE (VATICAN CITY STATE)",
+      "HONDURAS",
+      "HONG KONG",
+      "HUNGARY",
+      "ICELAND",
+      "INDIA",
+      "INDONESIA",
+      "IRAN, ISLAMIC REPUBLIC OF",
+      "IRAQ",
+      "IRELAND",
+      "ISLE OF MAN",
+      "ISRAEL",
+      "ITALY",
+      "JAMAICA",
+      "JAPAN",
+      "JERSEY",
+      "JORDAN",
+      "KAZAKHSTAN",
+      "KENYA",
+      "KIRIBATI",
+      "KOREA, DEMOCRATIC PEOPLE'S REPUBLIC OF",
+      "KOREA, REPUBLIC OF",
+      "KUWAIT",
+      "KYRGYZSTAN",
+      "LAO PEOPLE'S DEMOCRATIC REPUBLIC",
+      "LATVIA",
+      "LEBANON",
+      "LESOTHO",
+      "LIBERIA",
+      "LIBYAN ARAB JAMAHIRIYA",
+      "LIECHTENSTEIN",
+      "LITHUANIA",
+      "LUXEMBOURG",
+      "MACAO",
+      "MACEDONIA, THE FORMER YUGOSLAV REPUBLIC OF",
+      "MADAGASCAR",
+      "MALAWI",
+      "MALAYSIA",
+      "MALDIVES",
+      "MALI",
+      "MALTA",
+      "MARSHALL ISLANDS",
+      "MARTINIQUE",
+      "MAURITANIA",
+      "MAURITIUS",
+      "MAYOTTE",
+      "MEXICO",
+      "MICRONESIA, FEDERATED STATES OF",
+      "MOLDOVA, REPUBLIC OF",
+      "MONACO",
+      "MONGOLIA",
+      "MONTSERRAT",
+      "MOROCCO",
+      "MOZAMBIQUE",
+      "MYANMAR",
+      "NAMIBIA",
+      "NAURU",
+      "NEPAL",
+      "NETHERLANDS",
+      "NETHERLANDS ANTILLES",
+      "NEW CALEDONIA",
+      "NEW ZEALAND",
+      "NICARAGUA",
+      "NIGER",
+      "NIGERIA",
+      "NIUE",
+      "NORFOLK ISLAND",
+      "NORTHERN MARIANA ISLANDS",
+      "NORWAY",
+      "OMAN",
+      "PAKISTAN",
+      "PALAU",
+      "PALESTINIAN TERRITORY, OCCUPIED",
+      "PANAMA",
+      "PAPUA NEW GUINEA",
+      "PARAGUAY",
+      "PERU",
+      "PHILIPPINES",
+      "PITCAIRN",
+      "POLAND",
+      "PORTUGAL",
+      "PUERTO RICO",
+      "QATAR",
+      "REUNION",
+      "ROMANIA",
+      "RUSSIAN FEDERATION",
+      "RWANDA",
+      "SAINT HELENA",
+      "SAINT KITTS AND NEVIS",
+      "SAINT LUCIA",
+      "SAINT PIERRE AND MIQUELON",
+      "SAINT VINCENT AND THE GRENADINES",
+      "SAMOA",
+      "SAN MARINO",
+      "SAO TOME AND PRINCIPE",
+      "SAUDI ARABIA",
+      "SENEGAL",
+      "SERBIA AND MONTENEGRO",
+      "SEYCHELLES",
+      "SIERRA LEONE",
+      "SINGAPORE",
+      "SLOVAKIA",
+      "SLOVENIA",
+      "SOLOMON ISLANDS",
+      "SOMALIA",
+      "SOUTH AFRICA",
+      "SOUTH GEORGIA AND THE SOUTH SANDWICH ISLANDS",
+      "SPAIN",
+      "SRI LANKA",
+      "SUDAN",
+      "SURINAME",
+      "SVALBARD AND JAN MAYEN",
+      "SWAZILAND",
+      "SWEDEN",
+      "SWITZERLAND",
+      "SYRIAN ARAB REPUBLIC",
+      "TAIWAN, PROVINCE OF CHINA",
+      "TAJIKISTAN",
+      "TANZANIA, UNITED REPUBLIC OF",
+      "THAILAND",
+      "TIMOR-LESTE",
+      "TOGO",
+      "TOKELAU",
+      "TONGA",
+      "TRINIDAD AND TOBAGO",
+      "TUNISIA",
+      "TURKEY",
+      "TURKMENISTAN",
+      "TURKS AND CAICOS ISLANDS",
+      "TUVALU",
+      "UGANDA",
+      "UKRAINE",
+      "UNITED ARAB EMIRATES",
+      "UNITED KINGDOM",
+      "UNITED STATES",
+      "UNITED STATES MINOR OUTLYING ISLANDS",
+      "URUGUAY",
+      "UZBEKISTAN",
+      "VANUATU",
+      "VENEZUELA",
+      "VIET NAM",
+      "VIRGIN ISLANDS, BRITISH",
+      "VIRGIN ISLANDS, U.S.",
+      "WALLIS AND FUTUNA",
+      "WESTERN SAHARA",
+      "YEMEN",
+      "ZAMBIA",
+      "ZIMBABWE"
+    ],
+    "answer": "",
+    "seen": 12,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting",
+      "Quality Assurance Analyst, Application Engineering @ Ryan",
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "state province": {
+    "question": "State/Province",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting",
+      "Team Lead, Builder Developer III @ ECI Software Solutions"
+    ]
+  },
+  "current job title": {
+    "question": "Current Job Title",
+    "type": "select",
+    "options": [
+      "Fresher",
+      "Project-Lead",
+      "Project-Manager"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting"
+    ]
+  },
+  "skill set": {
+    "question": "Skill Set",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting",
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "experience in years": {
+    "question": "Experience in Years",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting"
+    ]
+  },
+  "linkedin": {
+    "question": "LinkedIn",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 3,
+    "jobs": [
+      "Test Architect @ GeekSoft Consulting",
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd.",
+      "QA Engineer(Central Team) @ PlaySimple Games"
+    ]
+  },
+  "ivanti has my consent to collect store and process my data for the purpose of considering me for employment and for up to 365 days thereafter": {
+    "question": "Ivanti has my consent to collect, store, and process my data for the purpose of considering me for employment, and for up to 365 days thereafter.",
+    "type": "radio",
+    "options": [
+      "Yes"
+    ],
+    "answer": "",
+    "seen": 8,
+    "jobs": [
+      "probe",
+      "diagnose 4498315272",
+      "Software Developer in Test @ Ivanti"
+    ]
+  },
+  "i hereby declare that the information provided regarding my citizenship status is true complete and accurate i acknowledge that this information is required for determining statutory contributions and eligibility under the employees provident fund laws applicable in india i understand and agree that epf applicability may vary based on my citizenship classification including treatment as an international worker for non indian passport holders under epf laws i am responsible for notifying the company of any changes to my citizenship or residency status during employment providing incorrect or misleading information may result in withdrawal of the employment offer or lead to disciplinary action per company policy": {
+    "question": "I hereby declare that the information provided regarding my citizenship status is true, complete, and accurate. I acknowledge that this information is required for determining statutory contributions and eligibility under the Employees’ Provident Fund (EPF) laws applicable in India. I understand and agree that: EPF applicability may vary based on my citizenship classification, including treatment as an International Worker for non-Indian passport holders under EPF laws. I am responsible for notifying the company of any changes to my citizenship or residency status during employment. Providing incorrect or misleading information may result in withdrawal of the employment offer or lead to disciplinary action per company policy.",
+    "type": "radio",
+    "options": [
+      "Yes"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "diagnose 4499695539"
+    ]
+  },
+  "you declare that you have read and understand the privacy notice of nielseniq": {
+    "question": "You declare that you have read and understand the privacy notice of NielsenIQ.",
+    "type": "radio",
+    "options": [
+      "Yes"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "diagnose 4499695539"
+    ]
+  },
+  "middle name": {
+    "question": "Middle name",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "Quality Assurance Analyst, Application Engineering @ Ryan",
+      "Senior Engineer - Full Stack @ Ryan"
+    ]
+  },
+  "postal code": {
+    "question": "Postal code",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 7,
+    "jobs": [
+      "Quality Assurance Analyst, Application Engineering @ Ryan",
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd.",
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "phone country code": {
+    "question": "Phone country code",
+    "type": "select",
+    "options": [
+      "United States of America (+1)",
+      "Canada (+1)",
+      "Algeria (+213)",
+      "Argentina (+54)",
+      "Australia (+61)",
+      "Austria (+43)",
+      "South Africa (+27)",
+      "Italy (+39)",
+      "Japan (+81)",
+      "Korea, Republic of (+82)",
+      "Lebanon (+961)",
+      "Luxembourg (+352)",
+      "Morocco (+212)",
+      "Mexico (+52)",
+      "Malaysia (+60)",
+      "Netherlands (+31)",
+      "New Zealand (+64)",
+      "Philippines (+63)",
+      "Poland (+48)",
+      "Venezuela (+58)",
+      "Taiwan (+886)",
+      "Sweden (+46)",
+      "Singapore (+65)",
+      "Saudi Arabia (+966)",
+      "Kazakhstan (+7)",
+      "Qatar (+974)",
+      "Portugal (+351)",
+      "Korea, Democratic People's Republic of (+850)",
+      "Israel (+972)",
+      "Ireland (+353)",
+      "India (+91)",
+      "Hungary (+36)",
+      "Hong Kong (+852)",
+      "Greece (+30)",
+      "United Kingdom (+44)",
+      "France (+33)",
+      "Finland (+358)",
+      "Spain (+34)",
+      "Egypt (+20)",
+      "Denmark (+45)",
+      "Germany (+49)",
+      "Costa Rica (+506)",
+      "China (+86)",
+      "Chile (+56)",
+      "Switzerland (+41)",
+      "Brazil (+55)",
+      "Belgium (+32)",
+      "United Arab Emirates (+971)",
+      "Angola (+244)",
+      "Belize (+501)",
+      "Bermuda (+1)",
+      "Colombia (+57)",
+      "Côte d'Ivoire (+225)",
+      "Czechia (+420)",
+      "Ecuador (+593)",
+      "Estonia (+372)",
+      "Indonesia (+62)",
+      "Jamaica (+1)",
+      "Latvia (+371)",
+      "Liechtenstein (+423)",
+      "Lithuania (+370)",
+      "Malta (+356)",
+      "Mozambique (+258)",
+      "Norway (+47)",
+      "Pakistan (+92)",
+      "Puerto Rico (+1)",
+      "Romania (+40)",
+      "Slovakia (+421)",
+      "Türkiye (+90)",
+      "Dominican Republic (+1)",
+      "El Salvador (+503)",
+      "Guatemala (+502)",
+      "Honduras (+504)",
+      "Nicaragua (+505)",
+      "Panama (+507)",
+      "Peru (+51)",
+      "Thailand (+66)",
+      "Ukraine (+380)",
+      "Albania (+355)",
+      "Bulgaria (+359)",
+      "Croatia (+385)",
+      "Jordan (+962)",
+      "Kenya (+254)",
+      "Kuwait (+965)",
+      "Mauritius (+230)",
+      "Nepal (+977)",
+      "Serbia (+381)",
+      "Syria (+963)",
+      "Iceland (+354)",
+      "Bahrain (+973)",
+      "Uruguay (+598)",
+      "Afghanistan (+93)",
+      "Armenia (+374)",
+      "Azerbaijan (+994)",
+      "Bahamas (+1)",
+      "Bangladesh (+880)",
+      "Barbados (+1)",
+      "Belarus (+375)",
+      "Bolivia (+591)",
+      "Botswana (+267)",
+      "Burundi (+257)",
+      "Cambodia (+855)",
+      "Chad (+235)",
+      "Congo (+242)",
+      "Congo, Democratic Republic of the (+243)",
+      "Cyprus (+357)",
+      "Ethiopia (+251)",
+      "Georgia (+995)",
+      "Ghana (+233)",
+      "Guyana (+592)",
+      "Haiti (+509)",
+      "Iran (+98)",
+      "Iraq (+964)",
+      "Kyrgyzstan (+996)",
+      "Laos (+856)",
+      "Libya (+218)",
+      "North Macedonia (+389)",
+      "Madagascar (+261)",
+      "Malawi (+265)",
+      "Mali (+223)",
+      "Mauritania (+222)",
+      "Moldova (+373)",
+      "Mongolia (+976)",
+      "Namibia (+264)",
+      "Nigeria (+234)",
+      "Papua New Guinea (+675)",
+      "Paraguay (+595)",
+      "Rwanda (+250)",
+      "Senegal (+221)",
+      "Slovenia (+386)",
+      "Sri Lanka (+94)",
+      "Sudan (+249)",
+      "Tajikistan (+992)",
+      "Tanzania (+255)",
+      "Trinidad and Tobago (+1)",
+      "Tunisia (+216)",
+      "Turkmenistan (+993)",
+      "Uganda (+256)",
+      "Uzbekistan (+998)",
+      "Vietnam (+84)",
+      "Zambia (+260)",
+      "Zimbabwe (+263)",
+      "Russian Federation (+7)",
+      "Greenland (+299)",
+      "Brunei (+673)",
+      "Niger (+227)",
+      "Cameroon (+237)",
+      "Guinea (+224)",
+      "Liberia (+231)",
+      "Sierra Leone (+232)",
+      "Bosnia and Herzegovina (+387)",
+      "Montenegro (+382)",
+      "Lesotho (+266)",
+      "Oman (+968)",
+      "Yemen (+967)",
+      "Eswatini (+268)",
+      "Comoros (+269)",
+      "Dominica (+1)",
+      "Fiji (+679)",
+      "Grenada (+1)",
+      "Maldives (+960)",
+      "Nauru (+674)",
+      "Palau (+680)",
+      "Saint Kitts and Nevis (+1)",
+      "Saint Lucia (+1)",
+      "Benin (+229)",
+      "Burkina Faso (+226)",
+      "Central African Republic (+236)",
+      "Djibouti (+253)",
+      "Eritrea (+291)",
+      "Gabon (+241)",
+      "Guinea-Bissau (+245)",
+      "Somalia (+252)",
+      "Antigua and Barbuda (+1)",
+      "Togo (+228)",
+      "Andorra (+376)",
+      "Bhutan (+975)",
+      "Cabo Verde (+238)",
+      "Equatorial Guinea (+240)",
+      "Gambia (+220)",
+      "Kiribati (+686)",
+      "Marshall Islands (+692)",
+      "Micronesia, Federated States of (+691)",
+      "Monaco (+377)",
+      "Myanmar (+95)",
+      "Saint Vincent and the Grenadines (+1)",
+      "Samoa (+685)",
+      "San Marino (+378)",
+      "Sao Tome and Principe (+239)",
+      "Seychelles (+248)",
+      "Solomon Islands (+677)",
+      "Suriname (+597)",
+      "Timor-Leste (+670)",
+      "Tonga (+676)",
+      "Tuvalu (+688)",
+      "Vanuatu (+678)",
+      "Macao (+853)",
+      "Guernsey (+44)",
+      "Cuba (+53)",
+      "Anguilla (+1)",
+      "Aruba (+297)",
+      "British Virgin Islands (+1)",
+      "Cayman Islands (+1)",
+      "French Guiana (+594)",
+      "Guam (+1)",
+      "Jersey (+44)",
+      "Curaçao (+599)",
+      "Turks and Caicos Islands (+1)",
+      "Western Sahara (+212)",
+      "New Caledonia (+687)",
+      "Reunion (+262)",
+      "Guadeloupe (+590)",
+      "Martinique (+596)",
+      "State of Palestine (+970)",
+      "French Polynesia (+689)",
+      "South Sudan (+211)",
+      "Sint Maarten (+1)",
+      "Isle of Man (+44)",
+      "Kosovo (+386)",
+      "Kosovo (+381)",
+      "Kosovo (+377)",
+      "Gibraltar (+350)",
+      "Northern Mariana Islands (+1)",
+      "U. S. Virgin Islands (+1)",
+      "American Samoa (+1)",
+      "Falkland Islands (+500)",
+      "Holy See (Vatican City State) (+39)",
+      "British Indian Ocean Territory (+246)",
+      "Faroe Islands (+298)",
+      "United States Minor Outlying Islands (+1)",
+      "Cook Islands (+682)",
+      "Montserrat (+1)",
+      "Wallis and Futuna (+681)",
+      "Svalbard and Jan Mayen (+47)",
+      "Pitcairn Islands (+64)",
+      "Bonaire, Sint Eustatius, and Saba (+599)",
+      "Christmas Island (+61)",
+      "Åland Islands (+358)",
+      "Niue (+683)",
+      "Cocos (Keeling) Islands (+61)",
+      "Mayotte (+262)",
+      "Saint Pierre and Miquelon (+508)",
+      "Tokelau (+690)",
+      "Norfolk Island (+672)",
+      "Saint Barthelemy (+590)",
+      "Saint Helena, Ascension and Tristan da Cunha (+247)",
+      "Saint Helena, Ascension and Tristan da Cunha (+290)",
+      "Saint Martin (+590)",
+      "Kosovo (+383)"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "Quality Assurance Analyst, Application Engineering @ Ryan",
+      "Senior Engineer - Full Stack @ Ryan"
+    ]
+  },
+  "mobile phone number": {
+    "question": "Mobile phone number",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 5,
+    "jobs": [
+      "Quality Assurance Analyst, Application Engineering @ Ryan",
+      "Senior Engineer - Full Stack @ Ryan",
+      "Team Lead, Builder Developer III @ ECI Software Solutions"
+    ]
+  },
+  "please enter your full name": {
+    "question": "Please enter your full name.",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "how many years of professional experience do you have": {
+    "question": "How many years of professional experience do you have?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "how many years of experience do you have in the role you re applying for": {
+    "question": "How many years of experience do you have in the role you're applying for (e.g., Development, Project Management, QA, etc.)?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "please specify your highest completed degree": {
+    "question": "Please specify your highest completed degree (e.g., B.Tech, M.Tech, MBA, MCA, etc.).",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "where are you currently based": {
+    "question": "Where are you currently based?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "are you open to relocation or travel for work if yes please specify preferred cities and zones": {
+    "question": "Are you open to relocation or travel for work? If yes, please specify preferred cities and zones (e.g., South Bangalore, East Bangalore, etc.).",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "what will be your notice period": {
+    "question": "What will be your notice period?",
+    "type": "select",
+    "options": [
+      "Serving Notice Period",
+      "Immediate Joiner",
+      "30 Days",
+      "45 Days",
+      "60 Days",
+      "90 Days"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "if you are serving notice what will be your official last working day": {
+    "question": "If you are serving notice, what will be your official last working day?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "what is your current total annual compensation": {
+    "question": "What is your current total annual compensation (CTC)?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "what is your expected total annual compensation": {
+    "question": "What is your expected total annual compensation (CTC)?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "do you have any offer in hand": {
+    "question": "Do You Have Any Offer in Hand?",
+    "type": "select",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "have you managed teams before if yes what was the team size and structure": {
+    "question": "Have you managed teams before? If yes, what was the team size and structure?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "have you worked on both small scale and large scale projects products please provide examples": {
+    "question": "Have you worked on both small-scale and large-scale projects/products? Please provide examples.",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "which tools platforms or technologies are you proficient in": {
+    "question": "Which tools, platforms, or technologies are you proficient in? (e.g., Jira, GitHub, MS Project, AI tools, etc.)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "please list the primary technologies you ve worked with and mention any advanced or latest versions used": {
+    "question": "Please list the primary technologies you’ve worked with and mention any advanced or latest versions used (e.g., .NET 6, Angular 15, Python 3.11, etc.).",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "have you completed any relevant certifications or training programs please list them": {
+    "question": "Have you completed any relevant certifications or training programs? Please list them.",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "what is your primary reason for seeking a new opportunity": {
+    "question": "What is your primary reason for seeking a new opportunity?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "why do you want to join our company": {
+    "question": "Why Do You Want to Join Our Company?",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "how would you rate your communication and stakeholder engagement skills": {
+    "question": "How would you rate your communication and stakeholder engagement skills? (Scale of 1–5)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Tester (Selenium/Playwright) @ Eurofins",
+      "QA Automation Engineer @ Eurofins",
+      "QA Automation Tester @ Eurofins"
+    ]
+  },
+  "gender": {
+    "question": "Gender",
+    "type": "select",
+    "options": [
+      "Male",
+      "Female"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "marital status": {
+    "question": "Marital Status",
+    "type": "select",
+    "options": [
+      "Single",
+      "Married",
+      "Unmarried"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "prefered location city and state": {
+    "question": "Prefered Location City and State",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "province": {
+    "question": "Province",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "current salary": {
+    "question": "Current Salary",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "experience relevant to the job opening in years": {
+    "question": "Experience Relevant to the Job Opening in Years",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "expected monthly take home salary": {
+    "question": "Expected Monthly Take Home Salary",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "expected salary": {
+    "question": "Expected Salary",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "current monthly take home salaryy": {
+    "question": "Current Monthly Take Home Salaryy",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "curr co notice period as per appointment letter": {
+    "question": "Curr. co. Notice period as per appointment letter",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Jr. QA Engineer @ Spectra Technovision (India) Pvt. Ltd."
+    ]
+  },
+  "select your preferred work location": {
+    "question": "Select Your Preferred Work Location",
+    "type": "radio",
+    "options": [
+      "Bengaluru, Karnataka, India",
+      "Pune, Maharashtra, India"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Test Engineer @ CoreFlex Solutions Inc."
+    ]
+  },
+  "do you have the right to work in the country this role is posted in": {
+    "question": "Do you have the right to work in the country this role is posted in?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Development Engineer in Test - Platform @ StockX"
+    ]
+  },
+  "please select yes to receive text messages for recruiting purposes press stop to cancel standard msg data rates apply": {
+    "question": "Please select Yes to receive text messages for recruiting purposes. Press STOP to cancel. Standard msg/data rates apply.",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Development Engineer in Test - Platform @ StockX"
+    ]
+  },
+  "current ctc": {
+    "question": "Current CTC?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "Software Development Engineer in Test - Platform @ StockX",
+      "ATE Test Engineer @ SKaaS- Skills as a Service",
+      "Software Quality Assurance Specialist @ Rentesy"
+    ]
+  },
+  "ectc": {
+    "question": "ECTC?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Software Development Engineer in Test - Platform @ StockX",
+      "Python Developer @ Recro"
+    ]
+  },
+  "notice period": {
+    "question": "Notice Period?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Development Engineer in Test - Platform @ StockX"
+    ]
+  },
+  "current employer": {
+    "question": "Current Employer",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "QA Engineer(Central Team) @ PlaySimple Games"
+    ]
+  },
+  "photo": {
+    "question": "Photo",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "headline": {
+    "question": "Headline",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "summary": {
+    "question": "Summary",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "do you have software engineering experience writing debugging and maintaining code not only manual qa experience": {
+    "question": "Do you have software engineering experience writing, debugging, and maintaining code, not only manual QA experience?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "are you comfortable with significant india evening overlap with the us team currently around 6 pm midnight ist for engineering roles": {
+    "question": "Are you comfortable with significant India-evening overlap with the US team, currently around 6 PM–midnight IST for engineering roles?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "which test automation tools have you used in production": {
+    "question": "Which test automation tools have you used in production?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "describe an automated test system or qa framework you built or significantly improved what problem did it solve": {
+    "question": "Describe an automated test system or QA framework you built or significantly improved. What problem did it solve?",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "how do you determine whether a test actually proves the product works rather than only checking that the page loads or the api returns 200": {
+    "question": "How do you determine whether a test actually proves the product works, rather than only checking that the page loads or the API returns 200?",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "if an ai coding agent writes both the feature and the tests how would you independently verify that the feature is actually correct": {
+    "question": "If an AI coding agent writes both the feature and the tests, how would you independently verify that the feature is actually correct?",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "what is your notice period earliest start date": {
+    "question": "What is your notice period / earliest start date?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "what is your current compensation inr": {
+    "question": "What is your current compensation? [INR]",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "what is your expected compensation inr": {
+    "question": "What is your expected compensation? [INR]",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "AI-Native Software Engineer, QA Automation @ Zenara Health"
+    ]
+  },
+  "do you now or will you in future require sponsorship for continued work authorization": {
+    "question": "Do you now or will you in future require sponsorship for continued work authorization?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "are you under any post employment contractual or other restrictions that would prevent you from working in the proposed position": {
+    "question": "Are you under any post-employment, contractual or other restrictions that would prevent you from working in the proposed position?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "are you a current user of or have used in the past 12 months the connectwise suite of products": {
+    "question": "Are you a current user of, or have used in the past 12 months, the ConnectWise suite of products?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "have you been employed by a partner or customer of connectwise in the last 12 months": {
+    "question": "Have you been employed by a partner or customer of ConnectWise in the last 12 months?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "do you consent to the privacy policy privacy policy how you re protected": {
+    "question": "Do you consent to the privacy policy? Privacy Policy | How You're Protected (connectwise.com)",
+    "type": "radio",
+    "options": [
+      "Yes"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "preferred first name": {
+    "question": "Preferred First Name",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "address line 1": {
+    "question": "Address Line 1",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise",
+      "Team Lead, Builder Developer III @ ECI Software Solutions"
+    ]
+  },
+  "address line 2": {
+    "question": "Address Line 2",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "state": {
+    "question": "State",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "how did you hear about the opportunity": {
+    "question": "How did you hear about the opportunity?",
+    "type": "select",
+    "options": [
+      "Company Website",
+      "ConnectWise Opportunity- Internal Candidate",
+      "Colleague Referral",
+      "Collage Career Fair",
+      "Career Builder",
+      "Dice",
+      "LinkedIn",
+      "Glassdoor",
+      "Google",
+      "Recruiting/Staffing Agency",
+      "Indeed",
+      "Other Job Board",
+      "Word of Mouth",
+      "Grow with Google"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "were you referred by a current connectwise colleague if yes please provide the name": {
+    "question": "Were you referred by a current ConnectWise colleague? If yes, please provide the name.",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "please disclose your annual salary expectations": {
+    "question": "Please disclose your annual salary expectations.",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise"
+    ]
+  },
+  "website": {
+    "question": "Website",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "Software Test Engineer II-2 @ ConnectWise",
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "how many years of total experience do you have in qa automation": {
+    "question": "How many years of total experience do you have in QA Automation?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "QA Automation Engineer @ Linksoft Technologies"
+    ]
+  },
+  "how many years of hands on experience do you have with playwright": {
+    "question": "How many years of hands-on experience do you have with Playwright?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "QA Automation Engineer @ Linksoft Technologies"
+    ]
+  },
+  "how many years of hands on experience do you have with typescript for test automation": {
+    "question": "How many years of hands-on experience do you have with TypeScript for test automation?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "QA Automation Engineer @ Linksoft Technologies"
+    ]
+  },
+  "how many years of hands on experience do you have with mcp including mcp server development or integration with ai based applications": {
+    "question": "How many years of hands-on experience do you have with MCP (Model Context Protocol), including MCP server development or integration with AI-based applications?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "QA Automation Engineer @ Linksoft Technologies"
+    ]
+  },
+  "pls specify the no of days in joining from the date of application": {
+    "question": "Pls specify the no. of days in joining from the date of application?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "QA Automation Engineer @ Linksoft Technologies"
+    ]
+  },
+  "do you have experience in automating ai powered products and workflows": {
+    "question": "Do you have experience in automating AI-powered products and workflows?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Engineer @ JoVE"
+    ]
+  },
+  "how soon can you join": {
+    "question": "How soon can you join ? (in days)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Engineer @ JoVE"
+    ]
+  },
+  "what is your current fixed salary": {
+    "question": "What is your current fixed Salary ?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Engineer @ JoVE"
+    ]
+  },
+  "what is your salary expectations": {
+    "question": "What is your salary expectations?",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Engineer @ JoVE"
+    ]
+  },
+  "how many years of playright automation experience do you have": {
+    "question": "How many years of Playright automation experience do you have ?",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "QA Automation Engineer @ JoVE"
+    ]
+  },
+  "interested in food industry or food technology": {
+    "question": "Interested in Food industry or Food Technology ?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Quality Assurance Executive @ Organic Yug"
+    ]
+  },
+  "present job location is ahmedabad gujarat would it be comfortable for you": {
+    "question": "Present Job location is Ahmedabad Gujarat, Would it be comfortable for you ?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Quality Assurance Executive @ Organic Yug"
+    ]
+  },
+  "how many years of work experience do you have with communication": {
+    "question": "How many years of work experience do you have with Communication?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Quality Assurance Executive @ Organic Yug"
+    ]
+  },
+  "experience on eda simulation": {
+    "question": "Experience on EDA simulation ?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "ATE Test Engineer @ SKaaS- Skills as a Service"
+    ]
+  },
+  "experience in ate dft test engineer": {
+    "question": "Experience in ATE / DFT Test Engineer ?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "ATE Test Engineer @ SKaaS- Skills as a Service"
+    ]
+  },
+  "expected ctc": {
+    "question": "Expected CTC?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 3,
+    "jobs": [
+      "ATE Test Engineer @ SKaaS- Skills as a Service",
+      "Software Quality Assurance Specialist @ Rentesy"
+    ]
+  },
+  "do you hold a b e b tech or mca degree": {
+    "question": "Do you hold a B.E./B.Tech or MCA degree?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "VP - Head of Enterprise, Data & Integration Architecture and QE | Gurugram @ Talent Toppers"
+    ]
+  },
+  "have you designed and governed enterprise integration architecture": {
+    "question": "Have you designed and governed enterprise integration architecture (API gateway & catalogue, event-driven, ESB / IBM or AWS integration suite)?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "VP - Head of Enterprise, Data & Integration Architecture and QE | Gurugram @ Talent Toppers"
+    ]
+  },
+  "have you led a quality engineering testing coe including test automation strategy and tools": {
+    "question": "Have you led a Quality Engineering / Testing CoE including test automation strategy and tools?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "VP - Head of Enterprise, Data & Integration Architecture and QE | Gurugram @ Talent Toppers"
+    ]
+  },
+  "have you architected cloud native or hybrid cloud solutions on aws": {
+    "question": "Have you architected cloud-native or hybrid cloud solutions on AWS (serverless, containers)?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "VP - Head of Enterprise, Data & Integration Architecture and QE | Gurugram @ Talent Toppers"
+    ]
+  },
+  "have you architected production grade ai genai or real time data platform solutions": {
+    "question": "Have you architected production-grade AI/GenAI or real-time data platform solutions (e.g. RAG, agents, streaming)?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "VP - Head of Enterprise, Data & Integration Architecture and QE | Gurugram @ Talent Toppers"
+    ]
+  },
+  "do you have experience in the bfsi sector": {
+    "question": "Do you have experience in the BFSI sector (Insurance preferred)?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "VP - Head of Enterprise, Data & Integration Architecture and QE | Gurugram @ Talent Toppers"
+    ]
+  },
+  "how many years of total work experience do you have": {
+    "question": "How many years of total work experience do you have?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "VP - Head of Enterprise, Data & Integration Architecture and QE | Gurugram @ Talent Toppers"
+    ]
+  },
+  "how many years of experience do you have in enterprise integration architecture or quality engineering leadership roles": {
+    "question": "How many years of experience do you have in enterprise / integration architecture or quality engineering leadership roles?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "VP - Head of Enterprise, Data & Integration Architecture and QE | Gurugram @ Talent Toppers"
+    ]
+  },
+  "fine with f2f drive on thursday ie 10 dec": {
+    "question": "FINE WITH F2F DRIVE ON THURSDAY IE 10 DEC( Marathalli, all round will be completed on same day)",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Python Developer @ Recro"
+    ]
+  },
+  "ctc": {
+    "question": "CTC",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Python Developer @ Recro"
+    ]
+  },
+  "lwd": {
+    "question": "LWD",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Python Developer @ Recro"
+    ]
+  },
+  "education degree": {
+    "question": "Education Degree",
+    "type": "select",
+    "options": [
+      "Doctorate",
+      "Masters",
+      "Bachelors",
+      "Associates",
+      "High School",
+      "GED",
+      "Executive Masters",
+      "Vocational"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Senior Engineer - Full Stack @ Ryan"
+    ]
+  },
+  "education field of study": {
+    "question": "Education Field of Study",
+    "type": "select",
+    "options": [
+      "Canadian Studies",
+      "Clinical Psychology",
+      "Human Development",
+      "Human Resources Management",
+      "Illustration",
+      "Industrial Design",
+      "Industrial Engineering",
+      "Industrial Management",
+      "Industrial Psychology",
+      "Information Technology",
+      "Piano",
+      "Caribbean Studies",
+      "Cognitive Psychology",
+      "Communication Disorders",
+      "Communications Studies/Speech Communication and Rhetoric",
+      "Comparative Literature",
+      "Computer and Information Science",
+      "Computer Engineering",
+      "Computer Graphics",
+      "Computer Systems Analysis",
+      "Construction Management",
+      "Planetary Science",
+      "Plant Pathology",
+      "Playwriting and Screenwriting",
+      "Political Communication",
+      "Political Science",
+      "Portuguese",
+      "Pre-Dentistry",
+      "Pre-Law",
+      "Pre-Medicine",
+      "Pre-Optometry",
+      "Pre-Seminary",
+      "Accounting",
+      "Actuarial Science",
+      "Advertising",
+      "Aerospace Engineering",
+      "African Languages, Literatures, and Linguistics",
+      "African Studies",
+      "African-American Studies",
+      "Agricultural Business and Management",
+      "Agricultural Economics",
+      "Agricultural Education",
+      "Agricultural Journalism",
+      "Agricultural Mechanization",
+      "Agricultural Technology Management",
+      "Agricultural/Biological Engineering and Bioengineering",
+      "Agriculture",
+      "Agronomy and Crop Science",
+      "Air Traffic Control",
+      "American History",
+      "American Literature",
+      "American Sign Language",
+      "American Studies",
+      "Anatomy",
+      "Ancient Studies",
+      "Animal Behavior and Ethology",
+      "Animal Science",
+      "Animation and Special Effects",
+      "Anthropology",
+      "Applied Mathematics",
+      "Applied Physics",
+      "Aquaculture",
+      "Aquatic Biology",
+      "Arabic",
+      "Archeology",
+      "Architectural Engineering",
+      "Architectural History",
+      "Architecture",
+      "Art",
+      "Art Education",
+      "Art History",
+      "Art Therapy",
+      "Artificial Intelligence and Robotics",
+      "Asian-American Studies",
+      "Astronomy",
+      "Pre-Veterinary Medicine",
+      "Printmaking",
+      "Psychology",
+      "Public Administration",
+      "Public Health",
+      "Public Policy Analysis",
+      "Public Relations",
+      "Radio and Television",
+      "Radiologic Technology",
+      "Range Science and Management",
+      "Real Estate",
+      "Recording Arts Technology",
+      "Recreation Management",
+      "Rehabilitation Services",
+      "Religious Studies",
+      "Respiratory Therapy",
+      "Risk Management",
+      "Rural Sociology",
+      "Russian",
+      "Scandinavian Studies",
+      "Sculpture",
+      "Slavic Languages and Literatures",
+      "Social Psychology",
+      "Social Work",
+      "Sociology",
+      "Child Development",
+      "Interior Architecture",
+      "Interior Design",
+      "International Agriculture",
+      "International Business",
+      "International Relations",
+      "International Studies",
+      "Islamic Studies",
+      "Italian",
+      "Japanese",
+      "Soil ScienceTurfgrass Science",
+      "Sound Engineering",
+      "South Asian Studies",
+      "Southeast Asia Studies",
+      "Spanish",
+      "Special Education",
+      "Speech Pathology",
+      "Sport and Leisure Studies",
+      "Sports Management",
+      "Statistics",
+      "Surveying",
+      "Cell Biology",
+      "Ceramic Engineering",
+      "Ceramics",
+      "Chemical Engineering",
+      "Chemical Physics",
+      "Chemistry",
+      "Counseling",
+      "Crafts",
+      "Creative Writing",
+      "Criminal Science",
+      "Criminology",
+      "Culinary Arts",
+      "Dance",
+      "Data Processing",
+      "Dental Hygiene",
+      "Developmental Psychology",
+      "Diagnostic Medical Sonography",
+      "Dietetics",
+      "Digital Communications and Media/Multimedia",
+      "Drawing",
+      "Early Childhood Education",
+      "East Asian Studies",
+      "East European Studies",
+      "Ecology",
+      "Economics",
+      "Education",
+      "Education Administration",
+      "Education of the Deaf",
+      "Educational Psychology",
+      "Electrical Engineering",
+      "Elementary Education",
+      "Engineering Mechanics",
+      "Engineering Physics",
+      "English",
+      "English Composition",
+      "English Literature",
+      "Entomology",
+      "Entrepreneurship",
+      "Environmental Design/Architecture",
+      "Environmental Science",
+      "Environmental/Environmental Health Engineering",
+      "Epidemiology",
+      "Equine Studies",
+      "Ethnic Studies",
+      "European History",
+      "Experimental Pathology",
+      "Experimental Psychology",
+      "Fashion Design",
+      "Fashion Merchandising",
+      "Feed Science",
+      "Fiber, Textiles, and Weaving Arts",
+      "Film",
+      "Finance",
+      "Floriculture",
+      "Food Science",
+      "Forensic Science",
+      "Forestry",
+      "French",
+      "Furniture Design",
+      "Game Design",
+      "Gay and Lesbian Studies",
+      "Sustainable Resource Management",
+      "Teacher Education",
+      "Teaching English as a Second Language",
+      "Technical Writing",
+      "Technology Education",
+      "Textile Engineering",
+      "Theatre",
+      "Theology",
+      "Tourism",
+      "Toxicology",
+      "Urban Planning",
+      "Urban Studies",
+      "Visual Communication",
+      "Voice",
+      "Web Design",
+      "Webmaster and Web Management",
+      "Welding Engineering",
+      "Wildlife Management",
+      "Chinese",
+      "Chiropractic",
+      "Church Music",
+      "Cinematography and Film/Video Production",
+      "Circulation Technology",
+      "Civil Engineering",
+      "Jazz Studies",
+      "Jewelry and Metalsmithing",
+      "Jewish Studies",
+      "Journalism",
+      "Kinesiology",
+      "Korean",
+      "Land Use Planning and Management",
+      "Landscape Architecture",
+      "Landscape Horticulture",
+      "Latin American Studies",
+      "Library Science",
+      "Linguistics",
+      "Logistics Management",
+      "Management Information Systems",
+      "Managerial Economics",
+      "Marine Biology",
+      "Marine Science",
+      "Marketing",
+      "Mass Communication",
+      "Massage Therapy",
+      "Materials Science",
+      "Mathematics",
+      "Mechanical Engineering",
+      "Medical Technology",
+      "Medieval and Renaissance Studies",
+      "Mental Health Services",
+      "Merchandising and Buying Operations",
+      "Metallurgical Engineering",
+      "Microbiology",
+      "Middle Eastern Studies",
+      "Military Science",
+      "Mineral Engineering",
+      "Missions",
+      "Modern Greek",
+      "Molecular Biology",
+      "Molecular Genetics",
+      "Mortuary Science",
+      "Museum Studies",
+      "Music",
+      "Music Education",
+      "Music History",
+      "Music Management",
+      "Music Therapy",
+      "Musical Theater",
+      "Native American Studies",
+      "Natural Resources Conservation",
+      "Naval Architecture",
+      "Neurobiology",
+      "Neuroscience",
+      "Nuclear Engineering",
+      "Nursing",
+      "Nutrition",
+      "Women's Studies",
+      "Youth Ministries",
+      "Zoology",
+      "Astrophysics",
+      "Athletic Training",
+      "Atmospheric Science",
+      "Automotive Engineering",
+      "Aviation",
+      "Bakery Science",
+      "Biblical Studies",
+      "Biochemistry",
+      "Bioethics",
+      "Biology",
+      "Biomedical Engineering",
+      "Biomedical Science",
+      "Biopsychology",
+      "Biotechnology",
+      "Botany/Plant Biology",
+      "Business Administration/Management",
+      "Business Communications",
+      "Business Education",
+      "Child Care",
+      "Genetics",
+      "Geography",
+      "Geological Engineering",
+      "Geology",
+      "Geophysics",
+      "German",
+      "Gerontology",
+      "Government",
+      "Graphic Design",
+      "Health Administration",
+      "Hebrew",
+      "Hispanic-American, Puerto Rican, and Chicano Studies",
+      "Historic Preservation",
+      "History",
+      "Home Economics",
+      "Horticulture",
+      "Hospitality",
+      "Taxation",
+      "General Business",
+      "Management",
+      "Classics",
+      "Occupational Therapy",
+      "Ocean Engineering",
+      "Oceanography",
+      "Operations Management",
+      "Organizational Behavior Studies",
+      "Painting",
+      "Paleontology",
+      "Pastoral Studies",
+      "Peace Studies",
+      "Petroleum Engineering",
+      "Pharmacology",
+      "Pharmacy",
+      "Philosophy",
+      "Photography",
+      "Photojournalism",
+      "Physical Education",
+      "Physical Therapy",
+      "Physician Assistant",
+      "Physics",
+      "Physiological Psychology",
+      "Account & Finan Mgmt",
+      "Accounting & Finance",
+      "Accounting and Taxation",
+      "Actuarial Mathematics",
+      "Applied Arts and Sciences",
+      "Applied Financial Svcs.",
+      "Applied Learning & Devel",
+      "Biological Sciences",
+      "Business Admin, Acctg.",
+      "Business Admin, Finance",
+      "Business Admin, Marketing",
+      "Business Admin, Real Est.",
+      "Business Affairs",
+      "Business Economics",
+      "Business, Accounting",
+      "Commerce",
+      "Commercial Art",
+      "Communication",
+      "Computer Information Syst",
+      "Computer Network Admin",
+      "Computer Systems",
+      "Corporate Finance",
+      "Corporate Income/Intl Tax",
+      "Criminal Justice",
+      "Criminology, Law & Societ",
+      "Dispute Resolution",
+      "Econ. Crime & Fraud Mgmt.",
+      "Economics and Accounting",
+      "Economics and Business",
+      "Economics and Finance",
+      "Engineering",
+      "Engineering Management",
+      "English Law",
+      "English/Journalism",
+      "Environmental Policy",
+      "Executive Assistant",
+      "Finance & Accounting",
+      "Finance & Real Estate",
+      "Finance & Statistics",
+      "Finance Insurance and Law",
+      "Finance/Marketing",
+      "Financial Management",
+      "Financial Planning",
+      "Foreign Languages",
+      "French Language & Lit",
+      "Gen Bus Admin - Pre-Law",
+      "General Arts",
+      "General Studies",
+      "General Studies in Econom",
+      "Global Business",
+      "Global Studies",
+      "Hospitality Admin",
+      "Hotel Restaurant and Tour",
+      "HR Development",
+      "Human Prf and Health Sci.",
+      "Human Relations",
+      "Human Resources Mgmt.",
+      "Information Systems",
+      "Information Systems Track",
+      "Information Tech and Admi",
+      "Intercultural Studies",
+      "Interdisciplinary Studies",
+      "International Affairs",
+      "International Law",
+      "Intl & Euro Law Studies",
+      "Intl EC & Cultl Affairs",
+      "Juris Doctor",
+      "Land Economics & Real Est",
+      "Law",
+      "Law - Jurisprudence",
+      "Legal Studies",
+      "Liberal Arts",
+      "Management Science",
+      "Media Arts",
+      "Medical Assistance",
+      "Office Administration",
+      "Organizational Communicat",
+      "Organizational Leadership",
+      "Organizational Management",
+      "Packaging",
+      "Personnel Mgmt/HR",
+      "Pharmaceuticals",
+      "Plan II",
+      "Poli Sci & Communication",
+      "Political Economy",
+      "Political Science, Econ.",
+      "Politics",
+      "Project Management",
+      "Public Affairs",
+      "Public Policy",
+      "Radio-Television-Film",
+      "Real Estate Finance",
+      "Rehabilitation Studies",
+      "Resource Economics",
+      "Romance Languages",
+      "Science",
+      "Secondary Life Science",
+      "Secretarial",
+      "Speech Communication",
+      "Tax",
+      "Tax Law",
+      "Teaching",
+      "Technology Management",
+      "Theater / Performance",
+      "Urban Land and Economics",
+      "Secondary School Certificate",
+      "Trained Graduate Teacher",
+      "Pre University Course",
+      "Post Graduation Program",
+      "Homeopathic Medicine and Surgery",
+      "Higher Secondary Certificate / Higher Secondary School Certificate",
+      "Master of Business Administration",
+      "Bachelor of Science",
+      "Master of Arts",
+      "Master of Science",
+      "Computer Applications",
+      "Diploma",
+      "Bachelor of Arts",
+      "Business Analytics",
+      "JD",
+      "Supply Chain Management",
+      "Computer Science",
+      "Emergency Administration & Disaster Planning",
+      "Logistics and Supply Chain Management",
+      "Entrepreneurship and Enterprise Management",
+      "Business Integrated Studies",
+      "Organizational Development",
+      "Information Security Management",
+      "Data Science",
+      "Cybersecurity"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Senior Engineer - Full Stack @ Ryan"
+    ]
+  },
+  "are you legally authorized to work in india": {
+    "question": "Are you legally authorized to work in India?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "FBS Agile Dev Team Member I - Guidewire PolicyCenter- Commercial Insurance @ Capgemini"
+    ]
+  },
+  "how many years of work experience do you have with jenkins": {
+    "question": "How many years of work experience do you have with Jenkins?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Software Engineer - DevSecOps @ Chubb",
+      "SDET Engineer @ Relevance Lab"
+    ]
+  },
+  "how many years of work experience do you have with groovy": {
+    "question": "How many years of work experience do you have with Groovy?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Engineer - DevSecOps @ Chubb"
+    ]
+  },
+  "are you available for f2f final discussion": {
+    "question": "Are you available for F2F Final Discussion  ?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Engineer- C++ Windows desktop Application @ SKaaS- Skills as a Service"
+    ]
+  },
+  "how many years of work experience do you have with visual studio": {
+    "question": "How many years of work experience do you have with Visual Studio?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Engineer- C++ Windows desktop Application @ SKaaS- Skills as a Service"
+    ]
+  },
+  "how many years of work experience do you have with windows": {
+    "question": "How many years of work experience do you have with Windows?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Engineer- C++ Windows desktop Application @ SKaaS- Skills as a Service"
+    ]
+  },
+  "what is your over all experience": {
+    "question": "What is your over all experience?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Engineer- C++ Windows desktop Application @ SKaaS- Skills as a Service"
+    ]
+  },
+  "how many years of work experience do you have with soap": {
+    "question": "How many years of work experience do you have with SOAP?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 3,
+    "jobs": [
+      "Software Tester @ Caliber Technologies"
+    ]
+  },
+  "how many years of work experience do you have with agile methodologies": {
+    "question": "How many years of work experience do you have with Agile Methodologies?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 3,
+    "jobs": [
+      "Software Tester @ Caliber Technologies"
+    ]
+  },
+  "how many years of work experience do you have with ubuntu": {
+    "question": "How many years of work experience do you have with Ubuntu?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Long term Contract- Senior Ansible Automation Platform (AAP) and Linux Developer.– Bengaluru / Hyderabad (work form office) @ World Wide Technology"
+    ]
+  },
+  "how many years of work experience do you have with red hat linux": {
+    "question": "How many years of work experience do you have with Red Hat Linux?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Long term Contract- Senior Ansible Automation Platform (AAP) and Linux Developer.– Bengaluru / Hyderabad (work form office) @ World Wide Technology"
+    ]
+  },
+  "must have work experience with ansible automation platform": {
+    "question": "Must have work experience with Ansible Automation Platform (AAP)",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Long term Contract- Senior Ansible Automation Platform (AAP) and Linux Developer.– Bengaluru / Hyderabad (work form office) @ World Wide Technology"
+    ]
+  },
+  "what is your notice period mention in days": {
+    "question": "What is your notice period? Mention in days?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Manual QA Engineer - RCM(U.S Healthcare) @ Talentgigs"
+    ]
+  },
+  "how many years of experience do you have in manual qa testing": {
+    "question": "How many years of experience do you have in Manual QA Testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Manual QA Engineer - RCM(U.S Healthcare) @ Talentgigs"
+    ]
+  },
+  "have you worked on end to end rcm lifecycle testing if yes for how many years": {
+    "question": "Have you worked on end-to-end RCM lifecycle testing? If yes, for how many years?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Manual QA Engineer - RCM(U.S Healthcare) @ Talentgigs"
+    ]
+  },
+  "how many years of experience do you have performing functional testing": {
+    "question": "How many years of experience do you have performing Functional Testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Manual QA Engineer - RCM(U.S Healthcare) @ Talentgigs"
+    ]
+  },
+  "what is your total years of experience": {
+    "question": "What is your total years of experience?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Medical Coder - Radiology QA @ Talentgigs"
+    ]
+  },
+  "how many years of experience with medical coding radiology qa": {
+    "question": "How Many years of experience with medical coding Radiology QA?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Medical Coder - Radiology QA @ Talentgigs"
+    ]
+  },
+  "how many years of work experience do you have with chatgpt": {
+    "question": "How many years of work experience do you have with ChatGPT?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior Test Automation Engineer  @ Senior Test Automation Engineer"
+    ]
+  },
+  "current ctc in lpa": {
+    "question": "Current CTC [In LPA] ?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Quality Assurance Engineer @ GreedyGame"
+    ]
+  },
+  "expected ctc in lpa": {
+    "question": "Expected CTC [In LPA] ?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Quality Assurance Engineer @ GreedyGame"
+    ]
+  },
+  "notice period in days": {
+    "question": "Notice Period [In Days] ?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Quality Assurance Engineer @ GreedyGame"
+    ]
+  },
+  "how many years of work experience do you have with embedded testing": {
+    "question": "How many years of work experience do you have with Embedded Testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior System Test Engineer @ Allegion India"
+    ]
+  },
+  "how many years of work experience do you have with automation testing": {
+    "question": "How many years of work experience do you have with Automation Testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior System Test Engineer @ Allegion India"
+    ]
+  },
+  "how many years of work experience do you have with network testing": {
+    "question": "How many years of work experience do you have with Network Testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior System Test Engineer @ Allegion India"
+    ]
+  },
+  "are you using ai tools in qa automation": {
+    "question": "Are you using AI tools in QA Automation?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "Yes",
+    "seen": 1,
+    "jobs": [
+      "Senior Quality Assurance Automation Engineer @ Karix"
+    ]
+  },
+  "are you fine to connecting from office 5 days a week with no wfh no hybrid work model": {
+    "question": "Are you fine to connecting from office - 5 days a week, with NO WFH / NO Hybrid work model ?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior Quality Assurance Automation Engineer @ Karix"
+    ]
+  },
+  "how many years of experience you have with api automation": {
+    "question": "How many years of Experience you have with API Automation ?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior Quality Assurance Automation Engineer @ Karix"
+    ]
+  },
+  "what is your notice period as per the employment letter": {
+    "question": "What is your notice period as per the employment letter?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior Quality Assurance Automation Engineer @ Karix"
+    ]
+  },
+  "what is your experience in functional testing": {
+    "question": "What is your Experience in Functional  testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior Quality Assurance Automation Engineer @ Karix"
+    ]
+  },
+  "how many years of experience do you have in db testing": {
+    "question": "How many years of experience do you have in DB testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior Quality Assurance Automation Engineer @ Karix"
+    ]
+  },
+  "what is your overall experience in qa automation": {
+    "question": "What is your overall experience in QA Automation?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior Quality Assurance Automation Engineer @ Karix"
+    ]
+  },
+  "what is your notice period please mention your last working day if you have resigned": {
+    "question": "What is your notice period? Please mention your last working day, if you have resigned.",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Senior Quality Assurance Automation Engineer @ Karix"
+    ]
+  },
+  "how many years of work experience do you have with performance testing": {
+    "question": "How many years of work experience do you have with Performance Testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Performance Test Engineer @ NLB Services"
+    ]
+  },
+  "are you comfortable working for 3 6 months onsite contract from any of this location trivandrum bangalore chennai gurugram hyderabad kochi noida pune": {
+    "question": "Are you comfortable working for 3-6 months onsite contract from any of this location Trivandrum, Bangalore, Chennai, Gurugram, Hyderabad, Kochi, Noida, Pune?",
+    "type": "radio",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "QA Automation Engineer (Playwright) @ RapidBrains"
+    ]
+  },
+  "how many years qa automation engineer experience do you have using": {
+    "question": "How many years QA Automation Engineer experience do you have using (Playwright)?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "QA Automation Engineer (Playwright) @ RapidBrains"
+    ]
+  },
+  "how many years of experience do you have in testing dynamics 365 or power platform model driven applications": {
+    "question": "How many years of experience do you have in testing Dynamics 365 or Power Platform model-driven applications",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "QA Automation Engineer (Playwright) @ RapidBrains"
+    ]
+  },
+  "how immediate you can join in days": {
+    "question": "How immediate you can join in days?",
+    "type": "text",
+    "options": [],
+    "answer": "0",
+    "seen": 1,
+    "jobs": [
+      "QA Automation Engineer (Playwright) @ RapidBrains"
+    ]
+  },
+  "how many years of experience in software testing": {
+    "question": "How many years of experience in software testing?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Software Quality Assurance Specialist @ Rentesy"
+    ]
+  },
+  "i agree": {
+    "question": "I Agree",
+    "type": "radio",
+    "options": [
+      "Yes"
+    ],
+    "answer": "",
+    "seen": 4,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "by checking this box i consent to zscaler collecting storing and processing my responses to the demographic data surveys above": {
+    "question": "By checking this box, I consent to Zscaler collecting, storing, and processing my responses to the demographic data surveys above.",
+    "type": "radio",
+    "options": [
+      "Yes"
+    ],
+    "answer": "",
+    "seen": 2,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "first name": {
+    "question": "First Name",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "last name": {
+    "question": "Last Name",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "email": {
+    "question": "Email",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "phone": {
+    "question": "Phone",
+    "type": "text",
+    "options": [],
+    "answer": "9611597697",
+    "seen": 1,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "how did you learn about this job": {
+    "question": "How did you learn about this job?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 6,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "if you selected other please tell us how you learned about this job": {
+    "question": "If you selected Other please tell us how you learned about this job.",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 3,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "do you have the legal right to work in the country where you are applying to work": {
+    "question": "Do you have the legal right to work in the country where you are applying to work?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 6,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "do you now or in the future require a work permit visa or additional right to work support for the country where you are applying to work": {
+    "question": "Do you, now or in the future, require a work permit, visa, or additional right to work support for the country where you are applying to work?",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 6,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "if yes please advise what support is needed": {
+    "question": "If yes, please advise what support is needed:",
+    "type": "textarea",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "in what city and state is your primary residence": {
+    "question": "In what city and state is your primary residence? (e.g. San Jose, CA)",
+    "type": "text",
+    "options": [],
+    "answer": "Bangalore Karnataka",
+    "seen": 1,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "do you currently work for or have you previously worked for zscaler": {
+    "question": "Do you currently work for, or have you previously worked for Zscaler?",
+    "type": "text",
+    "options": [],
+    "answer": "No",
+    "seen": 6,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "current company": {
+    "question": "Current Company",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "current title": {
+    "question": "Current Title",
+    "type": "text",
+    "options": [],
+    "answer": "",
+    "seen": 1,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "have you been involved in procurement or contract award activities involving zscaler as a government employee or official": {
+    "question": "Have you been involved in procurement or contract award activities involving Zscaler as a government employee or official?",
+    "type": "text",
+    "options": [],
+    "answer": "No",
+    "seen": 6,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  },
+  "home address": {
+    "question": "Home Address",
+    "type": "text",
+    "options": [],
+    "answer": "Panathur, Bengaluru, Karnataka, India",
+    "seen": 2,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ],
+    "alts": []
+  },
+  "sex": {
+    "question": "Sex",
+    "type": "text",
+    "options": [],
+    "answer": "Male",
+    "seen": 6,
+    "jobs": [
+      "Principal Software Development Engineer - QA + Networking @ Zscaler"
+    ]
+  }
+}

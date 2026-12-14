@@ -1,0 +1,42 @@
+{
+  "name": "PAVAN",
+  "headline": "SDET | QA Automation Engineer",
+  "contact": ["Bengaluru, Karnataka", "9611597697", "munglepavan@gmail.com", "linkedin.com/in/pavan-a-m-0501a8220"],
+  "years": "3+",
+  "summaryRest": "UI automation, API testing, test framework development, and quality engineering for web and data-integration systems. Improved regression efficiency by 30% through test automation, with experience in risk-based test planning, defect investigation, and end-to-end quality validation.",
+  "skillGroups": [
+    { "label": "Languages", "skills": ["TypeScript", "JavaScript", "Python", "SQL"] },
+    { "label": "UI Automation", "skills": ["Playwright", "Page Object Model (POM)", "Reusable Fixtures", "Cross-Browser Testing"] },
+    { "label": "API Testing", "skills": ["REST APIs", "Postman", "Playwright API Testing", "Response Validation"] },
+    { "label": "Database & Cloud", "skills": ["MySQL", "PostgreSQL", "AWS S3"] },
+    { "label": "CI/CD & Version Control", "skills": ["Jenkins", "GitHub Actions", "Git", "GitHub", "JIRA"] },
+    { "label": "AI & Automation", "skills": ["AI Skill Files", "RAG Applications", "GitHub Copilot", "Claude Code", "OpenAI"] }
+  ],
+  "experience": [
+    {
+      "company": "CData Software, Bengaluru", "dates": "Oct 2024 – Present", "role": "Quality Assurance Engineer 1 – Test Automation",
+      "bullets": [
+        "Developed and maintained UI automation frameworks using Playwright, reusable page objects, fixtures, and shared utilities to improve test maintainability and reduce duplication.",
+        "Developed and maintained Playwright UI automation tests using TypeScript for critical application workflows and end-to-end regression coverage.",
+        "Automated manual regression test cases, improving regression efficiency by 30% and enabling greater focus on exploratory testing and new-feature validation.",
+        "Validated REST APIs using Postman and automation scripts, verifying HTTP status codes, response payloads, and data correctness across API-driven workflows.",
+        "Integrated automated UI and API test suites into CI/CD pipelines to support repeatable execution and faster feedback during development.",
+        "Owned end-to-end quality activities for data-integration and API-based products, including test planning, risk-based coverage, requirement reviews, defect tracking, and release-readiness validation.",
+        "Collaborated with developers on root cause analysis, production issue troubleshooting, and fix verification against acceptance criteria.",
+        "Used AI-assisted development with Claude Code for test generation, refactoring, and debugging, and built reusable AI skill files and RAG applications, reviewing all generated changes before integration."
+      ]
+    },
+    {
+      "company": "Fidelity Investments, Bengaluru", "dates": "Oct 2023 – Sep 2024", "role": "Software Engineer Apprentice",
+      "bullets": [
+        "Designed and executed functional, integration, and regression test cases for API-driven workflows and backend systems.",
+        "Developed Python utilities to process datasets and support data-processing workflows integrated with AWS S3.",
+        "Created SQL queries and data-quality checks to validate relational data integrity, accuracy, and consistency.",
+        "Designed verification strategies and test scenarios to assess backend functionality and data-processing correctness.",
+        "Developed Power BI dashboards to monitor system performance and support data-driven analysis and reporting.",
+        "Collaborated with developers and analysts in Agile teams on sprint planning, defect analysis, troubleshooting, and root cause identification."
+      ]
+    }
+  ],
+  "education": ["Bachelor of Engineering in Computer Science and Engineering", "Dayanand Sagar College of Engineering | 2019 – 2023", "CGPA: 8.74/10"]
+}

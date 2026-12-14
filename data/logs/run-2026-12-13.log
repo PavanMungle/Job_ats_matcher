@@ -1,0 +1,970 @@
+[21:53:58]   Q: "Do you need visa sponsorship?" -> "No"
+[21:53:59]   Q: "No Do you need visa sponsorship?  Yes No" -> "No"
+[21:53:59]   Q: "Full name" -> "Test User"
+[21:54:00]   Q: "Email" -> "test@example.com"
+[21:54:01]   Q: "Phone" -> "9999999999"
+[21:54:02]   corrected pre-filled "How many years of experience do you have in test automation?": "1" -> "3"
+[21:54:03]   Q: "Current CTC" -> "12.1"
+[21:54:04]   Q: "Are you authorized to work in India?" -> "Yes"
+[21:54:04]   Q: "Full name  Email  Phone  How many years of experience do you have in test automation?  ..." -> "3"
+[21:54:19]   Q: "Do you need visa sponsorship?" -> "No"
+[21:54:19]   Q: "No Do you need visa sponsorship?  Yes No" -> "No"
+[21:54:19]   Q: "Full name" -> "Test User"
+[21:54:20]   Q: "Email" -> "test@example.com"
+[21:54:21]   Q: "Phone" -> "9999999999"
+[21:54:22]   corrected pre-filled "How many years of experience do you have in test automation?": "1" -> "3"
+[21:54:22]   Q: "Current CTC" -> "12.1"
+[21:54:23]   Q: "Are you authorized to work in India?" -> "Yes"
+[21:54:24]   Q: "Full name  Email  Phone  How many years of experience do you have in test automation?  ..." -> "3"
+[21:54:53]   Q: "Do you need visa sponsorship?" -> "No"
+[21:54:53]   Q: "I agree to the privacy policy" -> "Yes"
+[21:54:54]   Q: "Full name" -> "Test User"
+[21:54:55]   Q: "Email" -> "test@example.com"
+[21:54:56]   Q: "Phone" -> "9999999999"
+[21:54:57]   corrected pre-filled "How many years of experience do you have in test automation?": "1" -> "3"
+[21:54:57]   Q: "Current CTC" -> "12.1"
+[21:54:58]   Q: "Are you authorized to work in India?" -> "Yes"
+[21:55:13]   Q: "Do you need visa sponsorship?" -> "No"
+[21:55:13]   Q: "I agree to the privacy policy" -> "Yes"
+[21:55:14]   Q: "Full name" -> "Test User"
+[21:55:15]   Q: "Email" -> "test@example.com"
+[21:55:16]   Q: "Phone" -> "9999999999"
+[21:55:17]   corrected pre-filled "How many years of experience do you have in test automation?": "1" -> "3"
+[21:55:17]   Q: "Current CTC" -> "12.1"
+[21:55:18]   Q: "Are you authorized to work in India?" -> "Yes"
+[22:07:00] WARN   company site needs an account / login (not bypassed) - waiting for you
+[22:07:03]   Q: "Full name" -> "T U"
+[22:07:04]   Q: "Email" -> "t@e.com"
+[22:07:05]   Q: "Phone" -> "999"
+[22:07:37] WARN   company site needs an account / login (not bypassed) - waiting for you
+[22:07:39]   Q: "Full name" -> "T U"
+[22:07:40]   Q: "Email" -> "t@e.com"
+[22:07:41]   Q: "Phone" -> "999"
+[22:21:17] ERROR Aborted with Ctrl+C
+[22:21:24] Run settings: window=24h  locations=India  titles=9  mode=LIVE
+[22:21:29] Not logged in. Please log in in the browser window (incl. 2FA); the run continues automatically (10 min limit).
+[22:22:08] Login detected, continuing.
+[22:22:08] Mode: LIVE (will submit)
+[22:22:08] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[22:22:25] [tab 1] Opened: Validation Automation Engineer @ Eurofins (Bengaluru (Hybrid))
+[22:22:25] [tab 1] SKIPPED Validation Automation Engineer @ Eurofins - Easy Apply job - not applied (company-website project)
+[22:22:34] [tab 1] Opened: Software Engineer in Test @ Scoutit (Hyderabad (Hybrid))
+[22:22:34] [tab 1] SKIPPED Software Engineer in Test @ Scoutit - Easy Apply job - not applied (company-website project)
+[22:22:43] [tab 1] Opened: Senior Engineer, Test- Automation- Communication Protocol, @ Baxter International Inc. (Bengaluru)
+[22:22:43] [tab 1] SKIPPED Senior Engineer, Test- Automation- Communication Protocol, @ Baxter International Inc. - experienceFilter: 3y outside 8+ yrs
+[22:22:49] [tab 1] Opened: Sr. QA (Selenium & Python) - Immediate Joiners Only @ SOAIS (Bengaluru)
+[22:22:49] [tab 1] SKIPPED Sr. QA (Selenium & Python) - Immediate Joiners Only @ SOAIS - experienceFilter: 3y outside 8-10, 8-10, 8-10 yrs
+[22:22:58] [tab 1] Opened: Senior Automation/QE @ N-able (Bengaluru)
+[22:22:58] [tab 1] SKIPPED Senior Automation/QE @ N-able - experienceFilter: 3y outside 8+ yrs
+[22:23:07] [tab 1] Opened: Playwright Selenium Automation Developer @ Cognizant (Chennai (Hybrid))
+[22:23:07] [tab 1] SKIPPED Playwright Selenium Automation Developer @ Cognizant - already applied on LinkedIn
+[22:23:15] [tab 1] Opened: Testing Engineer @ EY (Bengaluru)
+[22:23:15] [tab 1] SKIPPED Testing Engineer @ EY - experienceFilter: 3y outside 5-9, 5+ yrs
+[22:23:23] [tab 1] Opened: Engineer III Software Test @ Thermo Fisher Scientific (Bengaluru East (Hybrid))
+[22:23:23] [tab 1] SKIPPED Engineer III Software Test @ Thermo Fisher Scientific - experienceFilter: 3y outside 6+ yrs
+[22:23:31] [tab 1] Opened: Quality Assurance Engineer @ Scoutit (Noida (Hybrid))
+[22:23:31] [tab 1] SKIPPED Quality Assurance Engineer @ Scoutit - Easy Apply job - not applied (company-website project)
+[22:23:37] [tab 1] Opened: Sr. Software Development Engineer - QA @ F5 (Hyderabad (Hybrid))
+[22:23:37] [tab 1] SKIPPED Sr. Software Development Engineer - QA @ F5 - experienceFilter: 3y outside 8-11, 5+ yrs
+[22:23:47] [tab 1] Opened: SENIOR TEST ENGINEER - Automation testing @ Happiest Minds Technologies (Noida)
+[22:23:47] [tab 1] SKIPPED SENIOR TEST ENGINEER - Automation testing @ Happiest Minds Technologies - already applied on LinkedIn
+[22:23:56] [tab 1] Opened: Engineer II Software Test @ Thermo Fisher Scientific (Bengaluru East (Hybrid))
+[22:23:56] [tab 1] SKIPPED Engineer II Software Test @ Thermo Fisher Scientific - experienceFilter: 3y outside 4-6 yrs
+[22:24:02] [tab 1] Opened: Senior Software Engineer - QA @ Thales (Noida (Hybrid))
+[22:24:02] [tab 1] SKIPPED Senior Software Engineer - QA @ Thales - experienceFilter: 3y outside 5+, 5+ yrs
+[22:24:10] [tab 1] Opened: Software QA Lead @ Flexiple (Mumbai (On-site))
+[22:24:10] [tab 1] SKIPPED Software QA Lead @ Flexiple - already applied on LinkedIn
+[22:24:18] [tab 1] Opened: Senior Engineer - Global Test Automation Framework @ Magna International (Maharashtra, India)
+[22:24:18] [tab 1] SKIPPED Senior Engineer - Global Test Automation Framework @ Magna International - already applied on LinkedIn
+[22:24:26] [tab 1] Opened: Front Office Automation QA (Trading / Capital Markets) @ Flexiple (India (Remote))
+[22:24:26] [tab 1] SKIPPED Front Office Automation QA (Trading / Capital Markets) @ Flexiple - experienceFilter: 3y outside 4-9 yrs
+[22:24:36] [tab 1] Opened: Test Automation - Senior Specialist @ Linde@India (Greater Kolkata Area)
+[22:24:36] [tab 1] SKIPPED Test Automation - Senior Specialist @ Linde@India - experienceFilter: 3y outside 6-8 yrs
+[22:24:43] [tab 1] Opened: Senior Consultant Automation Developer @ Northern Trust (Bengaluru)
+[22:24:43] [tab 1] SKIPPED Senior Consultant Automation Developer @ Northern Trust - experienceFilter: 3y outside 10-12, 10-12, 35+ yrs
+[22:24:52] [tab 1] Opened: Senior Software Engineer in Test — C#.NET Distributed Systems @ Nasuni (Hyderabad)
+[22:24:52] [tab 1] SKIPPED Senior Software Engineer in Test — C#.NET Distributed Systems @ Nasuni - experienceFilter: 3y outside 6+ yrs
+[22:24:59] [tab 1] Opened: Senior System QA Engineer @ Arm (Bengaluru (Hybrid))
+[22:24:59] [tab 1] SKIPPED Senior System QA Engineer @ Arm - already applied on LinkedIn
+[22:25:05] [tab 1] Opened: Product Test Engineer @ Signify (Bengaluru (Hybrid))
+[22:25:05] [tab 1] SKIPPED Product Test Engineer @ Signify - experienceFilter: 3y outside 4-6 yrs
+[22:25:14] [tab 1] Opened: Consultant, Testing Engineer (System Integration & QA) @ Black & Veatch (Mumbai Metropolitan Region (Hybrid))
+[22:25:14] [tab 1] SKIPPED Consultant, Testing Engineer (System Integration & QA) @ Black & Veatch - already applied on LinkedIn
+[22:25:23] [tab 1] Opened: SW Engineer @ Nokia (Bengaluru (Hybrid))
+[22:25:23] [tab 1] SKIPPED SW Engineer @ Nokia - experienceFilter: 3y outside 5+ yrs
+[22:25:31] [tab 1] Opened: QA Automation Engineer (Junior to Mid-Level · AI-First) @ XOGO (Kochi (Hybrid))
+[22:25:31] [tab 1] SKIPPED QA Automation Engineer (Junior to Mid-Level · AI-First) @ XOGO - already applied on LinkedIn
+[22:25:38] [tab 1] Opened: Quality Engineer-Packages @ IBM (Bengaluru (Hybrid))
+[22:25:38] [tab 1] SKIPPED Quality Engineer-Packages @ IBM - already applied on LinkedIn
+[22:25:44] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[22:26:01] [tab 1] Opened: Test Engineer @ Cisco (Greater Chennai Area)
+[22:26:01] [tab 1] SKIPPED Test Engineer @ Cisco - experienceFilter: 3y outside 8+ yrs
+[22:26:08] [tab 1] Opened: QA Engineer - Digital Marketing, Associate @ BlackRock (Mumbai)
+[22:26:21]   opened company site https://careers.blackrock.com/job/-/-/45831/102633466368?source=LinkedIn
+[22:26:41] WARN [tab 1] FAILED QA Engineer - Digital Marketing, Associate @ BlackRock
+[22:26:41] WARN   reason: no application form found on https://careers.blackrock.com/job/-/-/45831/102633466368?source=LinkedIn
+[22:26:41] WARN   link:   https://www.linkedin.com/jobs/view/4485675730/   (run: npx tsx src/cli.ts diagnose 4485675730)
+[22:26:48] [tab 1] Opened: Engineer II Software Test @ Thermo Fisher Scientific (Bengaluru East (Hybrid))
+[22:26:48] [tab 1] SKIPPED Engineer II Software Test @ Thermo Fisher Scientific - experienceFilter: 3y outside 4-6 yrs
+[22:26:54] [tab 1] Opened: Principal Software Development Engineer - QA + Networking @ Zscaler (Bengaluru East)
+[22:27:03]   opened company site https://job-boards.greenhouse.io/zscaler/jobs/5271592007?gh_src=c9f3d7237&trid=2d92f286-613b-4daf-9d
+[22:27:06]   Q: "I Agree" -> "Yes"
+[22:27:06]   Q: "I Agree" -> "Yes"
+[22:27:06]   Q: "By checking this box, I consent to Zscaler collecting, storing, and processing my respo..." -> "Yes"
+[22:27:07]   Q: "First Name" -> "Pavan"
+[22:27:08]   Q: "Last Name" -> "M"
+[22:27:09]   Q: "Email" -> "munglepavan@gmail.com"
+[22:27:10]   Q: "Country" -> "India"
+[22:27:11]   Q: "Country" -> "India"
+[22:28:46]   no answer yet - reminder email sent
+[22:29:48]   Q: "Phone" -> "9611597697"
+[22:29:49]   Q: "Website" -> (no answer, optional - left blank)
+[22:29:49]   Q: "LinkedIn Profile" -> "https://www.linkedin.com/in/pavan-a-m-0501a8220/"
+[22:29:50]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:29:52]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:29:53]   Q: "If you selected Other please tell us how you learned about this job." -> (no answer, optional - left blank)
+[22:29:53]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:29:54]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:29:55]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "Yes"
+[22:29:56]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "Yes"
+[22:29:57]   Q: "If yes, please advise what support is needed:" -> "Not applicable"
+[22:30:15]   Q: "In what city and state is your primary residence? (e.g. San Jose, CA)" -> "Bangalore Karnataka"
+[22:30:21]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:30:22]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:30:23]   Q: "Current Company" -> "CData"
+[22:30:24]   Q: "Current Title" -> "Quality assurance engineer 1"
+[22:30:38]   Q: "Have you been involved in procurement or contract award activities involving Zscaler as..." -> "No"
+[22:30:39]   Q: "Have you been involved in procurement or contract award activities involving Zscaler as..." -> "No"
+[22:30:52]   Q: "Home Address" -> "Panathur bangalore"
+[22:30:57]   Q: "Sex" -> "Male"
+[22:30:58]   Q: "Sex" -> "Male"
+[22:31:13] WARN   LinkedIn rejected "Panathur bangalore" for "Home Address": Please enter your full address including city, state/region, country, and postal/pin code.
+[22:31:34]   you entered: "Home Address" -> "+91" (saved; becomes the main answer once LinkedIn accepts it)
+[22:31:34]   Q: "Country" -> "India"
+[22:31:35]   Q: "Country" -> "India"
+[22:31:36]   Q: "Website" -> (no answer, optional - left blank)
+[22:31:36]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:31:37]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:31:38]   Q: "If you selected Other please tell us how you learned about this job." -> (no answer, optional - left blank)
+[22:31:38]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:31:39]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:31:40]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "Yes"
+[22:31:41]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "Yes"
+[22:31:43]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:31:44]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:31:45]   Q: "Have you been involved in procurement or contract award activities involving Zscaler as..." -> "No"
+[22:31:46]   Q: "Have you been involved in procurement or contract award activities involving Zscaler as..." -> "No"
+[22:31:47]   Q: "Sex" -> "Male"
+[22:31:48]   Q: "Sex" -> "Male"
+[22:32:03] WARN   LinkedIn rejected "+91" for "Home Address": Please enter your full address including city, state/region, country, and postal/pin code.
+[22:32:04]   trying your answer "+91" again (attempt 2 of 3) for "Home Address"
+[22:32:05]   Q: "Country" -> "India"
+[22:32:06]   Q: "Website" -> (no answer, optional - left blank)
+[22:32:06]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:32:07]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:32:08]   Q: "If you selected Other please tell us how you learned about this job." -> (no answer, optional - left blank)
+[22:32:08]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:32:09]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:32:10]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "Yes"
+[22:32:11]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "Yes"
+[22:32:12]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:32:13]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:32:14]   Q: "Have you been involved in procurement or contract award activities involving Zscaler as..." -> "No"
+[22:32:15]   Q: "Have you been involved in procurement or contract award activities involving Zscaler as..." -> "No"
+[22:32:17]   Q: "Sex" -> "Male"
+[22:32:18]   Q: "Sex" -> "Male"
+[22:32:33] WARN   LinkedIn rejected "+91" for "Home Address": Please enter your full address including city, state/region, country, and postal/pin code.
+[22:32:34]   trying your answer "+91" again (attempt 3 of 3) for "Home Address"
+[22:32:34]   Q: "Country" -> "India"
+[22:32:36]   Q: "Website" -> (no answer, optional - left blank)
+[22:32:36]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:32:37]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:32:38]   Q: "If you selected Other please tell us how you learned about this job." -> (no answer, optional - left blank)
+[22:32:38]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:32:39]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:32:40]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "Yes"
+[22:32:41]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "Yes"
+[22:32:42]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:32:43]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:34:42]   Q: "I Agree" -> "Yes"
+[22:34:42]   Q: "I Agree" -> "Yes"
+[22:34:43]   Q: "By checking this box, I consent to Zscaler collecting, storing, and processing my respo..." -> "Yes"
+[22:34:43]   Q: "First Name" -> "Pavan"
+[22:34:44]   Q: "Last Name" -> "M"
+[22:34:45]   Q: "Email" -> "munglepavan@gmail.com"
+[22:34:47]   Q: "Country" -> "India"
+[22:34:48]   Q: "Phone" -> "9611597697"
+[22:34:49]   Q: "Website" -> (no answer, optional - left blank)
+[22:34:49]   Q: "LinkedIn Profile" -> "https://www.linkedin.com/in/pavan-a-m-0501a8220/"
+[22:34:51]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:34:51]   Q: "If you selected Other please tell us how you learned about this job." -> (no answer, optional - left blank)
+[22:34:52]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:34:53]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "No"
+[22:34:54]   Q: "If yes, please advise what support is needed:" -> "Not applicable"
+[22:34:55]   Q: "In what city and state is your primary residence? (e.g. San Jose, CA)" -> "Bangalore Karnataka"
+[22:34:56]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:34:57]   Q: "Current Company" -> "CData"
+[22:34:58]   Q: "Current Title" -> "Quality assurance engineer 1"
+[22:34:59]   Q: "Have you been involved in procurement or contract award activities involving Zscaler as..." -> "No"
+[22:35:00]   Q: "Home Address" -> "Panathur bangalore"
+[22:35:02]   Q: "Sex" -> "Male"
+[22:35:45]   Q: "I Agree" -> "Yes"
+[22:35:46]   Q: "I Agree" -> "Yes"
+[22:35:46]   Q: "By checking this box, I consent to Zscaler collecting, storing, and processing my respo..." -> "Yes"
+[22:35:46]   Q: "First Name" -> "Pavan"
+[22:35:47]   Q: "Last Name" -> "M"
+[22:35:48]   Q: "Email" -> "munglepavan@gmail.com"
+[22:35:50]   Q: "Country" -> "India"
+[22:35:52]   Q: "Phone" -> "9611597697"
+[22:35:53]   Q: "Website" -> (no answer, optional - left blank)
+[22:35:53]   Q: "LinkedIn Profile" -> "https://www.linkedin.com/in/pavan-a-m-0501a8220/"
+[22:35:54]   Q: "How did you learn about this job?" -> "LinkedIn"
+[22:35:55]   Q: "If you selected Other please tell us how you learned about this job." -> (no answer, optional - left blank)
+[22:35:55]   Q: "Do you have the legal right to work in the country where you are applying to work?" -> "Yes"
+[22:35:57]   Q: "Do you, now or in the future, require a work permit, visa, or additional right to work ..." -> "No"
+[22:35:57]   Q: "If yes, please advise what support is needed:" -> "Not applicable"
+[22:35:58]   Q: "In what city and state is your primary residence? (e.g. San Jose, CA)" -> "Bangalore Karnataka"
+[22:36:00]   Q: "Do you currently work for, or have you previously worked for Zscaler?" -> "No"
+[22:36:00]   Q: "Current Company" -> "CData"
+[22:36:01]   Q: "Current Title" -> "Quality assurance engineer 1"
+[22:36:03]   Q: "Have you been involved in procurement or contract award activities involving Zscaler as..." -> "No"
+[22:36:03]   Q: "Home Address" -> "Panathur, Bengaluru, Karnataka, India"
+[22:36:05]   Q: "Sex" -> "Male"
+[22:37:20] Run settings: window=24h  locations=India  titles=9  mode=LIVE
+[22:37:24] Already logged in.
+[22:37:24] Mode: LIVE (will submit)
+[22:37:24] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[22:37:42] [tab 1] Opened: 2495 - MyExpress Data Migration Request - Tester @ InfoBeans (Hyderabad (Remote))
+[22:37:42] [tab 1] SKIPPED 2495 - MyExpress Data Migration Request - Tester @ InfoBeans - already applied on LinkedIn
+[22:37:51] [tab 1] Opened: QA Engineer - Digital Marketing, Associate @ BlackRock (Mumbai)
+[22:37:51] [tab 1] SKIPPED QA Engineer - Digital Marketing, Associate @ BlackRock - already applied on LinkedIn
+[22:37:59] [tab 1] Opened: Principal Software Development Engineer - QA + Networking @ Zscaler (Bengaluru East)
+[22:37:59] [tab 1] SKIPPED Principal Software Development Engineer - QA + Networking @ Zscaler - already applied on LinkedIn
+[22:38:08] [tab 1] Opened: Senior QA Engineer @ Glencore (Chennai)
+[22:38:08] [tab 1] SKIPPED Senior QA Engineer @ Glencore - experienceFilter: 3y outside 8+ yrs
+[22:38:13] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[22:38:27] [tab 1] Opened: Quality Engineer-Packages @ IBM (Bengaluru (Hybrid))
+[22:38:37]   opened company site https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=145841&source=SN_LinkedIn
+[22:38:43] WARN [tab 1] FAILED Quality Engineer-Packages @ IBM
+[22:38:43] WARN   reason: no application form found on https://careers.ibm.com/en_US/careers/JobDetail?jobId=145841&source=SN_LinkedIn
+[22:38:43] WARN   link:   https://www.linkedin.com/jobs/view/4491970228/   (run: npx tsx src/cli.ts diagnose 4491970228)
+[22:38:48] [tab 1] Opened: Software Test Lead @ NXP Semiconductors (Bengaluru)
+[22:38:48] [tab 1] SKIPPED Software Test Lead @ NXP Semiconductors - experienceFilter: 3y outside 12+ yrs
+[22:38:56] [tab 1] Opened: Principal Software Development Engineer in Test @ insightsoftware (India (Remote))
+[22:39:05]   opened company site https://magnitudesoftware.wd1.myworkdayjobs.com/External/job/India---Remote/Principal-Software-Devel
+[22:39:08] WARN [tab 1] FAILED Principal Software Development Engineer in Test @ insightsoftware
+[22:39:08] WARN   reason: no application form found on https://magnitudesoftware.wd1.myworkdayjobs.com/External/job/India---Remote/Principal-Software-Development-Engineer-in-T
+[22:39:08] WARN   link:   https://www.linkedin.com/jobs/view/4433089336/   (run: npx tsx src/cli.ts diagnose 4433089336)
+[22:39:18] [tab 1] Opened: IT Delivery @ Infosys (Mumbai Metropolitan Region)
+[22:39:18] [tab 1] SKIPPED IT Delivery @ Infosys - titleFilter: title missing required keyword
+[22:39:24] [tab 1] Opened: Test Automation Lead @ ABB (Bengaluru East)
+[22:39:24] [tab 1] SKIPPED Test Automation Lead @ ABB - experienceFilter: 3y outside 6+ yrs
+[22:39:30] [tab 1] Opened: Quality Engineer-Automation @ IBM (Bengaluru (Hybrid))
+[22:39:39]   opened company site https://careers.ibm.com/en_US/careers/JobDetail?jobId=145440&source=SN_LinkedIn
+[22:39:50] WARN [tab 1] FAILED Quality Engineer-Automation @ IBM
+[22:39:50] WARN   reason: no application form found on https://login.ibm.com/authsvc/mtfim/sps/authsvc?PolicyId=urn:ibm:security:authentication:asf:basicldapuser&Target=https%
+[22:39:50] WARN   link:   https://www.linkedin.com/jobs/view/4491973166/   (run: npx tsx src/cli.ts diagnose 4491973166)
+[22:39:58] [tab 1] Opened: Lead Software Engineer in Test @ Cadence (Noida)
+[22:39:58] [tab 1] SKIPPED Lead Software Engineer in Test @ Cadence - experienceFilter: 3y outside 4-7 yrs
+[22:40:05] [tab 1] Opened: IT Delivery @ Infosys (Bengaluru East)
+[22:40:05] [tab 1] SKIPPED IT Delivery @ Infosys - titleFilter: title missing required keyword
+[22:40:14] [tab 1] Opened: Senior Test Engineer @ ICE (Hyderabad (On-site))
+[22:40:26]   opened company site https://careers.ice.com/jobs/13212?lang=en-us&iis=LinkedIn&iisn=Linkedin&mode=apply
+[22:40:38]   application form is embedded - opening https://globalcareers-ice.icims.com/jobs/13212/login?_sp=b6f69610-12b3-465d-bd94-d20e41111
+[22:40:42] WARN [tab 1] FAILED Senior Test Engineer @ ICE
+[22:40:42] WARN   reason: no application form found on https://globalcareers-ice.icims.com/jobs/13212/login?_sp=b6f69610-12b3-465d-bd94-d20e41111656.1797181829549&_jsqid=undef
+[22:40:42] WARN   link:   https://www.linkedin.com/jobs/view/4430943886/   (run: npx tsx src/cli.ts diagnose 4430943886)
+[22:40:48] [tab 1] Opened: TEST ENGINEER L3 @ Wipro (Bengaluru)
+[22:41:04]   opened company site https://careers.wipro.com/job/Bengaluru-TEST-ENGINEER-L3-IND-560035/225598-en_US/?utm_campaign=Linke
+[22:41:24] WARN   company site needs an account / login (not bypassed) - waiting for you
+[22:41:36] WARN   no answer after 6.5 minutes - skipping this job and moving on
+[22:41:36] WARN [tab 1] FAILED TEST ENGINEER L3 @ Wipro
+[22:41:36] WARN   reason: company site needs an account / login (not bypassed) - skipped by you
+[22:41:36] WARN   link:   https://www.linkedin.com/jobs/view/4501750287/   (run: npx tsx src/cli.ts diagnose 4501750287)
+[22:41:42] [tab 1] Opened: Senior Quality Assurance Engineer @ Pearson (Chennai)
+[22:41:42] [tab 1] SKIPPED Senior Quality Assurance Engineer @ Pearson - experienceFilter: 3y outside 5+ yrs
+[22:42:55] Run settings: window=24h  locations=India  titles=9  mode=LIVE
+[22:42:59] Already logged in.
+[22:42:59] Mode: LIVE (will submit)
+[22:42:59] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[22:43:08] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[22:43:26] [tab 1] Opened: Quality Engineer-Packages @ IBM (Bengaluru (Hybrid))
+[22:43:35]   opened company site https://careers.ibm.com/en_US/careers/JobDetail?jobId=145841&source=SN_LinkedIn
+[22:43:47] WARN   company site needs an account / login (not bypassed) - waiting for you
+[22:45:00]   application form is embedded - opening https://analytics.o11.tech/a/ts_.htm?ver=1.2157.285&cid=c076#aqet=pv&evid=365e0207-eaa8-41
+[22:45:02] WARN   could not find where to apply on https://analytics.o11.tech/a/ts_.htm?ver=1.2157.285&cid=c076#aqet=pv&evid=365e0207-eaa8-41c1-85e5-f1c86a214b5d&aq_m=1&pu - waiting for you
+[22:45:48]   application form is embedded - opening https://analytics.o11.tech/a/ts_.htm?ver=1.2157.285&cid=c076#aqet=pv&evid=fe15122c-677a-4e
+[22:45:50] WARN   could not find where to apply on https://analytics.o11.tech/a/ts_.htm?ver=1.2157.285&cid=c076#aqet=pv&evid=fe15122c-677a-4e92-a3f7-4ef6a90fbd12&aq_m=1&pu - waiting for you
+[22:47:31] Run settings: window=24h  locations=India  titles=9  mode=LIVE
+[22:47:34] Already logged in.
+[22:47:34] Mode: LIVE (will submit)
+[22:47:34] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[22:47:49] [tab 1] Opened: Pharma/Clinical Operations QA/Test Engineer @ EazyML (India (Remote))
+[22:47:49] [tab 1] SKIPPED Pharma/Clinical Operations QA/Test Engineer @ EazyML - experienceFilter: 3y outside 4-8 yrs
+[22:47:55] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[22:48:07] [tab 1] Opened: Quality Engineer-Packages @ IBM (Bengaluru (Hybrid))
+[22:48:07] [tab 1] SKIPPED Quality Engineer-Packages @ IBM - no "Apply on company website" button
+[22:48:15] [tab 1] Opened: Principal Software Development Engineer in Test @ insightsoftware (India (Remote))
+[22:48:15] [tab 1] SKIPPED Principal Software Development Engineer in Test @ insightsoftware - no "Apply on company website" button
+[22:48:25] [tab 1] Opened: Quality Engineer-Automation @ IBM (Bengaluru (Hybrid))
+[22:48:25] [tab 1] SKIPPED Quality Engineer-Automation @ IBM - no "Apply on company website" button
+[22:48:33] [tab 1] Opened: Senior Test Engineer @ ICE (Hyderabad (On-site))
+[22:48:33] [tab 1] SKIPPED Senior Test Engineer @ ICE - no "Apply on company website" button
+[22:48:39] [tab 1] Opened: TEST ENGINEER L3 @ Wipro (Bengaluru)
+[22:48:39] [tab 1] SKIPPED TEST ENGINEER L3 @ Wipro - companyBlacklist: company blacklisted
+[22:48:49] [tab 1] Opened: Senior Automation QA Engineer @ Ciklum India (Chennai (Hybrid))
+[22:48:49] [tab 1] SKIPPED Senior Automation QA Engineer @ Ciklum India - experienceFilter: 3y outside 5-7 yrs
+[22:48:57] [tab 1] Opened: QA Analyst II @ ICE (Pune Division (On-site))
+[22:48:57] [tab 1] SKIPPED QA Analyst II @ ICE - experienceFilter: 3y outside 4+ yrs
+[22:49:03] [tab 1] Opened: Quality Assurance Engineer @ Whipl (India (Remote))
+[22:49:03] [tab 1] SKIPPED Quality Assurance Engineer @ Whipl - no "Apply on company website" button
+[22:49:13] [tab 1] Opened: Quality Engineer-Automation @ IBM (Hyderabad (Hybrid))
+[22:49:13] [tab 1] SKIPPED Quality Engineer-Automation @ IBM - no "Apply on company website" button
+[22:49:20] [tab 1] Opened: Quality Engineer-Automation @ IBM (Gurgaon (Hybrid))
+[22:49:20] [tab 1] SKIPPED Quality Engineer-Automation @ IBM - no "Apply on company website" button
+[22:49:27] [tab 1] Opened: Playwright Test Automation Engineer @ Capgemini Engineering (Bengaluru)
+[22:49:27] [tab 1] SKIPPED Playwright Test Automation Engineer @ Capgemini Engineering - companyBlacklist: company blacklisted
+[22:49:32] [tab 1] Searching "QA Automation Engineer" in India (page 3)
+[22:50:05] [tab 1] Searching "SDET" in India (page 1)
+[22:50:18] [tab 1] Opened: Automation Technical Lead @ Applied Materials India (Bengaluru)
+[22:50:18] [tab 1] SKIPPED Automation Technical Lead @ Applied Materials India - already applied on LinkedIn
+[22:50:25] [tab 1] Opened: Test Lead @ GE HealthCare (Bengaluru)
+[22:50:25] [tab 1] SKIPPED Test Lead @ GE HealthCare - experienceFilter: 3y outside 10+, 8+ yrs
+[22:50:30] [tab 1] Opened: R&D Engineer (GEN AI/ ML) @ Ubisoft India (Pune/Pimpri-Chinchwad Area (On-site))
+[22:50:30] [tab 1] SKIPPED R&D Engineer (GEN AI/ ML) @ Ubisoft India - experienceFilter: 3y outside 5-8 yrs
+[22:50:39] [tab 1] Opened: Senior Developer @ ICE (Hyderabad (On-site))
+[22:50:39] [tab 1] SKIPPED Senior Developer @ ICE - titleFilter: title missing required keyword
+[22:50:46] [tab 1] Searching "SDET" in India (page 2)
+[22:50:59] [tab 1] Opened: Senior Developer @ ICE (Hyderabad (On-site))
+[22:50:59] [tab 1] SKIPPED Senior Developer @ ICE - titleFilter: title missing required keyword
+[22:51:09] [tab 1] Opened: Quality Engineer-Data @ IBM (Gurgaon (Hybrid))
+[22:51:09] [tab 1] SKIPPED Quality Engineer-Data @ IBM - no "Apply on company website" button
+[22:51:19] [tab 1] Opened: DEVELOPER L3 @ Wipro (Hyderabad)
+[22:51:19] [tab 1] SKIPPED DEVELOPER L3 @ Wipro - titleFilter: title missing required keyword
+[22:51:27] [tab 1] Opened: Senior Engineer- Release and APSS Integration @ Qualcomm (Bengaluru)
+[22:51:27] [tab 1] SKIPPED Senior Engineer- Release and APSS Integration @ Qualcomm - titleFilter: title missing required keyword
+[22:51:36] [tab 1] Opened: DEVELOPER L3 @ Wipro (Pune Division)
+[22:51:36] [tab 1] SKIPPED DEVELOPER L3 @ Wipro - titleFilter: title missing required keyword
+[22:51:41] [tab 1] Searching "SDET" in India (page 3)
+[22:51:53] [tab 1] Opened: Software Engineer @ Bank of America (Chennai)
+[22:51:53] [tab 1] SKIPPED Software Engineer @ Bank of America - titleFilter: title missing required keyword
+[22:52:02] [tab 1] Opened: Senior Enterprise Software Engineer @ Medtronic (Hyderabad (Hybrid))
+[22:52:02] [tab 1] SKIPPED Senior Enterprise Software Engineer @ Medtronic - experienceFilter: 3y outside 5-8, 10+ yrs
+[22:52:10] [tab 1] Opened: Tech Lead– Verification Methodology/CAD @ Astera Labs (Bengaluru)
+[22:52:10] [tab 1] SKIPPED Tech Lead– Verification Methodology/CAD @ Astera Labs - experienceFilter: 3y outside 6-12 yrs
+[22:52:16] [tab 1] Opened: DEVELOPER L4 @ Wipro (Bengaluru)
+[22:52:16] [tab 1] SKIPPED DEVELOPER L4 @ Wipro - experienceFilter: 3y outside 5-8 yrs
+[22:52:23] [tab 1] Opened: Senior Engineer @ Infineon Technologies (Bengaluru East)
+[22:52:23] [tab 1] SKIPPED Senior Engineer @ Infineon Technologies - titleFilter: title missing required keyword
+[22:52:31] [tab 1] Opened: Data Quality Engineer @ General Mills (Mumbai Metropolitan Region)
+[22:52:31] [tab 1] SKIPPED Data Quality Engineer @ General Mills - experienceFilter: 3y outside 5-7 yrs
+[22:52:37] [tab 1] Opened: DEVELOPER L4 @ Wipro (Pune Division)
+[22:52:37] [tab 1] SKIPPED DEVELOPER L4 @ Wipro - experienceFilter: 3y outside 5-8 yrs
+[22:52:44] [tab 1] Opened: UI/UX Designer,  Backend Developer,  Cyber Security , Testing (QA),  Face of Digital Marketing , Social Media, Specialist Product Manager @ exerlio (Guntur East (Hybrid))
+[22:52:44] [tab 1] SKIPPED UI/UX Designer,  Backend Developer,  Cyber Security , Testing (QA),  Face of Digital Marketing , Social Media, Specialist Product Manager @ exerlio - titleFilter: title contains "manager"
+[22:52:54] [tab 1] Opened: DEVELOPER L4 @ Wipro (Pune Division)
+[22:52:54] [tab 1] SKIPPED DEVELOPER L4 @ Wipro - experienceFilter: 3y outside 5-8 yrs
+[22:53:01] [tab 1] Searching "SDET" in India (page 4)
+[22:53:34] [tab 1] Searching "Test Automation Engineer" in India (page 1)
+[22:53:42] [tab 1] Searching "Test Automation Engineer" in India (page 2)
+[22:53:55] [tab 1] Opened: Software Quality Assurance Engineer (Teradyne, India) @ Teradyne (India (Remote))
+[22:53:55] [tab 1] SKIPPED Software Quality Assurance Engineer (Teradyne, India) @ Teradyne - experienceFilter: 3y outside 4+ yrs
+[22:54:02] [tab 1] Searching "Test Automation Engineer" in India (page 3)
+[22:54:10] [tab 1] Searching "Test Automation Engineer" in India (page 4)
+[22:54:43] [tab 1] Searching "Software Engineer in Test" in India (page 1)
+[22:54:52] [tab 1] Searching "Software Engineer in Test" in India (page 2)
+[22:55:01] [tab 1] Searching "Software Engineer in Test" in India (page 3)
+[22:55:13] [tab 1] Opened: Software Test Engineer @ Scoutit (Bengaluru (Hybrid))
+[22:55:13] [tab 1] SKIPPED Software Test Engineer @ Scoutit - Easy Apply job - not applied (company-website project)
+[22:55:23] [tab 1] Opened: Quality Engineer-Data @ IBM (Bengaluru (Hybrid))
+[22:55:23] [tab 1] SKIPPED Quality Engineer-Data @ IBM - no "Apply on company website" button
+[22:55:31] [tab 1] Opened: Quality Assurance Engineer @ SAMARTH PRECISION (Chakan (On-site))
+[22:55:31] [tab 1] SKIPPED Quality Assurance Engineer @ SAMARTH PRECISION - Easy Apply job - not applied (company-website project)
+[22:55:37] [tab 1] Opened: IT Delivery @ Infosys (Bengaluru East)
+[22:55:37] [tab 1] SKIPPED IT Delivery @ Infosys - titleFilter: title missing required keyword
+[22:55:42] [tab 1] Opened: IT Delivery @ Infosys (Pune Division)
+[22:55:42] [tab 1] SKIPPED IT Delivery @ Infosys - titleFilter: title missing required keyword
+[22:55:48] [tab 1] Opened: DEVELOPER L3 @ Wipro (Pune Division)
+[22:55:48] [tab 1] SKIPPED DEVELOPER L3 @ Wipro - titleFilter: title missing required keyword
+[22:55:54] [tab 1] Opened: DEVELOPER L3 @ Wipro (Mumbai Metropolitan Region)
+[22:55:54] [tab 1] SKIPPED DEVELOPER L3 @ Wipro - titleFilter: title missing required keyword
+[22:55:57] [tab 1] Searching "Software Engineer in Test" in India (page 4)
+[22:56:30] [tab 1] Searching "Quality Assurance Engineer" in India (page 1)
+[22:56:43] [tab 1] Opened: Quality Engineer @ Everest Steel Fabricators (Faridabad (On-site))
+[22:56:43] [tab 1] SKIPPED Quality Engineer @ Everest Steel Fabricators - experienceFilter: 3y outside 0-1 yrs
+[22:56:54] [tab 1] Opened: Manual QA Tester @ Flexiple (India (Remote))
+[22:56:54] [tab 1] SKIPPED Manual QA Tester @ Flexiple - no "Apply on company website" button
+[22:57:02] [tab 1] Opened: Supplier Quality Analyst - Mechanical - Husky, Chennai (India) @ Husky Technologies (Chennai)
+[22:57:02] [tab 1] SKIPPED Supplier Quality Analyst - Mechanical - Husky, Chennai (India) @ Husky Technologies - experienceFilter: 3y outside 5+ yrs
+[22:57:10] [tab 1] Opened: Supplier Quality Analyst - Electrical - Husky, Chennai (India) @ Husky Technologies (Chennai)
+[22:57:10] [tab 1] SKIPPED Supplier Quality Analyst - Electrical - Husky, Chennai (India) @ Husky Technologies - experienceFilter: 3y outside 5+ yrs
+[22:57:18] [tab 1] Opened: Testing Engineer @ Tetra Pak (Pune Division)
+[22:57:18] [tab 1] SKIPPED Testing Engineer @ Tetra Pak - no "Apply on company website" button
+[22:57:22] [tab 1] Searching "Quality Assurance Engineer" in India (page 2)
+[22:57:34] [tab 1] Opened: Product Engineer - Sr Staff, DFT/ Design for Test @ Synopsys Inc (Bengaluru)
+[22:57:35] [tab 1] SKIPPED Product Engineer - Sr Staff, DFT/ Design for Test @ Synopsys Inc - experienceFilter: 3y outside 8-12 yrs
+[22:57:44] [tab 1] Opened: Quality Engineer @ Adani Enterprises Limited (Andhra Pradesh, India)
+[22:57:44] [tab 1] SKIPPED Quality Engineer @ Adani Enterprises Limited - already applied on LinkedIn
+[22:57:52] [tab 1] Opened: Mainframe Tester @ Infosys (Hyderabad)
+[22:57:52] [tab 1] SKIPPED Mainframe Tester @ Infosys - companyBlacklist: company blacklisted
+[22:58:00] [tab 1] Opened: TEST ENGINEER L3 @ Wipro (Bengaluru)
+[22:58:00] [tab 1] SKIPPED TEST ENGINEER L3 @ Wipro - companyBlacklist: company blacklisted
+[22:58:09] [tab 1] Opened: MEP BIM QA/QC Engineer @ TechnoStruct, LLC (India (Remote))
+[22:58:09] [tab 1] SKIPPED MEP BIM QA/QC Engineer @ TechnoStruct, LLC - titleFilter: title contains "qc"
+[22:58:17] [tab 1] Opened: Manual QA Engineer - Revenue Cycle Management(Healthcare) @ Talentgigs (Chennai (On-site))
+[22:58:17] [tab 1] SKIPPED Manual QA Engineer - Revenue Cycle Management(Healthcare) @ Talentgigs - Easy Apply job - not applied (company-website project)
+[22:58:27] [tab 1] Opened: Customer Quality @ SEGULA Technologies (Chennai)
+[22:58:27] [tab 1] SKIPPED Customer Quality @ SEGULA Technologies - already applied on LinkedIn
+[22:58:34] [tab 1] Opened: MEP QA-QC Engineer @ Casagrand Premier Builder Limited (Coimbatore (On-site))
+[22:58:34] [tab 1] SKIPPED MEP QA-QC Engineer @ Casagrand Premier Builder Limited - titleFilter: title contains "qc"
+[22:58:43] [tab 1] Opened: Quality incharge @ A1 concrete solutions (Bagha Purana (On-site))
+[22:58:43] [tab 1] SKIPPED Quality incharge @ A1 concrete solutions - Easy Apply job - not applied (company-website project)
+[22:58:48] [tab 1] Searching "Quality Assurance Engineer" in India (page 3)
+[22:59:04] [tab 1] Opened: QA Lead @ Instawork (Bengaluru)
+[22:59:04] [tab 1] SKIPPED QA Lead @ Instawork - no "Apply on company website" button
+[22:59:14] [tab 1] Opened: Senior Manual QA Engineer - RCM(U.S Healthcare) @ Talentgigs (Chennai (On-site))
+[22:59:14] [tab 1] SKIPPED Senior Manual QA Engineer - RCM(U.S Healthcare) @ Talentgigs - experienceFilter: 3y outside 5-8 yrs
+[22:59:24] [tab 1] Opened: Production Quality Assurance Specialist - Incoming Quality @ Arabelle Solutions (Sanand)
+[22:59:24] [tab 1] SKIPPED Production Quality Assurance Specialist - Incoming Quality @ Arabelle Solutions - experienceFilter: 3y outside 5-7 yrs
+[22:59:30] [tab 1] Opened: Deputy Manager - Quality (Electrical) @ Adani Natural Resources (Ahmedabad)
+[22:59:30] [tab 1] SKIPPED Deputy Manager - Quality (Electrical) @ Adani Natural Resources - experienceFilter: 3y outside 8+ yrs
+[22:59:37] [tab 1] Opened: Functional Tester (QA)-Senior Associate @ PwC Acceleration Center India (Bengaluru East)
+[22:59:37] [tab 1] SKIPPED Functional Tester (QA)-Senior Associate @ PwC Acceleration Center India - experienceFilter: 3y outside 4-8, 4+ yrs
+[22:59:46] [tab 1] Opened: Quality Control Engineer @ UltraTech Cement (Maharashtra, India)
+[22:59:46] [tab 1] SKIPPED Quality Control Engineer @ UltraTech Cement - titleFilter: title contains "quality control"
+[22:59:53] [tab 1] Opened: Manager - QA/QC [F/M/D] @ EagleBurgmann (Chennai (On-site))
+[22:59:53] [tab 1] SKIPPED Manager - QA/QC [F/M/D] @ EagleBurgmann - titleFilter: title contains "manager"
+[23:00:01] [tab 1] Opened: Chemical Lab Specialist - Bushings @ Hitachi Energy (Halol (On-site))
+[23:00:01] [tab 1] SKIPPED Chemical Lab Specialist - Bushings @ Hitachi Energy - experienceFilter: 3y outside 6-8 yrs
+[23:00:11] [tab 1] Opened: SQS - Senior Executive Goa @ Bacardi (Goa, India)
+[23:00:11] [tab 1] SKIPPED SQS - Senior Executive Goa @ Bacardi - titleFilter: title missing required keyword
+[23:00:21] [tab 1] Opened: Discipline Engineer @ Valeo (Chennai)
+[23:00:21] [tab 1] SKIPPED Discipline Engineer @ Valeo - titleFilter: title missing required keyword
+[23:00:25] [tab 1] Searching "Quality Assurance Engineer" in India (page 4)
+[23:00:40] [tab 1] Opened: Sr. Executive / AM - Customer Quality (M/F/D) @ Valeo (Pune District)
+[23:00:40] [tab 1] SKIPPED Sr. Executive / AM - Customer Quality (M/F/D) @ Valeo - no "Apply on company website" button
+[23:00:49] [tab 1] Opened: Sr Serviceability Engineer - Life Cycle Manager (LCM) @ Nutanix (Bengaluru)
+[23:00:49] [tab 1] SKIPPED Sr Serviceability Engineer - Life Cycle Manager (LCM) @ Nutanix - experienceFilter: 3y outside 5+ yrs
+[23:00:58] [tab 1] Opened: Manager - SQA @ Valeo (Chennai)
+[23:00:58] [tab 1] SKIPPED Manager - SQA @ Valeo - titleFilter: title contains "manager"
+[23:01:05] [tab 1] Opened: Deputy Manager @ Adani Solar (Mundra)
+[23:01:05] [tab 1] SKIPPED Deputy Manager @ Adani Solar - titleFilter: title contains "manager"
+[23:01:12] [tab 1] Opened: Senior Test & Evaluation Engineer @ Emerson (Pune Division (On-site))
+[23:01:12] [tab 1] SKIPPED Senior Test & Evaluation Engineer @ Emerson - experienceFilter: 3y outside 8+, 5+ yrs
+[23:01:19] [tab 1] Opened: Quality Control Inspector @ Rockwell Automation (Chennai (On-site))
+[23:01:19] [tab 1] SKIPPED Quality Control Inspector @ Rockwell Automation - titleFilter: title contains "quality control"
+[23:01:29] [tab 1] Opened: Quality Control Executive @ Ambika Industries (Bharuch (On-site))
+[23:01:29] [tab 1] SKIPPED Quality Control Executive @ Ambika Industries - titleFilter: title contains "quality control"
+[23:01:36] [tab 1] Opened: HMI PAT @ TATA Marcopolo Motors Ltd. Dharwad (Pune/Pimpri-Chinchwad Area)
+[23:01:36] [tab 1] SKIPPED HMI PAT @ TATA Marcopolo Motors Ltd. Dharwad - titleFilter: title missing required keyword
+[23:01:44] [tab 1] Opened: Plant In charge Quality @ UltraTech Cement (Maharashtra, India)
+[23:01:44] [tab 1] SKIPPED Plant In charge Quality @ UltraTech Cement - no "Apply on company website" button
+[23:01:52] [tab 1] Opened: Senior Local Product Engineer @ NVIDIA (Pune City)
+[23:01:52] [tab 1] SKIPPED Senior Local Product Engineer @ NVIDIA - experienceFilter: 3y outside 5+ yrs
+[23:01:59] [tab 1] Opened: Discipline Engineer @ Valeo (Chennai)
+[23:01:59] [tab 1] SKIPPED Discipline Engineer @ Valeo - titleFilter: title missing required keyword
+[23:02:09] [tab 1] Opened: Discipline Engineer @ Valeo (Chennai)
+[23:02:09] [tab 1] SKIPPED Discipline Engineer @ Valeo - titleFilter: title missing required keyword
+[23:02:18] [tab 1] Opened: QA Tester @ GLARK SOLUTIONS (Nandyal (Remote))
+[23:02:18] [tab 1] SKIPPED QA Tester @ GLARK SOLUTIONS - Easy Apply job - not applied (company-website project)
+[23:02:27] [tab 1] Opened: Test Engineer II (Mechanical) @ MKS Inc. (Bangalore Rural)
+[23:02:27] [tab 1] SKIPPED Test Engineer II (Mechanical) @ MKS Inc. - experienceFilter: 3y outside 4+ yrs
+[23:02:36] [tab 1] Opened: Quality Analyst @ Guidehouse (Chennai (On-site))
+[23:02:36] [tab 1] SKIPPED Quality Analyst @ Guidehouse - no "Apply on company website" button
+[23:02:43] [tab 1] Opened: Avaloq Functional Tester (10) @ Synpulse (Pune Division (Hybrid))
+[23:02:43] [tab 1] SKIPPED Avaloq Functional Tester (10) @ Synpulse - no "Apply on company website" button
+[23:02:51] [tab 1] Opened: Test Design Engineer @ Siemens (Nashik (On-site))
+[23:02:51] [tab 1] SKIPPED Test Design Engineer @ Siemens - no "Apply on company website" button
+[23:02:56] [tab 1] Searching "Quality Assurance Engineer" in India (page 5)
+[23:03:11] [tab 1] Opened: Product Engineer @ Flexiple (Bengaluru (On-site))
+[23:03:11] [tab 1] SKIPPED Product Engineer @ Flexiple - titleFilter: title missing required keyword
+[23:03:20] [tab 1] Opened: SAP QM Consultant, Functional Transformation @ Deloitte (Hyderabad)
+[23:03:20] [tab 1] SKIPPED SAP QM Consultant, Functional Transformation @ Deloitte - titleFilter: title missing required keyword
+[23:03:30] [tab 1] Opened: Quality Assurance Coordinator @ Schreiber Foods (Baramati)
+[23:03:30] [tab 1] SKIPPED Quality Assurance Coordinator @ Schreiber Foods - no "Apply on company website" button
+[23:03:40] [tab 1] Opened: Senior Business Execution Consultant @ Wells Fargo (Bengaluru)
+[23:03:40] [tab 1] SKIPPED Senior Business Execution Consultant @ Wells Fargo - experienceFilter: 3y outside 4+ yrs
+[23:03:50] [tab 1] Opened: Systems Engineer @ Cubic Transportation Systems (Greater Hyderabad Area)
+[23:03:50] [tab 1] SKIPPED Systems Engineer @ Cubic Transportation Systems - titleFilter: title missing required keyword
+[23:04:01] [tab 1] Opened: Senior Engineer @ Adani Solar (Mundra)
+[23:04:01] [tab 1] SKIPPED Senior Engineer @ Adani Solar - experienceFilter: 3y outside 8-12, 4-6 yrs
+[23:04:11] [tab 1] Opened: SYSTEM ENGINEER @ Visteon Corporation (Chennai)
+[23:04:11] [tab 1] SKIPPED SYSTEM ENGINEER @ Visteon Corporation - experienceFilter: 3y outside 6+ yrs
+[23:04:18] [tab 1] Opened: Customer Quality Head - Automotive Components @ Orangemint Technologies Pvt Ltd (Pune Division (On-site))
+[23:04:18] [tab 1] SKIPPED Customer Quality Head - Automotive Components @ Orangemint Technologies Pvt Ltd - experienceFilter: 3y outside 10+, 10+, 20+ yrs
+[23:04:27] [tab 1] Opened: Localization Engineer @ Actalent (Bengaluru)
+[23:04:27] [tab 1] SKIPPED Localization Engineer @ Actalent - experienceFilter: 3y outside 40+ yrs
+[23:04:36] [tab 1] Opened: Senior Product Manager - Quality Systems @ GSK (Bengaluru)
+[23:04:36] [tab 1] SKIPPED Senior Product Manager - Quality Systems @ GSK - titleFilter: title contains "manager"
+[23:04:45] [tab 1] Opened: Senior Systems Engineer @ Cubic Transportation Systems (Greater Hyderabad Area)
+[23:04:45] [tab 1] SKIPPED Senior Systems Engineer @ Cubic Transportation Systems - titleFilter: title missing required keyword
+[23:04:55] [tab 1] Opened: Jr. Engineer @ Tempsens Instruments Pvt Ltd (Udaipur)
+[23:04:55] [tab 1] SKIPPED Jr. Engineer @ Tempsens Instruments Pvt Ltd - experienceFilter: 3y outside 0-1 yrs
+[23:05:02] [tab 1] Opened: SAP QM Senior Consultant @ Deloitte (Pune Division)
+[23:05:02] [tab 1] SKIPPED SAP QM Senior Consultant @ Deloitte - experienceFilter: 3y outside 6-10 yrs
+[23:05:09] [tab 1] Opened: DEVELOPER L3 @ Wipro (Bengaluru)
+[23:05:09] [tab 1] SKIPPED DEVELOPER L3 @ Wipro - titleFilter: title missing required keyword
+[23:05:18] [tab 1] Opened: Officer, Quality Control Testing @ Amneal Pharmaceuticals (Dahej (On-site))
+[23:05:18] [tab 1] SKIPPED Officer, Quality Control Testing @ Amneal Pharmaceuticals - titleFilter: title contains "quality control"
+[23:05:25] [tab 1] Opened: Intern @ Versigent (Pune/Pimpri-Chinchwad Area)
+[23:05:25] [tab 1] SKIPPED Intern @ Versigent - titleFilter: title contains "intern"
+[23:05:32] [tab 1] Opened: Senior Data Quality @ GoodSpace AI (Gurugram (On-site))
+[23:05:32] [tab 1] SKIPPED Senior Data Quality @ GoodSpace AI - experienceFilter: 3y outside 8-10, 8-10 yrs
+[23:05:38] [tab 1] Opened: Product Functional Test Mechanical Tech - Level II - SHOP @ Cummins India (Pune Division (On-site))
+[23:05:38] [tab 1] SKIPPED Product Functional Test Mechanical Tech - Level II - SHOP @ Cummins India - titleFilter: title contains "mechanical"
+[23:05:46] [tab 1] Opened: Project & Business Operations Executive @ Bytezera (Coimbatore (On-site))
+[23:05:46] [tab 1] SKIPPED Project & Business Operations Executive @ Bytezera - titleFilter: title missing required keyword
+[23:05:55] [tab 1] Opened: Executive Process Engineering (M/F/D) @ Valeo (Pune District)
+[23:05:55] [tab 1] SKIPPED Executive Process Engineering (M/F/D) @ Valeo - titleFilter: title missing required keyword
+[23:06:06] [tab 1] Opened: Engineering Mechanical Engineer @ Valeo (Chennai)
+[23:06:06] [tab 1] SKIPPED Engineering Mechanical Engineer @ Valeo - experienceFilter: 3y outside 8-10 yrs
+[23:06:15] [tab 1] Opened: Lead Auditor QMS & IATF @ TÜV SÜD (Greater Rajkot Area (On-site))
+[23:06:15] [tab 1] SKIPPED Lead Auditor QMS & IATF @ TÜV SÜD - experienceFilter: 3y outside 5+, 6+ yrs
+[23:06:25] [tab 1] Opened: Deputy Manager @ Adani Solar (Mundra)
+[23:06:25] [tab 1] SKIPPED Deputy Manager @ Adani Solar - experienceFilter: 3y outside 5-8 yrs
+[23:06:30] [tab 1] Searching "Quality Assurance Engineer" in India (page 6)
+[23:06:44] [tab 1] Opened: Platform Software Engineer 2 @ Oracle (Ahmedabad (On-site))
+[23:06:44] [tab 1] SKIPPED Platform Software Engineer 2 @ Oracle - titleFilter: title missing required keyword
+[23:06:52] [tab 1] Opened: Quality  Inspector – Production Line @ GIC Industrial Components LLP (Jamnagar (On-site))
+[23:06:52] [tab 1] SKIPPED Quality  Inspector – Production Line @ GIC Industrial Components LLP - titleFilter: title contains "production"
+[23:06:59] [tab 1] Opened: Senior Discipline Engineer @ Valeo (Chennai)
+[23:06:59] [tab 1] SKIPPED Senior Discipline Engineer @ Valeo - titleFilter: title missing required keyword
+[23:07:07] [tab 1] Opened: DEVELOPER L4 @ Wipro (Bengaluru)
+[23:07:07] [tab 1] SKIPPED DEVELOPER L4 @ Wipro - experienceFilter: 3y outside 5-8 yrs
+[23:07:14] [tab 1] Opened: DEVELOPER L3 @ Wipro (Chennai)
+[23:07:14] [tab 1] SKIPPED DEVELOPER L3 @ Wipro - titleFilter: title missing required keyword
+[23:07:20] [tab 1] Opened: Senior Analyst, Manufacturing Engineering @ Danfoss (Pune Division (On-site))
+[23:07:20] [tab 1] SKIPPED Senior Analyst, Manufacturing Engineering @ Danfoss - experienceFilter: 3y outside 10+ yrs
+[23:07:49] Run settings: window=week  locations=India  titles=9  mode=LIVE
+[23:07:52] Already logged in.
+[23:07:52] Mode: LIVE (will submit)
+[23:07:52] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[23:08:06] [tab 1] Opened: Testing-Automation-Senior @ EY (Bengaluru)
+[23:08:06] [tab 1] SKIPPED Testing-Automation-Senior @ EY - already applied on LinkedIn
+[23:08:12] [tab 1] Opened: SDET @ Sony India Software Centre (Bengaluru)
+[23:08:12] [tab 1] SKIPPED SDET @ Sony India Software Centre - already applied on LinkedIn
+[23:08:18] [tab 1] Opened: QA Automation Engineer @ Jobgether (India (Remote))
+[23:08:18] [tab 1] SKIPPED QA Automation Engineer @ Jobgether - already applied on LinkedIn
+[23:08:25] [tab 1] Opened: Junior Software Development Engineer in Test, Sales Engineering @ Apple (Hyderabad)
+[23:08:25] [tab 1] SKIPPED Junior Software Development Engineer in Test, Sales Engineering @ Apple - experienceFilter: 3y outside 1-2 yrs
+[23:08:35] [tab 1] Opened: Automation Test Professional - Playwright/Selenium/Python @ Siemens Healthineers (Bengaluru)
+[23:08:35] [tab 1] SKIPPED Automation Test Professional - Playwright/Selenium/Python @ Siemens Healthineers - already applied on LinkedIn
+[23:08:41] [tab 1] Opened: Test Automation Engineer - GUI @ Festo (Bengaluru)
+[23:08:41] [tab 1] SKIPPED Test Automation Engineer - GUI @ Festo - already applied on LinkedIn
+[23:08:50] [tab 1] Opened: Software Development Engineer in Test(SDET) @ Quest Global (Bengaluru)
+[23:08:50] [tab 1] SKIPPED Software Development Engineer in Test(SDET) @ Quest Global - experienceFilter: 3y outside 5-6 yrs
+[23:08:58] [tab 1] Opened: QA Engineer @ Ziff Davis (India (Remote))
+[23:08:58] [tab 1] SKIPPED QA Engineer @ Ziff Davis - already applied on LinkedIn
+[23:09:07] [tab 1] Opened: Software Developer in Test @ Ivanti (Bengaluru (Hybrid))
+[23:09:07] [tab 1] SKIPPED Software Developer in Test @ Ivanti - already applied on LinkedIn
+[23:09:15] [tab 1] Opened: Playwright Test Automation Engineer @ Capgemini (Bengaluru)
+[23:09:15] [tab 1] SKIPPED Playwright Test Automation Engineer @ Capgemini - companyBlacklist: company blacklisted
+[23:09:24] [tab 1] Opened: Software Engineer @ Sandisk (Bengaluru (On-site))
+[23:09:24] [tab 1] SKIPPED Software Engineer @ Sandisk - titleFilter: title missing required keyword
+[23:09:33] [tab 1] Opened: Quality Engineer @ Capgemini (Chennai)
+[23:09:33] [tab 1] SKIPPED Quality Engineer @ Capgemini - companyBlacklist: company blacklisted
+[23:09:41] [tab 1] Opened: QA Engineer @ Jobgether (India (Remote))
+[23:09:41] [tab 1] SKIPPED QA Engineer @ Jobgether - already applied on LinkedIn
+[23:09:51] [tab 1] Opened: Automation Engineer (SJ-ABB) @ SE Mentor Solutions (Bengaluru (On-site))
+[23:09:51] [tab 1] SKIPPED Automation Engineer (SJ-ABB) @ SE Mentor Solutions - already applied on LinkedIn
+[23:10:00] [tab 1] Opened: Automation QA Engineer @ Agivant Technologies (Hyderabad (On-site))
+[23:10:00] [tab 1] SKIPPED Automation QA Engineer @ Agivant Technologies - already applied on LinkedIn
+[23:10:10] [tab 1] Opened: Quality Engineer – Automation @ Arohana Tech Solutions Private Limited (Greater Bengaluru Area (On-site))
+[23:10:10] [tab 1] SKIPPED Quality Engineer – Automation @ Arohana Tech Solutions Private Limited - already applied on LinkedIn
+[23:10:16] [tab 1] Opened: Software Development Engineer in Test @ Akamai Technologies (Bengaluru (Remote))
+[23:10:16] [tab 1] SKIPPED Software Development Engineer in Test @ Akamai Technologies - already applied on LinkedIn
+[23:10:23] [tab 1] Opened: SENIOR TEST ENGINEER - Automation testing @ Happiest Minds Technologies (Bengaluru)
+[23:10:23] [tab 1] SKIPPED SENIOR TEST ENGINEER - Automation testing @ Happiest Minds Technologies - companyBlacklist: company blacklisted
+[23:10:30] [tab 1] Opened: Software QA Test Engineer @ JENOPTIK (Bengaluru (On-site))
+[23:10:30] [tab 1] SKIPPED Software QA Test Engineer @ JENOPTIK - experienceFilter: 3y outside 4+ yrs
+[23:10:38] [tab 1] Opened: QA Automation Engineer @ PairSoft (Ahmedabad (Remote))
+[23:10:38] [tab 1] SKIPPED QA Automation Engineer @ PairSoft - already applied on LinkedIn
+[23:10:47] [tab 1] Opened: Senior Automation Test Engineer @ Quest Global (Bengaluru)
+[23:10:47] [tab 1] SKIPPED Senior Automation Test Engineer @ Quest Global - experienceFilter: 3y outside 4+ yrs
+[23:10:53] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[23:11:05] [tab 1] Opened: Software Development Engineer in Test(SDET) @ Quest Global (Bengaluru)
+[23:11:05] [tab 1] SKIPPED Software Development Engineer in Test(SDET) @ Quest Global - experienceFilter: 3y outside 7-8 yrs
+[23:11:11] [tab 1] Opened: Software Development Engineer in Test (SDET) @ Jobgether (India (Remote))
+[23:11:11] [tab 1] SKIPPED Software Development Engineer in Test (SDET) @ Jobgether - experienceFilter: 3y outside 4+ yrs
+[23:11:21] [tab 1] Opened: QA Automation Engineer – Python @ Synechron (Bengaluru East)
+[23:11:21] [tab 1] SKIPPED QA Automation Engineer – Python @ Synechron - already applied on LinkedIn
+[23:11:29] [tab 1] Opened: Quality Assurance Engineer (Enterprise Solutions) @ Jobgether (India (Remote))
+[23:11:29] [tab 1] SKIPPED Quality Assurance Engineer (Enterprise Solutions) @ Jobgether - experienceFilter: 3y outside 5+ yrs
+[23:11:38] [tab 1] Opened: Senior Test Engineer @ DHL (Chennai)
+[23:11:38] [tab 1] SKIPPED Senior Test Engineer @ DHL - already applied on LinkedIn
+[23:11:47] [tab 1] Opened: Software Development Engineer in Test @ Esko (Bengaluru East (Hybrid))
+[23:11:47] [tab 1] SKIPPED Software Development Engineer in Test @ Esko - experienceFilter: 3y outside 5+ yrs
+[23:11:58] [tab 1] Opened: SDET II @ Netomi (Gurugram (Remote))
+[23:11:58] [tab 1] SKIPPED SDET II @ Netomi - experienceFilter: 3y outside 4-6 yrs
+[23:12:05] [tab 1] Opened: Softobiz - QA Engineer - Manual &amp; Automation @ Softobiz (Kochi)
+[23:12:05] [tab 1] SKIPPED Softobiz - QA Engineer - Manual &amp; Automation @ Softobiz - experienceFilter: 3y outside 6-10 yrs
+[23:12:14] [tab 1] Opened: Test Engineer @ Bajaj Finserv (Pune Division (On-site))
+[23:12:14] [tab 1] SKIPPED Test Engineer @ Bajaj Finserv - already applied on LinkedIn
+[23:12:24] [tab 1] Opened: SW Test Development Engineer 2 @ Dexcom (Bengaluru)
+[23:12:24] [tab 1] SKIPPED SW Test Development Engineer 2 @ Dexcom - already applied on LinkedIn
+[23:12:33] [tab 1] Opened: Quality Assurance Tester @ AMISEQ (Bengaluru (Hybrid))
+[23:12:33] [tab 1] SKIPPED Quality Assurance Tester @ AMISEQ - already applied on LinkedIn
+[23:12:42] [tab 1] Opened: Senior Test Automation Engineer @ Capgemini Engineering (Hyderabad)
+[23:12:42] [tab 1] SKIPPED Senior Test Automation Engineer @ Capgemini Engineering - companyBlacklist: company blacklisted
+[23:12:48] [tab 1] Opened: Senior Software Developer in Test @ Ivanti (Bengaluru (Hybrid))
+[23:12:48] [tab 1] SKIPPED Senior Software Developer in Test @ Ivanti - experienceFilter: 3y outside 5+ yrs
+[23:12:57] [tab 1] Opened: Manual+Automation QA @ RChilli Inc. (Sahibzada Ajit Singh Nagar (On-site))
+[23:12:57] [tab 1] SKIPPED Manual+Automation QA @ RChilli Inc. - already applied on LinkedIn
+[23:13:06] [tab 1] Opened: Api Test Engineer @ Infosys (Bengaluru East)
+[23:13:06] [tab 1] SKIPPED Api Test Engineer @ Infosys - companyBlacklist: company blacklisted
+[23:13:14] [tab 1] Opened: API and UI automation engineer @ BNP Paribas (Tamil Nadu, India)
+[23:13:14] [tab 1] SKIPPED API and UI automation engineer @ BNP Paribas - experienceFilter: 3y outside 5+ yrs
+[23:13:21] [tab 1] Opened: Quality Assurance Engineer @ GitLab (Bengaluru (Remote))
+[23:13:21] [tab 1] SKIPPED Quality Assurance Engineer @ GitLab - already applied on LinkedIn
+[23:13:28] [tab 1] Opened: Quality Assurance Engineer @ Synechron (Greater Chennai Area)
+[23:13:28] [tab 1] SKIPPED Quality Assurance Engineer @ Synechron - experienceFilter: 3y outside 5+, 5+ yrs
+[23:13:37] [tab 1] Opened: Senior QA Engineer @ BreachLock, Inc. (Pune Division (On-site))
+[23:13:37] [tab 1] SKIPPED Senior QA Engineer @ BreachLock, Inc. - experienceFilter: 3y outside 4+ yrs
+[23:13:47] [tab 1] Opened: TEST MODULE LEAD - Automation testing @ Happiest Minds Technologies (Bengaluru)
+[23:13:47] [tab 1] SKIPPED TEST MODULE LEAD - Automation testing @ Happiest Minds Technologies - experienceFilter: 3y outside 4-8 yrs
+[23:13:58] [tab 1] Opened: QA – Automation Engineer @ Wavity Inc. (Hyderabad)
+[23:13:58] [tab 1] SKIPPED QA – Automation Engineer @ Wavity Inc. - already applied on LinkedIn
+[23:14:03] [tab 1] Opened: Test Automation Engineer @ Accenture in India (Bengaluru)
+[23:14:03] [tab 1] SKIPPED Test Automation Engineer @ Accenture in India - companyBlacklist: company blacklisted
+[23:14:09] [tab 1] Searching "QA Automation Engineer" in India (page 3)
+[23:14:24] [tab 1] Opened: Software Validation Engineer @ Alstom (Bengaluru)
+[23:14:24] [tab 1] SKIPPED Software Validation Engineer @ Alstom - titleFilter: title missing required keyword
+[23:14:30] [tab 1] Opened: Senior Automation QA Engineer @ Jobgether (India (Remote))
+[23:14:30] [tab 1] SKIPPED Senior Automation QA Engineer @ Jobgether - already applied on LinkedIn
+[23:14:39] [tab 1] Opened: Quality Assurance Engineer @ Jobgether (India (Remote))
+[23:14:39] [tab 1] SKIPPED Quality Assurance Engineer @ Jobgether - already applied on LinkedIn
+[23:14:46] [tab 1] Opened: QA Engineer @ Consumer Tech (Hojai (On-site))
+[23:14:46] [tab 1] SKIPPED QA Engineer @ Consumer Tech - already applied on LinkedIn
+[23:14:56] [tab 1] Opened: QA Automation Tester - 1Shljp00014025 @ ITJobNotify (Karnataka, India)
+[23:14:56] [tab 1] SKIPPED QA Automation Tester - 1Shljp00014025 @ ITJobNotify - already applied on LinkedIn
+[23:15:07] [tab 1] Opened: Software Engineer / Senior Software Engineer – Automation Testing @ Stryker (Gurugram (On-site))
+[23:15:07] [tab 1] SKIPPED Software Engineer / Senior Software Engineer – Automation Testing @ Stryker - already applied on LinkedIn
+[23:15:13] [tab 1] Opened: Junior Software Engineer – System QA @ Cisco (Bengaluru)
+[23:15:13] [tab 1] SKIPPED Junior Software Engineer – System QA @ Cisco - already applied on LinkedIn
+[23:15:22] [tab 1] Opened: Software Development Engineer in Test - AI @ Newfold Digital (India (Remote))
+[23:15:22] [tab 1] SKIPPED Software Development Engineer in Test - AI @ Newfold Digital - already applied on LinkedIn
+[23:15:28] [tab 1] Opened: QA Automation Engineer @ NETGEAR (Bengaluru (Hybrid))
+[23:15:29] [tab 1] SKIPPED QA Automation Engineer @ NETGEAR - already applied on LinkedIn
+[23:15:37] [tab 1] Opened: Senior QA Analyst | AI-Assisted QA - Remote @ McFadyen Digital (Kochi (Remote))
+[23:15:37] [tab 1] SKIPPED Senior QA Analyst | AI-Assisted QA - Remote @ McFadyen Digital - experienceFilter: 3y outside 5-7 yrs
+[23:17:47] Run settings: window=week  locations=India  titles=9  mode=SCAN (report only, never applies)
+[23:17:50] Already logged in.
+[23:17:50] Mode: SCAN (reads each job description and lists the matching jobs; it never applies).
+[23:17:50] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[23:18:04] [tab 1] SKIP Testing-Automation-Senior @ EY - already applied on LinkedIn
+[23:18:14] [tab 1] SKIP SDET @ Sony India Software Centre - already applied on LinkedIn
+[23:18:21] [tab 1] SKIP QA Automation Engineer @ Jobgether - already applied on LinkedIn
+[23:18:27] [tab 1] SKIP Software Engineer in Test @ Scoutit - already applied on LinkedIn
+[23:18:33] [tab 1] SKIP Junior Software Development Engineer in Test, Sales Engineering @ Apple - experienceFilter: 3y outside 1-2 yrs
+[23:18:42] [tab 1] SKIP Automation Test Professional - Playwright/Selenium/Python @ Siemens Healthineers - already applied on LinkedIn
+[23:18:50] [tab 1] SKIP Test Automation Engineer - GUI @ Festo - already applied on LinkedIn
+[23:18:57] [tab 1] SKIP Software Development Engineer in Test(SDET) @ Quest Global - experienceFilter: 3y outside 5-6 yrs
+[23:19:03] [tab 1] SKIP QA Engineer @ Ziff Davis - already applied on LinkedIn
+[23:19:13] [tab 1] SKIP Software Developer in Test @ Ivanti - already applied on LinkedIn
+[23:19:20] [tab 1] SKIP Playwright Test Automation Engineer @ Capgemini - companyBlacklist: company blacklisted
+[23:19:31] [tab 1] SKIP Software Engineer @ Sandisk - titleFilter: title missing required keyword
+[23:19:37] [tab 1] SKIP Quality Engineer @ Capgemini - companyBlacklist: company blacklisted
+[23:19:47] [tab 1] SKIP QA Engineer @ Jobgether - already applied on LinkedIn
+[23:19:56] [tab 1] SKIP Automation Engineer (SJ-ABB) @ SE Mentor Solutions - already applied on LinkedIn
+[23:20:06] [tab 1] SKIP Automation QA Engineer @ Agivant Technologies - already applied on LinkedIn
+[23:20:14] [tab 1] SKIP Quality Engineer – Automation @ Arohana Tech Solutions Private Limited - already applied on LinkedIn
+[23:20:20] [tab 1] SKIP Software Development Engineer in Test @ Akamai Technologies - already applied on LinkedIn
+[23:20:31] [tab 1] SKIP SENIOR TEST ENGINEER - Automation testing @ Happiest Minds Technologies - companyBlacklist: company blacklisted
+[23:20:41] [tab 1] SKIP Software QA Test Engineer @ JENOPTIK - experienceFilter: 3y outside 4+ yrs
+[23:20:49] [tab 1] SKIP QA Automation Engineer @ PairSoft - already applied on LinkedIn
+[23:21:00] [tab 1] SKIP Senior Automation Test Engineer @ Quest Global - experienceFilter: 3y outside 4+ yrs
+[23:21:07] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[23:21:20] [tab 1] SKIP Software Development Engineer in Test(SDET) @ Quest Global - experienceFilter: 3y outside 7-8 yrs
+[23:21:31] [tab 1] SKIP Software Development Engineer in Test (SDET) @ Jobgether - experienceFilter: 3y outside 4+ yrs
+[23:21:37] [tab 1] SKIP QA Automation Engineer – Python @ Synechron - already applied on LinkedIn
+[23:21:46] [tab 1] SKIP Quality Assurance Engineer (Enterprise Solutions) @ Jobgether - experienceFilter: 3y outside 5+ yrs
+[23:21:53] [tab 1] SKIP Senior Test Engineer @ DHL - already applied on LinkedIn
+[23:21:59] [tab 1] SKIP Software Development Engineer in Test @ Esko - experienceFilter: 3y outside 5+ yrs
+[23:22:05] [tab 1] SKIP SDET II @ Netomi - experienceFilter: 3y outside 4-6 yrs
+[23:22:13] [tab 1] SKIP Softobiz - QA Engineer - Manual &amp; Automation @ Softobiz - experienceFilter: 3y outside 6-10 yrs
+[23:22:21] [tab 1] SKIP Test Engineer @ Bajaj Finserv - already applied on LinkedIn
+[23:22:28] [tab 1] SKIP SW Test Development Engineer 2 @ Dexcom - already applied on LinkedIn
+[23:22:37] [tab 1] SKIP Quality Assurance Tester @ AMISEQ - already applied on LinkedIn
+[23:22:46] [tab 1] SKIP Senior Test Automation Engineer @ Capgemini Engineering - companyBlacklist: company blacklisted
+[23:22:53] [tab 1] SKIP Senior Software Developer in Test @ Ivanti - experienceFilter: 3y outside 5+ yrs
+[23:23:01] [tab 1] SKIP Manual+Automation QA @ RChilli Inc. - already applied on LinkedIn
+[23:23:10] [tab 1] SKIP Api Test Engineer @ Infosys - companyBlacklist: company blacklisted
+[23:23:18] [tab 1] SKIP API and UI automation engineer @ BNP Paribas - experienceFilter: 3y outside 5+ yrs
+[23:23:29] [tab 1] SKIP Sr. QA (Selenium & Python) - Immediate Joiners Only @ SOAIS - experienceFilter: 3y outside 8-10, 8-10, 8-10 yrs
+[23:23:36] [tab 1] SKIP Quality Assurance Engineer @ GitLab - already applied on LinkedIn
+[23:23:44] [tab 1] SKIP Quality Assurance Engineer @ Synechron - experienceFilter: 3y outside 5+, 5+ yrs
+[23:23:53] [tab 1] SKIP Senior QA Engineer @ BreachLock, Inc. - experienceFilter: 3y outside 4+ yrs
+[23:24:21] Run settings: window=week  locations=India  titles=9  mode=SCAN (report only, never applies)
+[23:24:25] Already logged in.
+[23:24:25] Mode: SCAN (reads each job description and lists the matching jobs; it never applies).
+[23:24:25] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[23:24:39] [tab 1] SKIP Testing-Automation-Senior @ EY - already applied on LinkedIn
+[23:24:47] [tab 1] SKIP SDET @ Sony India Software Centre - already applied on LinkedIn
+[23:24:55] [tab 1] SKIP QA Automation Engineer @ Jobgether - already applied on LinkedIn
+[23:25:04] [tab 1] MATCH Software Engineer in Test @ Scoutit (Easy Apply, 1-3 years) skills: java, python, javascript, typescript, ci/cd, git, test automation
+[23:25:04]     https://www.linkedin.com/jobs/view/4500910105/
+[23:25:11] [tab 1] SKIP Automation Test Professional - Playwright/Selenium/Python @ Siemens Healthineers - already applied on LinkedIn
+[23:25:21] [tab 1] SKIP Test Automation Engineer - GUI @ Festo - already applied on LinkedIn
+[23:25:29] [tab 1] SKIP QA Engineer @ Ziff Davis - already applied on LinkedIn
+[23:25:35] [tab 1] SKIP Software Developer in Test @ Ivanti - already applied on LinkedIn
+[23:25:45] [tab 1] SKIP QA Engineer @ Jobgether - already applied on LinkedIn
+[23:25:52] [tab 1] SKIP Automation Engineer (SJ-ABB) @ SE Mentor Solutions - already applied on LinkedIn
+[23:26:02] [tab 1] SKIP Automation QA Engineer @ Agivant Technologies - already applied on LinkedIn
+[23:26:10] [tab 1] SKIP Quality Engineer – Automation @ Arohana Tech Solutions Private Limited - already applied on LinkedIn
+[23:26:16] [tab 1] SKIP Software Development Engineer in Test @ Akamai Technologies - already applied on LinkedIn
+[23:26:22] [tab 1] SKIP QA Automation Engineer @ PairSoft - already applied on LinkedIn
+[23:26:25] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[23:26:38] [tab 1] SKIP QA Automation Engineer – Python @ Synechron - already applied on LinkedIn
+[23:26:44] [tab 1] SKIP Senior Test Engineer @ DHL - already applied on LinkedIn
+[23:26:50] [tab 1] MATCH Test Engineer @ Bajaj Finserv (Company website, 3 to 8 Years) skills: playwright, java, python, javascript, typescript, api testing, postman, ci/cd, git, sql, jira, agile, performance testing, jmeter, manual testing, test automation, framework
+[23:26:50]     https://www.linkedin.com/jobs/view/4500467350/
+[23:26:58] [tab 1] SKIP SW Test Development Engineer 2 @ Dexcom - already applied on LinkedIn
+[23:27:08] [tab 1] SKIP Quality Assurance Tester @ AMISEQ - already applied on LinkedIn
+[23:27:17] [tab 1] SKIP Manual+Automation QA @ RChilli Inc. - already applied on LinkedIn
+[23:27:26] [tab 1] SKIP Quality Assurance Engineer @ GitLab - already applied on LinkedIn
+[23:27:32] [tab 1] SKIP TEST MODULE LEAD - Automation testing @ Happiest Minds Technologies - experienceFilter: 3y outside 4-8 yrs
+[23:27:39] [tab 1] SKIP QA – Automation Engineer @ Wavity Inc. - already applied on LinkedIn
+[23:27:46] [tab 1] SKIP Test Automation Engineer @ Accenture in India - companyBlacklist: company blacklisted
+[23:27:50] [tab 1] Searching "QA Automation Engineer" in India (page 3)
+[23:28:02] [tab 1] SKIP Software Validation Engineer @ Alstom - titleFilter: title missing required keyword
+[23:28:12] [tab 1] SKIP Senior Automation QA Engineer @ Jobgether - already applied on LinkedIn
+[23:28:19] [tab 1] SKIP Quality Assurance Engineer @ Jobgether - already applied on LinkedIn
+[23:28:25] [tab 1] SKIP QA Engineer @ Consumer Tech - already applied on LinkedIn
+[23:28:33] [tab 1] SKIP QA Automation Tester - 1Shljp00014025 @ ITJobNotify - already applied on LinkedIn
+[23:28:40] [tab 1] SKIP Software Engineer / Senior Software Engineer – Automation Testing @ Stryker - already applied on LinkedIn
+[23:28:46] [tab 1] MATCH Quality Assurance Engineer @ Scoutit (Easy Apply, 2-9 years) skills: selenium, playwright, java, typescript, api testing, rest assured, postman, testng, junit, cucumber, bdd, jenkins, ci/cd, git, sql, agile, docker, test automation, framework
+[23:28:46]     https://www.linkedin.com/jobs/view/4500589839/
+[23:28:53] [tab 1] SKIP Junior Software Engineer – System QA @ Cisco - already applied on LinkedIn
+[23:29:04] [tab 1] SKIP Software Development Engineer in Test - AI @ Newfold Digital - already applied on LinkedIn
+[23:29:14] [tab 1] SKIP QA Automation Engineer @ NETGEAR - already applied on LinkedIn
+[23:29:22] [tab 1] SKIP Senior QA Analyst | AI-Assisted QA - Remote @ McFadyen Digital - experienceFilter: 3y outside 5-7 yrs
+[23:29:28] [tab 1] SKIP Software Engineer in Test @ Emburse - already applied on LinkedIn
+[23:29:38] [tab 1] SKIP QA Automation Engineer @ Xpansiv - experienceFilter: 3y outside 5+, 5+ yrs
+[23:29:46] [tab 1] SKIP Cloud SDET / Senior Quality Engineer (Python Only) @ Expertrons Delhi - experienceFilter: 3y outside 7+, 7+, 7+ yrs
+[23:29:54] [tab 1] SKIP Software Engineer II @ RELX - titleFilter: title missing required keyword
+[23:30:02] [tab 1] SKIP Test Automation Engineer (Katalon) @ GeekSoft Consulting - already applied on LinkedIn
+[23:30:08] [tab 1] SKIP SDET 2 @ Jupiter - already applied on LinkedIn
+[23:30:17] [tab 1] SKIP Sr. QA Engineer @ TechAhead - experienceFilter: 3y outside 7+, 16+ yrs
+[23:30:22] [tab 1] SKIP Software Tester (Manual & Automation) @ Go Digital Technology Consulting LLP - experienceFilter: 3y outside 0-1, 0-1, 0-1 yrs
+[23:30:30] [tab 1] SKIP Test Automation Engineer Python @ Rohde & Schwarz - already applied on LinkedIn
+[23:30:40] [tab 1] SKIP Senior Test Engineer - API Automation Testing @ SWITS DIGITAL Private Limited - experienceFilter: 3y outside 4-7, 4-7 yrs
+[23:30:47] [tab 1] SKIP Senior Software Test Engineer I @ ConnectWise - experienceFilter: 3y outside 4+ yrs
+[23:30:55] [tab 1] SKIP Senior QA Engineer @ P99SOFT - experienceFilter: 3y outside 7+, 7+, 5+ yrs
+[23:31:00] [tab 1] Searching "QA Automation Engineer" in India (page 4)
+[23:31:15] [tab 1] SKIP Data Testing- Senior Analyst @ MUFG - already applied on LinkedIn
+[23:31:25] [tab 1] MATCH Senior Engineer Automation Quality @ Jobgether (Easy Apply, 4-7 years) skills: selenium, java, testng, junit, jenkins, ci/cd, manual testing, test automation
+[23:31:25]     https://www.linkedin.com/jobs/view/4498037414/
+[23:31:32] [tab 1] SKIP Test Engineer (Manual & Automation Testing) @ SWITS DIGITAL Private Limited - already applied on LinkedIn
+[23:31:38] [tab 1] SKIP Sr Associate Software Engineer - SDET @ Global Payments Inc. - experienceFilter: 3y outside 5+ yrs
+[23:31:48] [tab 1] MATCH Quality Assurance Engineer @ Creditsafe Technology (Easy Apply, 3-5 years) skills: selenium, playwright, cypress, java, python, javascript, typescript, api testing, rest assured, postman, ci/cd, sql, jira, agile, manual testing, test automation, framework
+[23:31:48]     https://www.linkedin.com/jobs/view/4497920658/
+[23:31:58] [tab 1] SKIP 2495 - MyExpress Data Migration Request - Tester @ InfoBeans - already applied on LinkedIn
+[23:32:07] [tab 1] SKIP Senior Quality Engineer @ Capgemini Engineering - companyBlacklist: company blacklisted
+[23:32:17] [tab 1] SKIP Senior Test Automation Engineer @ Capgemini - companyBlacklist: company blacklisted
+[23:32:25] [tab 1] SKIP Senior Quality Engineer @ Capgemini - companyBlacklist: company blacklisted
+[23:32:33] [tab 1] SKIP QA Automation Engineer @ ITJobNotify - experienceFilter: 3y outside 5+ yrs
+[23:32:40] [tab 1] SKIP Engineer III, Software Test @ Thermo Fisher Scientific - experienceFilter: 3y outside 6-10 yrs
+[23:32:51] [tab 1] SKIP QA Automation Engineer @ ITJobNotify - experienceFilter: 3y outside 5+, 5+, 5+ yrs
+[23:32:59] [tab 1] SKIP Test Automation Engineer @ Sandvik - experienceFilter: 3y outside 8-10 yrs
+[23:33:10] [tab 1] SKIP Quality Engineer @ Accenture in India - companyBlacklist: company blacklisted
+[23:33:17] [tab 1] SKIP Quality Assurance Automation Engineer @ Randstad Enterprise - already applied on LinkedIn
+[23:33:27] [tab 1] SKIP Tester II - Junior QE Automation Engineer @ UST - already applied on LinkedIn
+[23:33:34] [tab 1] SKIP Playwright Automation Test Engineer @ Cognizant - experienceFilter: 3y outside 5-12 yrs
+[23:33:40] [tab 1] SKIP Quality Assurance Analyst, Senior @ Infor - already applied on LinkedIn
+[23:33:48] [tab 1] SKIP Test Engineer @ ZEISS Group - already applied on LinkedIn
+[23:33:57] [tab 1] SKIP Quality Assurance Engineer @ TAC Security - already applied on LinkedIn
+[23:34:04] [tab 1] SKIP Software Quality Assurance Engineer @ TekIT Software Solutions Pvt. Ltd. (India & USA) - experienceFilter: 3y outside 4+, 4+ yrs
+[23:34:10] [tab 1] SKIP Software Tester @ RapidData - experienceFilter: 3y outside 5+ yrs
+[23:34:20] [tab 1] SKIP SENIOR TEST ENGINEER - Automation testing @ Happiest Minds Technologies - companyBlacklist: company blacklisted
+[23:34:25] [tab 1] Searching "QA Automation Engineer" in India (page 5)
+[23:34:40] [tab 1] SKIP SDET/Automation Engineer Ii @ ITJobNotify - experienceFilter: 3y outside 4+ yrs
+[23:34:49] [tab 1] SKIP Testing Engineer @ EY - experienceFilter: 3y outside 5-9, 5+ yrs
+[23:34:58] [tab 1] SKIP Senior Software Engineer, SDET @ Octave - experienceFilter: 3y outside 4+ yrs
+[23:35:06] [tab 1] SKIP Senior Test Automation Engineer Python @ Rohde & Schwarz - experienceFilter: 3y outside 5+ yrs
+[23:35:12] [tab 1] SKIP SENIOR SDET - Pythion and Appium @ HYrEzy Tech Solutions - already applied on LinkedIn
+[23:35:19] [tab 1] SKIP Associate, Quality Assurance Engineer, Middle Office Technology @ ITJobNotify - already applied on LinkedIn
+[23:35:28] [tab 1] SKIP Senior Engineer Automation Quality @ Empower India - already applied on LinkedIn
+[23:35:34] [tab 1] SKIP Software Engineer III @ RELX - experienceFilter: 3y outside 4-5 yrs
+[23:35:42] [tab 1] SKIP Quality Assurance Engineer @ TAC Security - already applied on LinkedIn
+[23:35:52] [tab 1] SKIP SDET/Automation Engineer II @ YouTrip - experienceFilter: 3y outside 4+ yrs
+[23:36:02] [tab 1] SKIP Junior Software Engineer – System QA @ Cisco - already applied on LinkedIn
+[23:36:09] [tab 1] SKIP QA automation engineer - Playwright @ Synechron - experienceFilter: 3y outside 5-10 yrs
+[23:36:19] [tab 1] SKIP Agentic AI QA Engineer @ Quest Global - experienceFilter: 3y outside 6-10 yrs
+[23:36:27] [tab 1] SKIP Senior Software Engineer - Automation Testing (Cypress/Webdriver) @ Stryker - experienceFilter: 3y outside 4-7 yrs
+[23:36:34] [tab 1] SKIP Quality Engineer @ Emeritus - already applied on LinkedIn
+[23:36:42] [tab 1] SKIP Automation Test Engineer(Javascrpt+Python) @ ACL Digital - already applied on LinkedIn
+[23:36:49] [tab 1] SKIP AI - Software Development Engineer in Test (AI - SDET) @ Newfold Digital - already applied on LinkedIn
+[23:36:59] [tab 1] SKIP Senior Associate, Tech Quality Assurance @ GALE - already applied on LinkedIn
+[23:37:05] [tab 1] SKIP Software Engineer In Test - Java/Kotlin @ Electrolux Group - already applied on LinkedIn
+[23:37:14] [tab 1] SKIP Quality Engineer @ Aon - already applied on LinkedIn
+[23:37:25] [tab 1] SKIP SDET - Software Development Engineer in Test @ Qualcomm - already applied on LinkedIn
+[23:37:35] [tab 1] SKIP AVD Engineer @ Zensar Technologies - titleFilter: title missing required keyword
+[23:37:44] [tab 1] MATCH QA Specialist @ PTC (Company website, 4-6 Years) skills: playwright, java, python, api testing, postman, jenkins, ci/cd, jira, agile, docker, test automation
+[23:37:44]     https://www.linkedin.com/jobs/view/4499851122/
+[23:37:48] [tab 1] Searching "QA Automation Engineer" in India (page 6)
+[23:38:03] [tab 1] SKIP Sr QA Test Analyst (Playwright) @ Equiniti - already applied on LinkedIn
+[23:38:10] [tab 1] SKIP Lead AI automation QA @ Valtech - experienceFilter: 3y outside 8+, 8+ yrs
+[23:38:16] [tab 1] SKIP Quality Engineer @ Accenture in India - companyBlacklist: company blacklisted
+[23:38:24] [tab 1] SKIP Quality Engineer (Python, 2-4 yrs) @ Archer - already applied on LinkedIn
+[23:38:34] [tab 1] SKIP Quality Assurance Engineer @ SuperPe Marketplace Private Limited - already applied on LinkedIn
+[23:38:42] [tab 1] SKIP QA Automation Engineer (Selenium) (CE60ST RM 4677) @ Source-Right - experienceFilter: 3y outside 6+, 6+ yrs
+[23:38:51] [tab 1] SKIP Python Automation Test Engineer-Trivandrum @ UST - experienceFilter: 3y outside 4-8 yrs
+[23:39:01] [tab 1] SKIP Python Testing with ETL @ Cognizant - companyBlacklist: company blacklisted
+[23:39:09] [tab 1] SKIP Quality Assurance Engineer @ Healthify - already applied on LinkedIn
+[23:39:19] [tab 1] SKIP QA Engineer @ algoleap - experienceFilter: 3y outside 7+, 7+ yrs
+[23:39:27] [tab 1] SKIP Quality Assurance Automation Engineer (Playwright, Python, SQL, REST API) @ Info Origin Inc. - already applied on LinkedIn
+[23:39:36] [tab 1] SKIP Softobiz - Senior QA Automation Engineer - Mobile App Testing @ Softobiz - experienceFilter: 3y outside 5-6 yrs
+[23:39:44] [tab 1] SKIP Quality Assurance Engineer @ Adaptive Technology Insights - already applied on LinkedIn
+[23:39:50] [tab 1] SKIP Software Test Automation Engineer @ Kidde Global Solutions - experienceFilter: 3y outside 10-15, 10-15 yrs
+[23:39:59] [tab 1] SKIP AI Engineer @ ProductSquads - titleFilter: title missing required keyword
+[23:40:08] [tab 1] SKIP AI-Augmented CX Test Engineer @ Cognizant - companyBlacklist: company blacklisted
+[23:40:14] [tab 1] SKIP Software Quality Engineer @ KLA - already applied on LinkedIn
+[23:40:24] [tab 1] SKIP Senior QA Automation Engineer @ Cloudwick - experienceFilter: 3y outside 8-12, 8-12 yrs
+[23:40:31] [tab 1] SKIP Software Development Engineer in Test (SDET) – Java @ Applied Materials India - experienceFilter: 3y outside 6-10 yrs
+[23:40:41] [tab 1] SKIP Senior QA Automation Engineer @ Axi - experienceFilter: 3y outside 5-8 yrs
+[23:40:49] [tab 1] SKIP Software Development Engineer in Test @ FIRY - already applied on LinkedIn
+[23:40:57] [tab 1] SKIP Engineer – Validation Team: @ GreyOrange - titleFilter: title missing required keyword
+[23:41:06] [tab 1] SKIP Software Quality Assurance Engineer @ Cohesity - already applied on LinkedIn
+[23:41:15] [tab 1] SKIP Senior Quality Analyst (Manual & Automation Testing) - VOIS @ VOIS - already applied on LinkedIn
+[23:41:21] [tab 1] Searching "QA Automation Engineer" in India (page 7)
+[23:41:36] [tab 1] SKIP Senior QA Analyst - Remote @ McFadyen Digital - experienceFilter: 3y outside 5+ yrs
+[23:41:43] [tab 1] SKIP Quality Assurance Tech 1 @ Amazon - already applied on LinkedIn
+[23:41:51] [tab 1] SKIP CoE - Enterprise - Automation Analyst @ QualityAI - already applied on LinkedIn
+[23:42:00] [tab 1] SKIP QA Automation Engineer (Playwright-JavaScript-Java/C#-API-AWS Services) – Test Lead @ Bilvantis Technologies - experienceFilter: 3y outside 5+, 7+ yrs
+[23:42:07] [tab 1] SKIP Senior SDET with Performance Testing @ Quest Global - experienceFilter: 3y outside 25+ yrs
+[23:42:13] [tab 1] SKIP Software Engineer II @ LexisNexis Risk Solutions - titleFilter: title missing required keyword
+[23:42:23] [tab 1] SKIP Senior Software Engineer, Test @ Veeam Software - experienceFilter: 3y outside 8+ yrs
+[23:42:30] [tab 1] SKIP Senior Software Engineer I @ RELX - experienceFilter: 3y outside 4-5 yrs
+[23:42:39] [tab 1] SKIP Tester III - Software Testing @ UST - already applied on LinkedIn
+[23:42:46] [tab 1] SKIP Senior SDET @ Netradyne - experienceFilter: 3y outside 4-8 yrs
+[23:42:56] [tab 1] SKIP Senior Automation Engineer @ ICE - experienceFilter: 3y outside 6+ yrs
+[23:43:04] [tab 1] SKIP AI QA Automation Engineer @ Dassault Systèmes - already applied on LinkedIn
+[23:43:11] [tab 1] SKIP Quality Engineer @ Aon - already applied on LinkedIn
+[23:43:18] [tab 1] SKIP Senior Software Engineer - QA (Playwright, Python, BDD Framework, Pluto framework, CI/CD, API testing) @ NielsenIQ - already applied on LinkedIn
+[23:43:28] [tab 1] SKIP Software Quality and Test Engineer @ Perceptive Inc. - already applied on LinkedIn
+[23:43:36] [tab 1] SKIP Associate SDET Analyst @ Global Payments Inc. - already applied on LinkedIn
+[23:43:43] [tab 1] SKIP Software QA Specialist @ PTC - experienceFilter: 3y outside 5+ yrs
+[23:43:50] [tab 1] SKIP Automation QA Engineer – Java & Playwright @ Digile - already applied on LinkedIn
+[23:43:59] [tab 1] SKIP Quality Assurance Automation Engineer @ Latinem Private Limited - already applied on LinkedIn
+[23:44:06] [tab 1] SKIP Software QA Engineer III (MTS QA III) @ Cohesity - already applied on LinkedIn
+[23:44:17] [tab 1] SKIP Pharma/Clinical Operations QA/Test Engineer @ EazyML - experienceFilter: 3y outside 4-8 yrs
+[23:44:26] [tab 1] SKIP Quality Engineer – Commercial @ MSD - experienceFilter: 3y outside 4+ yrs
+[23:44:33] [tab 1] SKIP Senior Quality Assurance Automation Engineer @ Luxoft - experienceFilter: 3y outside 6+ yrs
+[23:44:40] [tab 1] SKIP Engineer II Software Test @ Thermo Fisher Scientific - experienceFilter: 3y outside 4-6 yrs
+[23:44:50] [tab 1] SKIP Senior Automation Tester - Backend Testing @ Luxoft - experienceFilter: 3y outside 7+, 5+, 5+ yrs
+[23:44:54] [tab 1] Searching "QA Automation Engineer" in India (page 8)
+[23:45:09] [tab 1] SKIP Senior Python Automation Engineer @ Prajnov - experienceFilter: 3y outside 10+, 9+ yrs
+[23:45:16] [tab 1] SKIP Senior QA Engineer @ Uplers - already applied on LinkedIn
+[23:45:24] [tab 1] SKIP Playwright Test Automation Engineer @ Capgemini Engineering - companyBlacklist: company blacklisted
+[23:45:31] [tab 1] SKIP System Testing and Automation Engineer @ AMD - experienceFilter: 3y outside 5+ yrs
+[23:45:41] [tab 1] SKIP QA Lead (Automation + Manual) @ ITJobNotify - already applied on LinkedIn
+[23:45:48] [tab 1] SKIP TEST ARCHITECT - Python @ Happiest Minds Technologies - experienceFilter: 3y outside 12-15 yrs
+[23:45:56] [tab 1] SKIP Software QA Engineer @ Cisco - experienceFilter: 3y outside 4-6 yrs
+[23:46:03] [tab 1] SKIP Software Development Engineer III - QA @ F5 - experienceFilter: 3y outside 6-8, 4+ yrs
+[23:46:10] [tab 1] SKIP Senior Tester @ Emerson - experienceFilter: 3y outside 5+ yrs
+[23:46:17] [tab 1] SKIP Senior Software Engineer, Test @ Veeam Software - experienceFilter: 3y outside 8+ yrs
+[23:46:24] [tab 1] SKIP Software Development Engineer in Test @ Skillz - already applied on LinkedIn
+[23:46:33] [tab 1] SKIP Playwright Selenium Automation Developer @ Cognizant - companyBlacklist: company blacklisted
+[23:46:40] [tab 1] SKIP SDET @ Zocdoc - already applied on LinkedIn
+[23:46:47] [tab 1] SKIP Software Automation Engineer I @ Aspen Technology - already applied on LinkedIn
+[23:46:57] [tab 1] SKIP QA Analyst @ PTC - experienceFilter: 3y outside 1-2 yrs
+[23:47:03] [tab 1] SKIP Software Engineer – Quality Assurance (Iot Mobile App & Firmware Testing) @ ITJobNotify - already applied on LinkedIn
+[23:47:11] [tab 1] SKIP Test Engineer @ ASSA ABLOY Group - already applied on LinkedIn
+[23:47:17] [tab 1] SKIP Software Engineer - Associate @ Siemens Digital Industries Software - titleFilter: title missing required keyword
+[23:47:24] [tab 1] SKIP Test engineer @ BNP Paribas - experienceFilter: 3y outside 5+ yrs
+[23:47:32] [tab 1] SKIP Deputy Manager - Digital Solutions @ Schneider Electric - titleFilter: title contains "manager"
+[23:47:42] [tab 1] SKIP Software Development Engineer in Test Senior Associate @ The Depository Trust & Clearing Corporation (DTCC) - experienceFilter: 3y outside 6+ yrs
+[23:47:49] [tab 1] SKIP Automation Tester @ NMDCON - already applied on LinkedIn
+[23:47:58] [tab 1] SKIP Senior QA Analyst @ Nextpower - experienceFilter: 3y outside 8+, 8+ yrs
+[23:48:09] [tab 1] SKIP Engineer III - Software Test @ Thermo Fisher Scientific - experienceFilter: 3y outside 6-10 yrs
+[23:48:18] [tab 1] MATCH Facets Testing @ UST (Easy Apply) skills: selenium, playwright, api testing, postman, sql, agile
+[23:48:18]     https://www.linkedin.com/jobs/view/4499301973/
+[23:48:25] [tab 1] Searching "QA Automation Engineer" in India (page 9)
+[23:48:41] [tab 1] SKIP QA Engineer Level 2 @ Zebra Technologies - already applied on LinkedIn
+[23:48:53] [tab 1] SKIP Agentic Quality Engineer @ Zeta Global - experienceFilter: 3y outside 10+ yrs
+[23:49:03] [tab 1] SKIP Senior Test Automation Engineer (Industrial IoT / SCADA) @ Siemens - experienceFilter: 3y outside 5+ yrs
+[23:49:14] [tab 1] SKIP Senior Automation/QE @ N-able - experienceFilter: 3y outside 8+ yrs
+[23:49:23] [tab 1] SKIP Sr. Salesforce QA Automation Engineer @ Letitbex AI - experienceFilter: 3y outside 5+, 4+ yrs
+[23:49:33] [tab 1] SKIP TTT-Automation testing-AI-Tax Senior @ EY - experienceFilter: 3y outside 5-8 yrs
+[23:49:43] [tab 1] SKIP Senior Test Analyst - Automation @ NEC Software Solutions - experienceFilter: 3y outside 5-7, 5-7, 22+ yrs
+[23:49:53] [tab 1] SKIP Mobile Automation QA (Individual Contributor) Appium, Java @ Expertrons Delhi - experienceFilter: 3y outside 5-8, 5-8, 5-8 yrs
+[23:50:02] [tab 1] SKIP Software QA Lead @ Flexiple - already applied on LinkedIn
+[23:50:09] [tab 1] SKIP Mobile QE- Appium @ Zensar Technologies - titleFilter: title missing required keyword
+[23:50:18] [tab 1] SKIP Sr QA Automation Engineer (JavaScript , UI automation) @ LSEG - experienceFilter: 3y outside 8+ yrs
+[23:50:24] [tab 1] SKIP Senior Software Engineer - QA @ Thales - experienceFilter: 3y outside 5+, 5+ yrs
+[23:50:32] [tab 1] SKIP Lead I - Software Testing- Automation Testing (Java Selenium/ Playwright) @ UST - experienceFilter: 3y outside 6-8 yrs
+[23:50:33] Matching-jobs report updated: data/job-matches.xlsx  (7 jobs)
+[23:50:42] [tab 1] SKIP Lead QA Engineer @ Qualys - experienceFilter: 3y outside 7-9 yrs
+[23:50:48] [tab 1] SKIP Senior QA Engineer (all genders) - Chennai @ SEEBURGER - experienceFilter: 3y outside 10-12, 9+ yrs
+[23:50:58] [tab 1] SKIP Test Manager @ ITJobNotify - experienceFilter: 3y outside 5+ yrs
+[23:51:05] [tab 1] SKIP API Lead consultant @ Infosys - titleFilter: title missing required keyword
+[23:51:12] [tab 1] SKIP IT Delivery @ Infosys - titleFilter: title missing required keyword
+[23:51:19] [tab 1] SKIP Testing Associate - Client Tax @ JPMorganChase - already applied on LinkedIn
+[23:51:29] [tab 1] SKIP Manual Automation Test Engineer (.NET, C#, API)_4+Yrs_Pune @ Global Payments Inc. - already applied on LinkedIn
+[23:51:39] [tab 1] SKIP Senior Software QA Engineer @ NVIDIA - experienceFilter: 3y outside 5+ yrs
+[23:51:46] [tab 1] SKIP Staff SDET @ Priority Commerce - experienceFilter: 3y outside 8-12 yrs
+[23:51:54] [tab 1] SKIP Software Quality Engineer @ UPS - already applied on LinkedIn
+[23:52:04] [tab 1] SKIP Quality Assurance Automation Engineer @ Pluckk - already applied on LinkedIn
+[23:52:12] [tab 1] SKIP Software Verification Engineer @ NVIDIA - titleFilter: title missing required keyword
+[23:52:19] [tab 1] Searching "QA Automation Engineer" in India (page 10)
+[23:52:34] Run settings: window=week  locations=India  titles=9  mode=SCAN (report only, never applies)
+[23:52:38] Already logged in.
+[23:52:38] Mode: SCAN (reads each job description and lists the matching jobs; it never applies).
+[23:52:38] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[23:52:47] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[23:52:58] [tab 1] Searching "QA Automation Engineer" in India (page 3)
+[23:53:12] Run settings: window=week  locations=India  titles=9  mode=SCAN (report only, never applies)
+[23:53:15] Already logged in.
+[23:53:15] Mode: SCAN (reads each job description and lists the matching jobs; it never applies).
+[23:53:15] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[23:53:29] [tab 1] SKIP Software Engineer in Test @ Scoutit - Easy Apply job
+[23:53:34] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[23:53:45] [tab 1] MATCH Test Engineer @ Bajaj Finserv (Company website, 3 to 8 Years) ATS 76%  missing: java, soapui, performance testing, jmeter, manual testing
+[23:53:45]     https://www.linkedin.com/jobs/view/4500467350/
+[23:53:50] [tab 1] Searching "QA Automation Engineer" in India (page 3)
+[23:54:02] [tab 1] SKIP Quality Assurance Engineer @ Scoutit - Easy Apply job
+[23:54:05] [tab 1] Searching "QA Automation Engineer" in India (page 4)
+[23:54:17] [tab 1] SKIP Senior Engineer Automation Quality @ Jobgether - Easy Apply job
+[23:54:27] [tab 1] SKIP Quality Assurance Engineer @ Creditsafe Technology - Easy Apply job
+[23:54:30] [tab 1] Searching "QA Automation Engineer" in India (page 5)
+[23:54:42] [tab 1] MATCH QA Specialist @ PTC (Company website, 4-6 Years) ATS 74%  missing: java, azure, docker, kubernetes, pytest, microservices
+[23:54:42]     https://www.linkedin.com/jobs/view/4499851122/
+[23:54:45] [tab 1] Searching "QA Automation Engineer" in India (page 6)
+[23:54:55] [tab 1] Searching "QA Automation Engineer" in India (page 7)
+[23:55:03] [tab 1] Searching "QA Automation Engineer" in India (page 8)
+[23:55:16] [tab 1] SKIP Facets Testing @ UST - Easy Apply job
+[23:55:19] [tab 1] Searching "QA Automation Engineer" in India (page 9)
+[23:55:40] Run settings: window=3d  locations=India  titles=9  mode=SCAN (report only, never applies)
+[23:55:44] Already logged in.
+[23:55:44] Mode: SCAN (reads each job description and lists the matching jobs; it never applies).
+[23:55:44] [tab 1] Searching "QA Automation Engineer" in India (page 1)
+[23:55:59] [tab 1] SKIP Validation Automation Engineer @ Eurofins - Easy Apply job
+[23:56:06] [tab 1] SKIP Software Quality Engineer @ Siemens Healthineers - experienceFilter: 3y outside 7+ yrs
+[23:56:12] [tab 1] SKIP Software Development Engineer in Test with Python– AI Migration & Data Validation (f/m/x) @ Sii Poland - experienceFilter: 3y outside 5+ yrs
+[23:56:20] [tab 1] SKIP Engineer III Software Test @ Thermo Fisher Scientific - experienceFilter: 3y outside 6+ yrs
+[23:56:27] [tab 1] Searching "QA Automation Engineer" in India (page 2)
+[23:56:39] [tab 1] SKIP Senior Software Tester @ Siemens Healthineers - experienceFilter: 3y outside 7+ yrs
+[23:56:49] [tab 1] SKIP Mgr, QA & Testing @ Standard Chartered India - no company-website apply button
+[23:56:57] [tab 1] SKIP Automation Framework Engineer - C# @ Siemens Healthineers - experienceFilter: 3y outside 6+ yrs
+[23:57:05] [tab 1] SKIP Sr SW Test Development Engineer @ Dexcom - experienceFilter: 3y outside 5-8 yrs
+[23:57:11] [tab 1] SKIP Senior Test Analyst - Automation @ NEC Software Solutions (India) - experienceFilter: 3y outside 5-7, 5-7, 22+ yrs
+[23:57:18] [tab 1] SKIP Test Engineer - Specialist @ Transaction Network Services (TNS) - no company-website apply button
+[23:57:22] [tab 1] Searching "QA Automation Engineer" in India (page 3)
+[23:57:34] [tab 1] SKIP Quality Assurance Engineer @ GreedyGame - already applied earlier
+[23:57:42] [tab 1] SKIP Software Engineer (Backend), Automation Testing @ Postman - already applied on LinkedIn
+[23:57:51] [tab 1] SKIP Test Engineer @ Cisco - experienceFilter: 3y outside 8+ yrs
+[23:57:58] [tab 1] SKIP Automation Test Lead Job @ YASH Technologies - already applied on LinkedIn
+[23:58:07] [tab 1] SKIP Sr. Software Development Engineer - QA @ F5 - experienceFilter: 3y outside 8-11, 5+ yrs
+[23:58:15] [tab 1] MATCH Lead Member of Technical Staff-Quality @ athenahealth (Company website, 8+ years) ATS 60%  missing: selenium, java, docker, kubernetes, performance testing, jmeter, load testing, browserstack
+[23:58:15]     https://www.linkedin.com/jobs/view/4501538527/
+[23:58:24] [tab 1] SKIP Test Automation Developer - PLC Remote Controls (C#) @ Festo - already applied on LinkedIn
+[23:58:32] [tab 1] SKIP Senior SDET - Open Data Platform (ODP) @ Acceldata - experienceFilter: 3y outside 6-10 yrs
+[23:58:38] [tab 1] SKIP Senior SDET Analyst @ Global Payments Inc. - experienceFilter: 3y outside 4+, 6+ yrs
+[23:58:46] [tab 1] SKIP Technical Lead, Functional Testing @ Dover India - experienceFilter: 3y outside 8-14 yrs
+[23:58:54] [tab 1] SKIP Software Engineer – Networking Platform Validation & Automation @ Hewlett Packard Enterprise - already applied on LinkedIn
+[23:59:02] [tab 1] SKIP Senior Synthetics QA Automation Developer @ Barclays - already applied on LinkedIn
+[23:59:09] [tab 1] Searching "QA Automation Engineer" in India (page 4)
+[23:59:29] [tab 1] SKIP GESTC - Senior Playwright Test Automation Architect - Tax Senior - Hyderabad @ Deloitte - already applied on LinkedIn
+[23:59:40] [tab 1] SKIP Software Test Engineer Network Access & Security @ Arista Networks - experienceFilter: 3y outside 5-7 yrs
+[23:59:50] [tab 1] SKIP System/ Software Engineer (Python Automation, Multi-Features Test (MFT), MPLS (RSVP/LDP), SR-MPLS, SRv6) @ Hewlett Packard Enterprise - experienceFilter: 3y outside 7-11 yrs
+[23:59:59] [tab 1] SKIP Senior Software Engineer @ Bajaj Finserv - titleFilter: title missing required keyword

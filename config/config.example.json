@@ -1,0 +1,183 @@
+{
+  "search": {
+    "keywords": [
+      "QA Automation Engineer",
+      "SDET",
+      "Quality Assurance Engineer"
+    ],
+    "locations": [
+      "India"
+    ],
+    "postedWithin": "week",
+    "easyApplyOnly": false,
+    "maxPagesPerSearch": 40,
+    "parallelTabs": false
+  },
+  "limits": {
+    "maxApplicationsPerRun": 500,
+    "maxApplicationsPerDay": 500,
+    "minDelayMs": 2500,
+    "maxDelayMs": 7000,
+    "maxPerKeyword": 0
+  },
+  "filters": {
+    "titleMustInclude": [
+      "qa",
+      "sdet",
+      "test",
+      "quality assurance",
+      "quality engineer",
+      "automation"
+    ],
+    "titleMustNotInclude": [
+      "intern",
+      "manager",
+      "director",
+      "qc",
+      "quality control",
+      "quality technician",
+      "quality inspector",
+      "civil",
+      "mechanical",
+      "electrical",
+      "construction",
+      "bim",
+      "microbiolog",
+      "pharma",
+      "lab technician",
+      "assistant",
+      "lead",
+      "architect",
+      "principal"
+    ],
+    "companyBlacklist": []
+  },
+  "plugins": [
+    "experienceFilter",
+    "titleFilter",
+    "companyBlacklist"
+  ],
+  "resumePath": "",
+  "answers": [
+    {
+      "match": "current location|where are you (currently )?(based|located|staying)|present location",
+      "answer": "Bengaluru"
+    },
+    {
+      "match": "additional source details|source details|please specify.*(source|portal)",
+      "answer": "LinkedIn"
+    },
+    {
+      "match": "relocat|(willing|comfortable|open|ok|okay|able|ready).*(location|commut|office|onsite|on-site|hybrid|travel|work from|shift)|(location|office|onsite|on-site).*(willing|comfortable|open|ok|okay|able|ready)",
+      "answer": "Yes"
+    },
+    {
+      "match": "current.*(ctc|salary).*(inr|rupee)",
+      "answer": "1200000"
+    },
+    {
+      "match": "current.*(ctc|salary)",
+      "answer": "12"
+    },
+    {
+      "match": "(expected|expectation).*(ctc|salary)",
+      "answer": "16"
+    },
+    {
+      "match": "notice period",
+      "answer": "0"
+    },
+    {
+      "match": "linkedin",
+      "answer": "https://www.linkedin.com/in/your-profile/"
+    },
+    {
+      "match": "paid leaves|leaves.*year|annual leave",
+      "answer": "11-20"
+    },
+    {
+      "match": "have you.*(adb|android|socks5|proxies|uiautomator|rooted|magisk|ssaid)",
+      "answer": "Yes"
+    },
+    {
+      "match": "type of degree|degree did you graduate",
+      "answer": "UG"
+    },
+    {
+      "match": "equal opportunit|monitor the effectiveness",
+      "answer": "Male"
+    },
+    {
+      "match": "citizenship status",
+      "answer": "Citizen (India)"
+    },
+    {
+      "match": "legally authori[sz]ed",
+      "answer": "Yes"
+    },
+    {
+      "match": "when can you.*join|able to join|join.*\\(.*days",
+      "answer": "0"
+    },
+    {
+      "match": "worked with nielsen",
+      "answer": "No"
+    },
+    {
+      "match": "do you have.*experience.*(playwright|selenium|cypress|appium|api testing|automation|testing)",
+      "answer": "Yes"
+    },
+    {
+      "match": "comfortable working (out of|from|in|at)|working out of|applying for .*(location|delhi|ncr|bangalore|bengaluru|hyderabad|pune|chennai|mumbai|noida|gurgaon)|work from office",
+      "answer": "Yes"
+    },
+    {
+      "match": "phone country code|country code",
+      "answer": "India (+91)"
+    },
+    {
+      "match": "full name",
+      "answer": "Your Name"
+    },
+    {
+      "match": "gender",
+      "answer": "Male"
+    },
+    {
+      "match": "current employer|current company|present employer|current organi[sz]ation",
+      "answer": "Your Company"
+    },
+    {
+      "match": "software engineering experience|writing, debugging",
+      "answer": "Yes"
+    },
+    {
+      "match": "right to work|eligible to work",
+      "answer": "Yes"
+    },
+    {
+      "match": "sponsorship",
+      "answer": "No"
+    },
+    {
+      "match": "years?|yrs?\\b|yoe|\\bexp\\b|how long|how many.*experience|experience.*(years|yrs)|paramiko|pytest|robot framework",
+      "answer": "3"
+    }
+  ],
+  "experience": {
+    "years": 3,
+    "whenUnknown": "apply"
+  },
+  "notify": {
+    "enabled": false,
+    "afterSeconds": 90,
+    "smtpHost": "smtp.gmail.com",
+    "smtpPort": 587,
+    "secure": false,
+    "user": "",
+    "pass": "",
+    "from": "",
+    "to": "",
+    "skipAfterMinutes": 5
+  }
+}

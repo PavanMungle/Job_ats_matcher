@@ -1,0 +1,33 @@
+{
+  "name": "job-ats-matcher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "tsx src/cli.ts login",
+    "login:naukri": "tsx src/cli.ts login-naukri",
+    "scan": "tsx src/cli.ts scan",
+    "resumes": "tsx src/cli.ts resumes",
+    "full-report": "tsx src/cli.ts report",
+    "matches": "tsx src/cli.ts report",
+    "apply": "tsx src/cli.ts apply",
+    "apply:live": "tsx src/cli.ts apply",
+    "harvest": "tsx src/cli.ts apply --harvest --max=25",
+    "report": "tsx src/cli.ts report",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/**/*.test.ts",
+    "apply:dry": "tsx src/cli.ts apply --dry",
+    "test-mail": "tsx src/cli.ts test-mail",
+    "excel": "tsx src/cli.ts report"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "description": "Reads LinkedIn and Naukri job descriptions, scores them against your resume (ATS style), and reports company-website jobs with links. Never applies."
+}
