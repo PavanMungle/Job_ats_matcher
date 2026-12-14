@@ -1,7 +1,7 @@
 import type { BrowserContext, Page } from 'playwright';
 import type { Config } from '../core/config.js';
 import { log } from '../core/logger.js';
-import { MatchStore, analyze, appliedElsewhere } from '../core/match.js';
+import { MatchStore, analyze } from '../core/match.js';
 import { humanDelay, sleep } from '../core/throttle.js';
 import type { Job, Plugin } from '../core/types.js';
 
@@ -109,7 +109,6 @@ export class NaukriScan {
       const reason = await pl.filterJob?.(job);
       if (reason) { this.matches.save({ ...base, verdict: 'skip', reason: `${pl.name}: ${reason}` }); log.info(`[naukri] SKIP ${c.title} @ ${c.company} - ${pl.name}: ${reason}`); return; }
     }
-    if (appliedElsewhere().has(c.id)) return;
     const a = analyze(job, this.cfg.match.resumeSkills);
     this.matches.save({ ...base, verdict: 'match', applyType: 'Company website', experience: a.experience || c.exp, pay: a.pay, skills: a.skills, missing: a.missing, score: a.score });
     this.found++;

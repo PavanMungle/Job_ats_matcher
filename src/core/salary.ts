@@ -1,4 +1,4 @@
-/** Salary range handling for "expected salary" questions. All numbers are in lakhs per annum (LPA). */
+/** Find the INR salary range a job states (shown in the report). All numbers are in lakhs per annum (LPA). */
 export interface Range { min: number; max: number }
 
 const NUM = '(\\d{1,3}(?:,\\d{2,3})*(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)';
@@ -51,37 +51,4 @@ export function parseSalaryRangeLpa(text: string): Range | null {
     if (v !== null && v > 0 && v <= 300) return { min: v, max: Infinity };
   }
   return null;
-}
-
-/** Fit our expected value to the job's range: inside -> keep; above the range -> their maximum; below it -> the middle of the range. */
-export function fitToRange(mine: number, r: Range): number {
-  if (mine >= r.min && mine <= r.max) return mine;
-  if (mine > r.max) return r.max;
-  // below the range
-  if (!Number.isFinite(r.max)) return r.min; // only a minimum is known
-  if (r.min === 0) return mine; // "up to X" and we are below X: ours is fine
-  return Math.round(((r.min + r.max) / 2) * 10) / 10;
-}
-
-/** "What is your expected CTC / salary expectation?" - but not current / last drawn. */
-export function isExpectedSalaryQuestion(q: string): boolean {
-  return /expected|expectation|desired|\bectc\b|\be-?ctc\b/i.test(q) && /ctc|salary|compensation|package|lpa|pay|remuneration|ectc/i.test(q) && !/current|present|last drawn|\bcctc\b/i.test(q);
-}
-
-/**
- * Given our normal answer (e.g. "16", "16 LPA", "1600000") adjust it for the job's range. Keeps the same style:
- * a plain number in lakhs stays in lakhs, a rupee figure stays in rupees, "16 LPA" stays "N LPA".
- */
-export function adjustExpected(answer: string, r: Range): string | null {
-  const m = answer.trim().match(/^(₹|rs\.?|inr)?\s*([\d,]+(?:\.\d+)?)\s*(lpa|lakhs?|lacs?|l)?$/i);
-  if (!m) return null;
-  const raw = toNum(m[2]);
-  const rupees = !m[3] && raw >= 100000;
-  const mineLpa = rupees ? raw / 100000 : raw;
-  if (!(mineLpa > 0 && mineLpa < 300)) return null;
-  const fitted = Math.round(fitToRange(mineLpa, r) * 10) / 10;
-  if (fitted === mineLpa) return null; // already fine
-  const num = Number.isInteger(fitted) ? String(fitted) : fitted.toFixed(1);
-  if (rupees) return String(Math.round(fitted * 100000));
-  return m[3] ? `${num} ${m[3].toUpperCase() === 'L' ? 'L' : 'LPA'}` : num;
 }

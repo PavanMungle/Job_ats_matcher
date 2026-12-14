@@ -34,10 +34,10 @@ export function extractRanges(raw: string): Range[] {
 
 export interface Verdict { apply: boolean; reason: string }
 
-/** Prefer ranges mentioned next to "experience"; apply if the candidate's years falls in any of them. */
-export function decide(text: string, years: number, whenUnknown: 'apply' | 'skip'): Verdict {
+/** Prefer ranges mentioned next to "experience"; the job fits (apply = true) if the candidate's years falls in any of them. */
+export function decide(text: string, years: number, whenUnknown: 'keep' | 'apply' | 'skip'): Verdict {
   const all = extractRanges(text);
-  if (!all.length) return { apply: whenUnknown === 'apply', reason: 'no experience requirement found' };
+  if (!all.length) return { apply: whenUnknown !== 'skip', reason: 'no experience requirement found' };
   const flat = text.replace(/[\u2013\u2014]/g, '-').replace(/\s+/g, ' ');
   const near = all.filter((r) => {
     const i = flat.indexOf(r.text);

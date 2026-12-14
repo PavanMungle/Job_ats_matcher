@@ -1,7 +1,7 @@
 /**
  * ATS-style matching: which skills does a job description ask for, and how many of them are in YOUR resume?
  * The vocabulary below is every skill we look for (with the other ways it is written). Which ones are in your
- * resume is the list `match.resumeSkills` in config/config.json (defaults to Pavan_Resume_v6.pdf).
+ * resume is the list `match.resumeSkills` in config/config.json (defaults to DEFAULT_RESUME_SKILLS below).
  */
 const V: Record<string, string[]> = {
   selenium: ['selenium', 'webdriver'], playwright: ['playwright'], cypress: ['cypress'], puppeteer: ['puppeteer'], webdriverio: ['webdriverio', 'wdio'],
@@ -30,7 +30,7 @@ const V: Record<string, string[]> = {
   browserstack: ['browserstack', 'sauce labs', 'saucelabs', 'lambdatest'], 'risk-based testing': ['risk-based', 'risk based'], 'release readiness': ['release readiness', 'release validation', 'uat'],
 };
 
-/** Skills in Pavan_Resume_v6.pdf. Edit `match.resumeSkills` in config/config.json when the resume changes. */
+/** Default resume skills (a QA automation resume). Set `match.resumeSkills` in config/config.json to the skills on yours. */
 export const DEFAULT_RESUME_SKILLS = [
   'playwright', 'typescript', 'javascript', 'python', 'sql', 'mysql', 'postgresql', 'aws', 'page object model', 'cross-browser testing',
   'rest api', 'api testing', 'postman', 'jenkins', 'github actions', 'git', 'jira', 'ci/cd', 'agile', 'test automation', 'test framework',

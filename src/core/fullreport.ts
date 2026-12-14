@@ -2,7 +2,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { ROOT } from './config.js';
 import { log } from './logger.js';
-import { MatchStore, appliedElsewhere } from './match.js';
+import { MatchStore } from './match.js';
 import { resumeFileName } from './tailor.js';
 
 const esc = (s: string) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -11,8 +11,7 @@ const chips = (a: string[] | undefined, cls: string) => (a ?? []).map((s) => `<s
 /** data/job-report.html: one page with everything: the shortlisted jobs ranked by ATS score, their links, tailored resumes, and what was skipped and why. */
 export function writeFullReport(): string | null {
   const all = new MatchStore().all();
-  const done = appliedElsewhere();
-  const jobs = all.filter((r) => r.verdict === 'match' && !done.has(r.id)).sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || b.at.localeCompare(a.at));
+  const jobs = all.filter((r) => r.verdict === 'match').sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || b.at.localeCompare(a.at));
   const skips = all.filter((r) => r.verdict === 'skip');
   const why: Record<string, number> = {};
   skips.forEach((r) => { const k = (r.reason ?? 'other').replace(/\d+y outside.*/, 'experience outside your range').replace(/^companyBlacklist.*/, 'service-based / blacklisted company').replace(/^titleFilter.*/, 'title not relevant').replace(/Easy Apply job.*/, 'Easy Apply job (not wanted)').replace(/^experienceFilter.*/, 'experience outside your range'); why[k] = (why[k] ?? 0) + 1; });

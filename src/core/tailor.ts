@@ -39,7 +39,7 @@ export function buildHtml(p: Profile, job: MatchRecord, alsoUsed: string[]): { h
   const top = [...new Set([...(job.skills ?? []).map(show)].slice(0, 6))];
   const summary = `${p.headline.split('|')[1]?.trim() ?? 'QA Automation Engineer'} with ${p.years} years of experience in ${p.summaryRest.split('.')[0].replace(/^./, (c) => c)}. Hands-on with ${top.join(', ')}. ${p.summaryRest.split('.').slice(1).join('.').trim()}`.replace(/\s+\./g, '.');
   const exp = p.experience.map((e, i) => ({ ...e, bullets: [...e.bullets].sort((a, b) => relevance(b) - relevance(a)).slice(0, i === 0 ? 7 : 5) }));
-  // Technologies line under the CData role: the job's skills that are on your resume, then the extra ones you confirmed in config (no new claims about outcomes)
+  // Technologies line under the most recent role: the job's skills that are on your resume, then the extra ones you confirmed in config (no new claims about outcomes)
   const techLine = [...new Set([...(job.skills ?? []), ...extras].map((x) => show(x)))].join(', ');
   const html = `<!doctype html><html><head><meta charset="utf-8"><style>
     body{font-family:Arial,Helvetica,sans-serif;font-size:9.6pt;color:#111;margin:0;line-height:1.28}

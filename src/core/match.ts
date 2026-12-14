@@ -47,16 +47,6 @@ export class MatchStore {
   all(): MatchRecord[] { return Object.values(this.records); }
 }
 
-/** Job ids already applied to by the Easy Apply project (the folder above this one), so they are never listed as new matches. */
-export function appliedElsewhere(): Set<string> {
-  try {
-    const f = resolve(ROOT, '..', 'data', 'applications.json');
-    if (!existsSync(f)) return new Set();
-    const a = JSON.parse(readFileSync(f, 'utf8')) as Record<string, { outcome: string }>;
-    return new Set(Object.keys(a).filter((k) => a[k].outcome === 'applied'));
-  } catch { return new Set(); }
-}
-
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 /** Read the job description: what experience it asks, the stated pay, and which of your skills it mentions. */
@@ -74,8 +64,7 @@ const day = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.ge
 
 /** Rebuild data/job-matches.xlsx: the jobs that fit you, best match (most of your skills) first, with a link to each. */
 export function writeMatchesReport(): string | null {
-  const done = appliedElsewhere();
-  const m = new MatchStore().all().filter((r) => r.verdict === 'match' && !done.has(r.id)).sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || b.at.localeCompare(a.at)); // best match first, then newest
+  const m = new MatchStore().all().filter((r) => r.verdict === 'match').sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || b.at.localeCompare(a.at)); // best match first, then newest
   const rows: Cell[][] = [['#', 'ATS score %', 'Source', 'Company', 'Job title', 'Location', 'Experience asked', 'Pay stated', 'Apply type', 'Skills you have', 'Skills missing from resume', 'Found', 'Link']];
   m.forEach((r, i) => {
     const d = new Date(r.at);
@@ -87,7 +76,7 @@ export function writeMatchesReport(): string | null {
     log.ok(`Matching-jobs report updated: data/job-matches.xlsx  (${m.length} jobs)`);
     return out;
   } catch (e) {
-    log.warn(`Could not update data/job-matches.xlsx (${(e as Error).message}). If it is open in Excel, close it and run: npm run matches`);
+    log.warn(`Could not update data/job-matches.xlsx (${(e as Error).message}). If it is open in Excel, close it and run: npm run report`);
     return null;
   }
 }

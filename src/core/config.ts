@@ -9,16 +9,16 @@ const schema = z.object({
     locations: z.array(z.string()).min(1),
     // 'any' | 'week' | 'month' | '<N>h' (e.g. 6h, 12h, 24h, 48h) | '<N>d' (e.g. 3d)
     postedWithin: z.string().regex(/^(any|week|month|\d+h|\d+d)$/i).default('24h'),
-    easyApplyOnly: z.boolean().default(false),
-    /** One browser tab per job title, all working at the same time. false = one tab, titles one after another. */
+    /** LinkedIn: one browser tab per job title, all working at the same time. false = one tab, titles one after another. */
     parallelTabs: z.boolean().default(false),
     maxPagesPerSearch: z.number().int().positive().default(3),
   }),
   limits: z.object({
-    maxApplicationsPerRun: z.number().int().positive().default(10),
-    maxApplicationsPerDay: z.number().int().positive().default(25),
-    /** Max applications per search keyword per run, so every job title gets a turn. 0 = no limit. */
+    /** Stop each site after this many new matching jobs (`npm run scan -- --max=N` overrides it for one run). */
+    maxMatchesPerRun: z.number().int().positive().default(500),
+    /** LinkedIn: max new matches per job title per run, so every title gets a turn. 0 = no limit. */
     maxPerKeyword: z.number().int().nonnegative().default(0),
+    /** Random pause between two job pages, so the sites are read at a human pace. */
     minDelayMs: z.number().int().nonnegative().default(2500),
     maxDelayMs: z.number().int().nonnegative().default(7000),
   }),
@@ -35,45 +35,15 @@ const schema = z.object({
   }),
   experience: z.object({
     years: z.number().default(3),
-    /** What to do when the description states no experience requirement. */
-    whenUnknown: z.enum(['apply', 'skip']).default('apply'),
-  }).prefault({}),
-  /** Email a reminder when a question has been waiting for your answer in the terminal. Off unless enabled. */
-  notify: z.object({
-    enabled: z.boolean().default(false),
-    afterSeconds: z.number().int().positive().default(90),
-    /** After the reminder email, wait this many more minutes for an answer, then skip the job and move on. */
-    skipAfterMinutes: z.number().positive().default(5),
-    smtpHost: z.string().default(''),
-    smtpPort: z.number().int().default(587),
-    /** true for port 465 (TLS from the start); false for 587 (STARTTLS). */
-    secure: z.boolean().default(false),
-    user: z.string().default(''),
-    /** App password. Or leave empty and set the NOTIFY_SMTP_PASS environment variable instead. */
-    pass: z.string().default(''),
-    from: z.string().default(''),
-    to: z.string().default(''),
+    /** When a description states no experience requirement: 'keep' the job or 'skip' it ('apply' is the old name for 'keep'). */
+    whenUnknown: z.enum(['keep', 'skip', 'apply']).default('keep'),
   }).prefault({}),
   plugins: z.array(z.string()).default([]),
-  resumePath: z.string().default(''),
-  answers: z.array(z.object({ match: z.string(), answer: z.string() })).default([]),
 });
 
 export type Config = z.infer<typeof schema>;
 
 export const ROOT = resolve(import.meta.dirname, '..', '..');
-
-/** Read secrets from the project's .env file (KEY=value per line) into process.env; real environment variables win. */
-function loadDotEnv(): void {
-  const file = resolve(ROOT, '.env');
-  if (!existsSync(file)) return;
-  for (const line of readFileSync(file, 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/)) {
-    const m = line.match(/^\s*([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*?)\s*$/);
-    if (!m || m[1] in process.env) continue;
-    process.env[m[1]] = m[2].replace(/^(["'])(.*)\1$/, '$2');
-  }
-}
-loadDotEnv();
 
 export function loadConfig(): Config {
   const path = resolve(ROOT, 'config', 'config.json');
@@ -82,11 +52,11 @@ export function loadConfig(): Config {
     // First run on a new computer: start from the example automatically (no manual copy needed).
     if (!existsSync(example)) throw new Error('config/config.json not found and config/config.example.json is missing too.');
     copyFileSync(example, path);
-    console.log('config/config.json was missing - created it from config.example.json. Edit it to add your own answers.');
+    console.log('config/config.json was missing - created it from config.example.json. Edit it: job titles, locations, your experience and skills.');
   }
   let raw: unknown;
   try {
-    raw = JSON.parse(readFileSync(path, 'utf8').replace(/^\uFEFF/, ''));
+    raw = JSON.parse(readFileSync(path, 'utf8').replace(/^﻿/, ''));
   } catch (e) {
     throw new Error(`config/config.json is not valid JSON (${(e as Error).message}). Fix it, or delete it to start again from the example.`);
   }

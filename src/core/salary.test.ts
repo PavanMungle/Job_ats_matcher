@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseSalaryRangeLpa, fitToRange, adjustExpected, isExpectedSalaryQuestion } from './salary.js';
+import { parseSalaryRangeLpa } from './salary.js';
 
 test('parses common INR ranges', () => {
   assert.deepEqual(parseSalaryRangeLpa('Pay: ₹12L/yr - ₹20L/yr'), { min: 12, max: 20 });
@@ -20,23 +20,4 @@ test('ignores experience ranges, dollars and monthly pay', () => {
   assert.equal(parseSalaryRangeLpa('3-5 years of experience in testing'), null);
   assert.equal(parseSalaryRangeLpa('$90,000 - $120,000 per year'), null);
   assert.equal(parseSalaryRangeLpa('₹40,000 - ₹50,000 per month'), null);
-});
-test('fits our value to the range', () => {
-  assert.equal(fitToRange(16, { min: 12, max: 20 }), 16);      // inside -> keep
-  assert.equal(fitToRange(16, { min: 8, max: 12 }), 12);       // above -> their maximum
-  assert.equal(fitToRange(16, { min: 20, max: 28 }), 24);      // below -> middle
-  assert.equal(fitToRange(16, { min: 0, max: 25 }), 16);       // "up to 25" and we are below -> keep
-});
-test('keeps the answer style (lakhs / rupees / LPA text)', () => {
-  assert.equal(adjustExpected('16', { min: 8, max: 12 }), '12');
-  assert.equal(adjustExpected('1600000', { min: 8, max: 12 }), '1200000');
-  assert.equal(adjustExpected('16 LPA', { min: 20, max: 28 }), '24 LPA');
-  assert.equal(adjustExpected('16', { min: 12, max: 20 }), null);
-  assert.equal(adjustExpected('negotiable', { min: 12, max: 20 }), null);
-});
-test('only expected-salary questions', () => {
-  assert.equal(isExpectedSalaryQuestion('What is your expected CTC?'), true);
-  assert.equal(isExpectedSalaryQuestion('Salary expectations (LPA)'), true);
-  assert.equal(isExpectedSalaryQuestion('ECTC'), true);
-  assert.equal(isExpectedSalaryQuestion('What is your current CTC?'), false);
 });

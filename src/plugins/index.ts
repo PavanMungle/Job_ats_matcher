@@ -6,7 +6,7 @@ type Factory = (cfg: Config) => Plugin;
 
 /** Register new plugins here, then list their key in config.plugins. */
 export const registry: Record<string, Factory> = {
-  /** Apply only when the candidate's years of experience fits the range the description asks for. */
+  /** Keep only jobs whose experience range fits your years (experience.years in config). */
   experienceFilter: (cfg) => ({
     name: 'experienceFilter',
     filterJob(job: Job) {

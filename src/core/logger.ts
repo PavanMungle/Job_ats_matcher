@@ -37,10 +37,8 @@ export const log = {
   setLevel: (l: Level) => { threshold = l; },
   debug: (m: string) => emit('debug', 'DEBUG ', '90', m, 'c'),
   info: (m: string) => emit('info', '', '0', m),
-  /** Positive outcome (applied). */
+  /** Positive outcome (a matching job, a file written). */
   ok: (m: string) => emit('info', '', '32', m, 'c'),
-  /** Neutral progress line inside a job (questions/answers, steps). */
-  step: (m: string) => emit('info', '  ', '36', m, 'c'),
   warn: (m: string) => emit('warn', 'WARN ', '33', m, 'c'),
   error: (m: string) => emit('error', 'ERROR ', '31', m, 'c'),
 };

@@ -51,7 +51,6 @@ export class JobSearchPage {
     // With a geoId the free-text location is redundant, so it is left out (same URL LinkedIn itself builds).
     if (geo) p.set('geoId', geo);
     else p.set('location', location);
-    if (this.cfg.search.easyApplyOnly) p.set('f_AL', 'true');
     const tpr = tprFor(this.cfg.search.postedWithin);
     if (tpr) p.set('f_TPR', tpr);
     return `https://www.linkedin.com/jobs/search/?${p}`;
@@ -135,7 +134,7 @@ export class JobSearchPage {
     return /(^|\n)\s*Applied(\s+\d+\s+\w+\s+ago|\s+on\s+|\s*\n|\s*$)/i.test(txt) || /Application submitted|You applied/i.test(txt);
   }
 
-  /** True when the job offers LinkedIn's Easy Apply button (this project never applies to those). */
+  /** True when the job offers LinkedIn's Easy Apply button (those jobs are left out of the report). */
   async hasEasyApply(): Promise<boolean> {
     return this.page.locator(S.easyApplyBtn).first().isVisible().catch(() => false);
   }
@@ -143,25 +142,5 @@ export class JobSearchPage {
   /** True when the job's Apply button goes to the company's own website. */
   async hasExternalApply(): Promise<boolean> {
     return this.page.locator(S.externalApplyBtn).first().isVisible().catch(() => false);
-  }
-
-  /**
-   * Click "Apply on company website" and return the company page in its own tab. LinkedIn either opens the tab itself
-   * or first shows a "Share your profile?" notice whose Continue link carries the company URL (the notice's privacy
-   * toggle is left alone).
-   */
-  async openCompanySite(): Promise<Page | null> {
-    const ctx = this.page.context();
-    const btn = this.page.locator(S.externalApplyBtn).first();
-    const [np] = await Promise.all([ctx.waitForEvent('page', { timeout: 7000 }).catch(() => null), btn.click({ timeout: 5000 }).catch(() => {})]);
-    if (np) { await np.waitForLoadState('domcontentloaded').catch(() => {}); return np; }
-    const href = await this.page.locator(S.safetyLink).first().getAttribute('href', { timeout: 4000 }).catch(() => null);
-    await this.page.keyboard.press('Escape').catch(() => {});
-    if (!href) return null;
-    const target = new URL(href, 'https://www.linkedin.com').searchParams.get('url');
-    if (!target || !/^https?:/i.test(target)) return null;
-    const p = await ctx.newPage();
-    await p.goto(target, { waitUntil: 'domcontentloaded', timeout: 45000 }).catch(() => {});
-    return p;
   }
 }
